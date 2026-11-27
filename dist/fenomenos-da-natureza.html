@@ -1,0 +1,2843 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="description" content="Jogo educativo sobre fenômenos da natureza para crianças de 4 anos: chuva, vento, dia e noite, vulcão, ciclo da água, neve, maré e o tempo.">
+<meta name="theme-color" content="#7fd3ff">
+<!-- Tela cheia ao abrir pela tela inicial do tablet (iPad / Android) -->
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Natureza">
+<meta name="format-detection" content="telephone=no">
+<title>Fenômenos da Natureza</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIj4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0ic2t5IiB4MT0iMCIgeTE9IjAiIHgyPSIwIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjNWVjNGZmIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZDhmM2ZmIi8+PC9saW5lYXJHcmFkaWVudD4KICA8L2RlZnM+CiAgPHJlY3Qgd2lkdGg9IjUxMiIgaGVpZ2h0PSI1MTIiIGZpbGw9InVybCgjc2t5KSIvPgogIDxnIGZpbGw9Im5vbmUiIHN0cm9rZS13aWR0aD0iMzAiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCI+CiAgICA8cGF0aCBkPSJNODYgNDIwIEExNzAgMTcwIDAgMCAxIDQyNiA0MjAiIHN0cm9rZT0iI2ZmNmI2YiIvPgogICAgPHBhdGggZD0iTTExNiA0MjAgQTE0MCAxNDAgMCAwIDEgMzk2IDQyMCIgc3Ryb2tlPSIjZmZkOTNkIi8+CiAgICA8cGF0aCBkPSJNMTQ2IDQyMCBBMTEwIDExMCAwIDAgMSAzNjYgNDIwIiBzdHJva2U9IiM2YmNiNzciLz4KICAgIDxwYXRoIGQ9Ik0xNzYgNDIwIEE4MCA4MCAwIDAgMSAzMzYgNDIwIiBzdHJva2U9IiM0ZDk2ZmYiLz4KICA8L2c+CiAgPGcgZmlsbD0iI2ZmZDkzZCI+PGNpcmNsZSBjeD0iMzcwIiBjeT0iMTQwIiByPSI2MiIvPjwvZz4KICA8ZyBzdHJva2U9IiNmZmQ5M2QiIHN0cm9rZS13aWR0aD0iMTYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCI+CiAgICA8cGF0aCBkPSJNMzcwIDUyIFYzNiIvPjxwYXRoIGQ9Ik0zNzAgMjI4IFYyNDQiLz48cGF0aCBkPSJNMjgyIDE0MCBIMjY2Ii8+PHBhdGggZD0iTTQ1OCAxNDAgSDQ3NCIvPgogICAgPHBhdGggZD0iTTMwOCA3OCBMMjk2IDY2Ii8+PHBhdGggZD0iTTQzMiA3OCBMNDQ0IDY2Ii8+PHBhdGggZD0iTTMwOCAyMDIgTDI5NiAyMTQiLz48cGF0aCBkPSJNNDMyIDIwMiBMNDQ0IDIxNCIvPgogIDwvZz4KICA8ZyBmaWxsPSIjZmZmIj48Y2lyY2xlIGN4PSIxNzAiIGN5PSIyMzAiIHI9IjU4Ii8+PGNpcmNsZSBjeD0iMjM4IiBjeT0iMjA2IiByPSI3MCIvPjxjaXJjbGUgY3g9IjMwMCIgY3k9IjI0NCIgcj0iNDYiLz48cmVjdCB4PSIxMTgiIHk9IjIzMCIgd2lkdGg9IjIyNiIgaGVpZ2h0PSI2MiIgcng9IjMxIi8+PC9nPgogIDxjaXJjbGUgY3g9IjIwOCIgY3k9IjI0NiIgcj0iOSIgZmlsbD0iIzNiMmIyYiIvPjxjaXJjbGUgY3g9IjI2MiIgY3k9IjI0NiIgcj0iOSIgZmlsbD0iIzNiMmIyYiIvPgogIDxwYXRoIGQ9Ik0yMTggMjY4IFEyMzUgMjg0IDI1MiAyNjgiIHN0cm9rZT0iIzNiMmIyYiIgc3Ryb2tlLXdpZHRoPSI3IiBmaWxsPSJub25lIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8cmVjdCB5PSI0MjAiIHdpZHRoPSI1MTIiIGhlaWdodD0iOTIiIGZpbGw9IiM2Y2MyNGEiLz4KPC9zdmc+Cg==">
+<style>
+/* =====================================================================
+   Fenômenos da Natureza — estilos da interface (botões e painéis)
+   O jogo em si é desenhado no <canvas>; aqui ficam só os botões HTML.
+   Todos os tamanhos acompanham a tela (vmin), com limites mínimos que
+   garantem alvos de toque grandes (≥ 60px) e máximos para telas grandes.
+   ===================================================================== */
+
+/* ================= VARIÁVEIS ================= */
+:root {
+  --btn: clamp(60px, 10.4vmin, 96px);          /* botões redondos do topo */
+  --gap: clamp(10px, 1.8vmin, 18px);           /* espaço entre botões e bordas */
+  --safe-t: max(var(--gap), env(safe-area-inset-top));
+  --safe-l: max(var(--gap), env(safe-area-inset-left));
+  --safe-r: max(var(--gap), env(safe-area-inset-right));
+  --safe-b: max(var(--gap), env(safe-area-inset-bottom));
+  --shadow: 0 6px 0 rgba(0,40,90,.14), 0 10px 22px rgba(0,40,90,.18);
+  --font: "Baloo 2", "Fredoka", "Nunito", "Arial Rounded MT Bold", "Comic Sans MS", system-ui, sans-serif;
+}
+
+/* ================= BASE ================= */
+html, body {
+  margin: 0; width: 100%; height: 100%; overflow: hidden;
+  background: #8fd3ff;
+  touch-action: none; user-select: none; -webkit-user-select: none;
+  -webkit-tap-highlight-color: transparent; -webkit-touch-callout: none;
+  overscroll-behavior: none;                    /* sem "puxar para atualizar" nem efeito elástico */
+  -webkit-text-size-adjust: 100%;
+  font-family: var(--font);
+}
+body { position: fixed; inset: 0; height: var(--vh, 100%); }
+canvas { position: fixed; left: 0; top: 0; width: 100%; height: 100%; display: block; }
+.hidden { display: none !important; }
+button { font-family: inherit; touch-action: manipulation; }
+
+/* ================= BOTÕES ================= */
+.btn {
+  position: fixed; border: none; padding: 0; cursor: pointer;
+  width: var(--btn); height: var(--btn); border-radius: 50%;
+  background: rgba(255,255,255,.94);
+  box-shadow: var(--shadow);
+  display: flex; align-items: center; justify-content: center;
+  transition: transform .15s ease, box-shadow .15s ease;
+  z-index: 5;
+}
+.btn:active { transform: scale(.9); box-shadow: 0 2px 0 rgba(0,40,90,.14); }
+.btn svg { width: 62%; height: 62%; pointer-events: none; }
+button:focus-visible { outline: 5px solid #ffcf3f; outline-offset: 4px; }
+@media (hover: hover) { .btn:hover { transform: scale(1.06); } }
+
+/* topo: início, dica, mapa (esquerda) e som (direita) */
+#homeBtn { top: var(--safe-t); left: var(--safe-l); }
+#helpBtn { top: var(--safe-t); left: calc(var(--safe-l) + (var(--btn) + var(--gap))); }
+#mapBtn  { top: var(--safe-t); left: calc(var(--safe-l) + (var(--btn) + var(--gap)) * 2); }
+#muteBtn { top: var(--safe-t); right: var(--safe-r); width: calc(var(--btn) * .8); height: calc(var(--btn) * .8); opacity: .88; }
+
+/* setas de cena: no meio das laterais em telas largas (celular deitado, 16:9) */
+#prevBtn, #nextBtn { --arrow: calc(var(--btn) * 1.08); width: var(--arrow); height: var(--arrow); top: calc(50% - var(--arrow) / 2); }
+#prevBtn { left: var(--safe-l); }
+#nextBtn { right: var(--safe-r); }
+/* tablets (4:3, 3:2): sobra espaço embaixo, então as setas descem para os cantos
+   e deixam as laterais livres para o jogo */
+@media (max-aspect-ratio: 16/10) {
+  #prevBtn, #nextBtn { top: auto; bottom: var(--safe-b); }
+}
+
+/* Botão Jogar (tela inicial) */
+#playBtn {
+  --play: clamp(130px, 24vmin, 220px);
+  left: calc(50% - var(--play) / 2); bottom: 12%;
+  width: var(--play); height: var(--play);
+  background: radial-gradient(circle at 35% 30%, #7dff9a, #22c55e 70%);
+  box-shadow: 0 10px 0 #15893f, 0 18px 40px rgba(0,60,20,.35);
+  animation: pulse 1.6s ease-in-out infinite;
+}
+#playBtn svg { width: 52%; height: 52%; margin-left: 10%; }
+#playBtn:active { transform: scale(.92); }
+@keyframes pulse { 0%,100% { transform: scale(1); } 50% { transform: scale(1.08); } }
+
+/* Seta "próxima" brilha quando a cena foi concluída */
+.glow { animation: glow 1.1s ease-in-out infinite; }
+@keyframes glow {
+  0%,100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(255,214,60,.9), 0 10px 22px rgba(0,40,90,.18); }
+  50% { transform: scale(1.12); box-shadow: 0 0 0 18px rgba(255,214,60,0), 0 10px 22px rgba(0,40,90,.18); }
+}
+
+/* ================= MAPA DE CENAS ================= */
+#menu {
+  position: fixed; inset: 0; z-index: 15;
+  background: rgba(40,90,150,.45);
+  backdrop-filter: blur(5px); -webkit-backdrop-filter: blur(5px);
+  display: flex; align-items: center; justify-content: center;
+  animation: fadeIn .25s ease-out;
+}
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+#menu .grid {
+  --scene: clamp(74px, 15vmin, 140px);
+  display: grid; grid-template-columns: repeat(4, auto);
+  gap: clamp(14px, 3vmin, 30px);
+  padding: clamp(16px, 3.6vmin, 38px) clamp(20px, 4.2vmin, 44px);
+  background: rgba(255,255,255,.88); border-radius: clamp(28px, 5vmin, 48px);
+  box-shadow: 0 16px 50px rgba(0,40,90,.3);
+}
+/* tela em pé (tablet em retrato): 2 colunas maiores */
+@media (orientation: portrait) {
+  #menu .grid { grid-template-columns: repeat(2, auto); --scene: clamp(90px, 22vmin, 170px); }
+}
+.sceneBtn {
+  position: relative; width: var(--scene); height: var(--scene); border-radius: 50%;
+  border: clamp(4px, .7vmin, 7px) solid #fff; padding: 0; cursor: pointer;
+  box-shadow: 0 6px 0 rgba(0,40,90,.15);
+  display: flex; align-items: center; justify-content: center;
+  transition: transform .15s;
+}
+.sceneBtn:active { transform: scale(.9); }
+.sceneBtn svg.ic { width: 78%; height: 78%; pointer-events: none; }
+.sceneBtn.active { border-color: #ffcf3f; transform: scale(1.1); }
+.sceneBtn .badge {
+  position: absolute; top: -12%; right: -12%; width: 38%; height: 38%;
+  pointer-events: none; display: none;
+  filter: drop-shadow(0 2px 2px rgba(0,0,0,.25));
+}
+.sceneBtn.won .badge { display: block; animation: pop .5s ease-out; }
+@keyframes pop { 0% { transform: scale(0); } 70% { transform: scale(1.4); } 100% { transform: scale(1); } }
+
+/* ================= AVISO "GIRE O APARELHO" (só ícones) ================= */
+#rotate {
+  position: fixed; inset: 0; z-index: 20;
+  background: rgba(30,60,120,.6);
+  display: flex; flex-direction: column; gap: 4vmin; align-items: center; justify-content: center;
+}
+#rotate .card {
+  width: clamp(160px, 34vmin, 280px); height: clamp(160px, 34vmin, 280px);
+  border-radius: 18%; background: #fff;
+  display: flex; align-items: center; justify-content: center;
+  box-shadow: 0 14px 40px rgba(0,0,0,.25);
+}
+#rotate .card svg { width: 70%; height: 70%; animation: turn 2s ease-in-out infinite; }
+#rotate .ok { width: clamp(70px, 14vmin, 110px); height: clamp(70px, 14vmin, 110px); position: static; }
+@keyframes turn { 0%,25% { transform: rotate(0); } 55%,100% { transform: rotate(-90deg); } }
+
+/* ================= PAINEL DE VITÓRIA ================= */
+#winPanel {
+  position: fixed; inset: 0; z-index: 14;
+  background: rgba(40,90,150,.35);
+  display: flex; align-items: center; justify-content: center;
+  animation: fadeIn .3s ease-out;
+}
+#winPanel .card {
+  position: relative; text-align: center;
+  padding: clamp(12px, 3vmin, 30px) clamp(26px, 5.5vmin, 54px) clamp(18px, 4vmin, 40px);
+  border-radius: clamp(32px, 6vmin, 56px);
+  background: linear-gradient(#fffdf3, #fff3c9);
+  border: clamp(5px, 1vmin, 9px) solid #fff;
+  box-shadow: 0 10px 0 rgba(200,140,0,.25), 0 20px 60px rgba(0,40,90,.35);
+  animation: popIn .55s cubic-bezier(.2,1.6,.4,1);
+}
+@keyframes popIn { 0% { transform: scale(.3); opacity: 0; } 100% { transform: scale(1); opacity: 1; } }
+#winPanel h1 {
+  margin: 0; font-size: clamp(44px, 10vmin, 96px); line-height: 1.05; font-weight: 900; letter-spacing: 1px;
+  color: #ff5a8a; -webkit-text-stroke: 3px #fff; paint-order: stroke fill;
+  text-shadow: 0 5px 0 rgba(200,60,110,.25);
+}
+#winStars { display: flex; justify-content: center; gap: clamp(4px, 1vmin, 10px); margin: clamp(6px, 1.6vmin, 16px) 0 clamp(12px, 2.6vmin, 26px); }
+#winStars svg { width: clamp(28px, 6vmin, 54px); height: clamp(28px, 6vmin, 54px); }
+#winStars svg.on { animation: pop .5s ease-out both; }
+#winBtns { display: flex; align-items: center; justify-content: center; gap: clamp(16px, 3.4vmin, 32px); }
+.winBtn {
+  position: relative; border: none; padding: 0; cursor: pointer; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center; transition: transform .15s;
+}
+.winBtn:active { transform: scale(.9) !important; }
+.winBtn svg { pointer-events: none; }
+#winNext {
+  width: clamp(104px, 20vmin, 176px); height: clamp(104px, 20vmin, 176px);
+  background: radial-gradient(circle at 35% 30%, #7dff9a, #22c55e 70%);
+  box-shadow: 0 9px 0 #15893f, 0 16px 34px rgba(0,60,20,.3);
+  animation: pulse 1.4s ease-in-out infinite;
+}
+#winNext svg { width: 56%; height: 56%; margin-left: 8%; }
+#winNext .peek {
+  position: absolute; right: -9%; top: -9%; width: 40%; height: 40%; border-radius: 50%;
+  border: clamp(3px, .6vmin, 5px) solid #fff; overflow: hidden; display: flex; align-items: center; justify-content: center;
+  box-shadow: 0 3px 0 rgba(0,40,90,.18);
+}
+#winNext .peek svg { width: 80%; height: 80%; margin: 0; }
+#winStay {
+  width: clamp(70px, 12vmin, 108px); height: clamp(70px, 12vmin, 108px); background: #fff;
+  box-shadow: var(--shadow);
+}
+#winStay svg { width: 64%; height: 64%; }
+
+/* telas muito baixas (celular deitado pequeno): painel mais compacto */
+@media (max-height: 420px) {
+  #winPanel h1 { font-size: 40px; }
+  #winStars { margin: 4px 0 8px; }
+}
+</style>
+</head>
+<body>
+
+<canvas id="game" aria-label="Jogo Fenômenos da Natureza"></canvas>
+
+<!-- Tela inicial -->
+<button id="playBtn" class="btn" aria-label="Jogar">
+  <svg viewBox="0 0 100 100"><path d="M30 18 L82 50 L30 82 Z" fill="#fff" stroke="#fff" stroke-width="12" stroke-linejoin="round"/></svg>
+</button>
+
+<!-- Som (sempre visível) -->
+<button id="muteBtn" class="btn" aria-label="Som">
+  <svg viewBox="0 0 100 100" id="muteIcon"></svg>
+</button>
+
+<!-- Interface do jogo -->
+<div id="ui" class="hidden">
+  <button id="homeBtn" class="btn" aria-label="Início">
+    <svg viewBox="0 0 100 100"><path d="M50 14 L88 46 H77 V84 H23 V46 H12 Z" fill="#ff8a5b" stroke="#ff8a5b" stroke-width="6" stroke-linejoin="round"/><rect x="41" y="58" width="18" height="26" rx="6" fill="#fff"/></svg>
+  </button>
+  <button id="helpBtn" class="btn" aria-label="Dica">
+    <svg viewBox="0 0 100 100"><circle cx="50" cy="42" r="26" fill="#ffd93d"/><rect x="38" y="64" width="24" height="16" rx="5" fill="#b9c4d6"/><rect x="42" y="80" width="16" height="7" rx="3.5" fill="#8f9bb0"/><path d="M42 40 q8 10 16 0" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"/><g stroke="#ffd93d" stroke-width="6" stroke-linecap="round"><path d="M50 6 V0"/><path d="M14 42 H8"/><path d="M86 42 H92"/><path d="M24 16 L19 11"/><path d="M76 16 L81 11"/></g></svg>
+  </button>
+  <button id="prevBtn" class="btn" aria-label="Anterior">
+    <svg viewBox="0 0 100 100"><path d="M62 20 L32 50 L62 80" stroke="#4d96ff" stroke-width="14" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+  <button id="nextBtn" class="btn" aria-label="Próximo">
+    <svg viewBox="0 0 100 100"><path d="M38 20 L68 50 L38 80" stroke="#4d96ff" stroke-width="14" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <button id="mapBtn" class="btn" aria-label="Mapa de cenas">
+    <svg viewBox="0 0 100 100"><rect x="12" y="12" width="34" height="34" rx="10" fill="#8fd3ff"/><rect x="54" y="12" width="34" height="34" rx="10" fill="#7fdca0"/><rect x="12" y="54" width="34" height="34" rx="10" fill="#ffd98a"/><rect x="54" y="54" width="34" height="34" rx="10" fill="#ffb3cf"/></svg>
+  </button>
+</div>
+
+<div id="menu" class="hidden">
+  <div class="grid">
+    <!-- Chuva -->
+    <button class="sceneBtn" data-i="0" style="background:#8fd3ff" aria-label="Chuva">
+      <svg class="ic" viewBox="0 0 100 100"><g fill="#fff"><circle cx="36" cy="44" r="15"/><circle cx="56" cy="36" r="19"/><circle cx="71" cy="48" r="12"/><rect x="24" y="44" width="56" height="17" rx="8.5"/></g><path d="M36 68 q-6 9 0 13 q6-4 0-13z M56 70 q-6 9 0 13 q6-4 0-13z M70 66 q-5 7 0 10 q5-3 0-10z" fill="#2f7fe0"/></svg>
+      <svg class="badge" viewBox="0 0 100 100"><path d="M50 5 L62 36 L95 37 L69 58 L78 91 L50 72 L22 91 L31 58 L5 37 L38 36 Z" fill="#ffd93d" stroke="#f2a900" stroke-width="5" stroke-linejoin="round"/></svg>
+    </button>
+    <!-- Vento -->
+    <button class="sceneBtn" data-i="1" style="background:#7fdca0" aria-label="Vento">
+      <svg class="ic" viewBox="0 0 100 100"><path d="M14 40 H58 a11 11 0 1 0 -11 -11 M14 56 H74 a11 11 0 1 1 -11 11 M14 72 H40" stroke="#fff" stroke-width="8" fill="none" stroke-linecap="round"/></svg>
+      <svg class="badge" viewBox="0 0 100 100"><path d="M50 5 L62 36 L95 37 L69 58 L78 91 L50 72 L22 91 L31 58 L5 37 L38 36 Z" fill="#ffd93d" stroke="#f2a900" stroke-width="5" stroke-linejoin="round"/></svg>
+    </button>
+    <!-- Dia e noite -->
+    <button class="sceneBtn" data-i="2" style="background:linear-gradient(90deg,#ffd98a 50%,#3b3f8f 50%)" aria-label="Dia e noite">
+      <svg class="ic" viewBox="0 0 100 100"><circle cx="30" cy="50" r="15" fill="#ffb800"/><g stroke="#ffb800" stroke-width="5" stroke-linecap="round"><path d="M30 26 V20"/><path d="M30 74 V80"/><path d="M8 50 H13"/></g><path d="M74 30 a21 21 0 1 0 8 36 a16 16 0 1 1 -8 -36z" fill="#fff4c4"/><circle cx="86" cy="28" r="3" fill="#fff"/></svg>
+      <svg class="badge" viewBox="0 0 100 100"><path d="M50 5 L62 36 L95 37 L69 58 L78 91 L50 72 L22 91 L31 58 L5 37 L38 36 Z" fill="#ffd93d" stroke="#f2a900" stroke-width="5" stroke-linejoin="round"/></svg>
+    </button>
+    <!-- Vulcão -->
+    <button class="sceneBtn" data-i="3" style="background:#ffb3cf" aria-label="Vulcão">
+      <svg class="ic" viewBox="0 0 100 100"><path d="M12 84 L40 42 H60 L88 84 Z" fill="#a77b6a" stroke="#a77b6a" stroke-width="6" stroke-linejoin="round"/><path d="M38 46 H62 L58 56 Q54 52 50 58 Q46 52 42 56 Z" fill="#ff8fd8"/><circle cx="42" cy="26" r="8" fill="#fff" opacity=".9"/><circle cx="60" cy="16" r="7" fill="#8fd3ff"/><circle cx="54" cy="32" r="5" fill="#ffd93d"/></svg>
+      <svg class="badge" viewBox="0 0 100 100"><path d="M50 5 L62 36 L95 37 L69 58 L78 91 L50 72 L22 91 L31 58 L5 37 L38 36 Z" fill="#ffd93d" stroke="#f2a900" stroke-width="5" stroke-linejoin="round"/></svg>
+    </button>
+    <!-- Ciclo da água -->
+    <button class="sceneBtn" data-i="4" style="background:#62c3e8" aria-label="Ciclo da água">
+      <svg class="ic" viewBox="0 0 100 100"><path d="M50 20 C41 34 34 44 34 55 a16 16 0 0 0 32 0 C66 44 59 34 50 20Z" fill="#fff"/><path d="M18 46 a33 33 0 0 1 18 -26" stroke="#fff" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M36 13 l2 10 -10 1" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M82 56 a33 33 0 0 1 -18 26" stroke="#fff" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M64 89 l-2 -10 10 -1" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <svg class="badge" viewBox="0 0 100 100"><path d="M50 5 L62 36 L95 37 L69 58 L78 91 L50 72 L22 91 L31 58 L5 37 L38 36 Z" fill="#ffd93d" stroke="#f2a900" stroke-width="5" stroke-linejoin="round"/></svg>
+    </button>
+    <!-- Neve -->
+    <button class="sceneBtn" data-i="5" style="background:#9fb4ea" aria-label="Neve">
+      <svg class="ic" viewBox="0 0 100 100"><circle cx="50" cy="68" r="21" fill="#fff"/><circle cx="50" cy="38" r="15" fill="#fff"/><circle cx="44" cy="35" r="2.8" fill="#333"/><circle cx="56" cy="35" r="2.8" fill="#333"/><path d="M50 40 l13 3 -13 3z" fill="#ff8c1a"/><rect x="38" y="12" width="24" height="12" rx="3" fill="#2d2d3a"/><rect x="31" y="22" width="38" height="5" rx="2.5" fill="#2d2d3a"/></svg>
+      <svg class="badge" viewBox="0 0 100 100"><path d="M50 5 L62 36 L95 37 L69 58 L78 91 L50 72 L22 91 L31 58 L5 37 L38 36 Z" fill="#ffd93d" stroke="#f2a900" stroke-width="5" stroke-linejoin="round"/></svg>
+    </button>
+    <!-- Maré -->
+    <button class="sceneBtn" data-i="6" style="background:#f2c879" aria-label="Maré">
+      <svg class="ic" viewBox="0 0 100 100"><path d="M50 74 L22 42 A32 32 0 0 1 78 42 Z" fill="#ff8fb1"/><path d="M50 74 L35 30 M50 74 L50 24 M50 74 L65 30" stroke="#fff" stroke-width="4" stroke-linecap="round"/><path d="M10 84 q10 -8 20 0 t20 0 t20 0 t20 0" stroke="#2f9fe0" stroke-width="7" fill="none" stroke-linecap="round"/></svg>
+      <svg class="badge" viewBox="0 0 100 100"><path d="M50 5 L62 36 L95 37 L69 58 L78 91 L50 72 L22 91 L31 58 L5 37 L38 36 Z" fill="#ffd93d" stroke="#f2a900" stroke-width="5" stroke-linejoin="round"/></svg>
+    </button>
+    <!-- Que tempo faz? -->
+    <button class="sceneBtn" data-i="7" style="background:#ffb86b" aria-label="Que tempo faz">
+      <svg class="ic" viewBox="0 0 100 100"><path d="M14 50 A36 36 0 0 1 86 50 Z" fill="#ff5a5f"/><path d="M50 14 A12 36 0 0 1 62 50 H38 A12 36 0 0 1 50 14Z" fill="#ffd93d"/><path d="M50 50 V78 a7 7 0 0 1 -14 0" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round"/></svg>
+      <svg class="badge" viewBox="0 0 100 100"><path d="M50 5 L62 36 L95 37 L69 58 L78 91 L50 72 L22 91 L31 58 L5 37 L38 36 Z" fill="#ffd93d" stroke="#f2a900" stroke-width="5" stroke-linejoin="round"/></svg>
+    </button>
+  </div>
+</div>
+
+<!-- Painel de vitória -->
+<div id="winPanel" class="hidden">
+  <div class="card">
+    <h1>Parabéns!</h1>
+    <div id="winStars"></div>
+    <div id="winBtns">
+      <!-- continuar brincando nesta cena (mãozinha) -->
+      <button id="winStay" class="winBtn" aria-label="Continuar brincando">
+        <svg viewBox="0 0 100 100"><path d="M38 52 V22 a7 7 0 0 1 14 0 V46 V40 a7 7 0 0 1 14 0 V48 a7 7 0 0 1 13 1 V64 Q79 88 56 88 H50 Q36 88 28 76 L17 58 a7 7 0 0 1 11 -8 Z" fill="#ffd2a8" stroke="#e8a06a" stroke-width="5" stroke-linejoin="round"/></svg>
+      </button>
+      <!-- próximo desafio (seta grande + miniatura da próxima cena) -->
+      <button id="winNext" class="winBtn" aria-label="Próximo desafio">
+        <svg viewBox="0 0 100 100"><path d="M30 18 L82 50 L30 82 Z" fill="#fff" stroke="#fff" stroke-width="12" stroke-linejoin="round"/></svg>
+        <span class="peek" id="winPeek"></span>
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- Sugestão de girar o aparelho (sem texto): tocar no ✓ continua assim mesmo -->
+<div id="rotate" class="hidden">
+  <div class="card">
+    <svg viewBox="0 0 100 100"><rect x="30" y="10" width="40" height="80" rx="8" fill="#4d96ff"/><rect x="35" y="18" width="30" height="58" rx="3" fill="#dff1ff"/><circle cx="50" cy="83" r="3.5" fill="#fff"/></svg>
+  </div>
+  <button class="btn ok" id="rotateOk" aria-label="Continuar">
+    <svg viewBox="0 0 100 100"><path d="M22 52 L42 72 L80 30" stroke="#22c55e" stroke-width="14" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+</div>
+
+<!-- Scripts: arquivos clássicos (não módulos) para funcionar também abrindo
+     o index.html direto do computador, sem servidor. A ordem importa. -->
+<script>
+/* =====================================================================
+   Fenômenos da Natureza — utilidades matemáticas e cores
+   ===================================================================== */
+"use strict";
+
+/* ---------------- Utilidades ---------------- */
+const rand  = (a, b) => a + Math.random() * (b - a);
+const pick  = arr => arr[Math.floor(Math.random() * arr.length)];
+const shuffle = arr => { for (let i = arr.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [arr[i], arr[j]] = [arr[j], arr[i]]; } return arr; };
+const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+const lerp  = (a, b, t) => a + (b - a) * t;
+const dist  = (x1, y1, x2, y2) => Math.hypot(x2 - x1, y2 - y1);
+const ease  = t => t < .5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2;
+const easeOutBack = t => { const c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * Math.pow(t - 1, 3) + c1 * Math.pow(t - 1, 2); };
+const smooth = (e0, e1, x) => { const t = clamp((x - e0) / (e1 - e0), 0, 1); return t * t * (3 - 2 * t); };
+const blink = (t, seed) => ((t + seed * 1.7) % 4) < .13;
+const TAU = Math.PI * 2;
+const FONT = '"Baloo 2","Fredoka","Nunito","Arial Rounded MT Bold","Comic Sans MS",system-ui,sans-serif';
+const COLORS = ['#ff5a8a', '#ffd93d', '#6bcb77', '#4d96ff', '#b46bff', '#ff9f43'];
+
+/* Cores: aceita "#rrggbb" ou [r,g,b] */
+function hex(c) { c = c.replace('#', ''); return [0, 2, 4].map(i => parseInt(c.slice(i, i + 2), 16)); }
+const C = c => typeof c === 'string' ? hex(c) : c;
+const mixA = (a, b, t) => { a = C(a); b = C(b); return a.map((v, i) => v + (b[i] - v) * t); };
+const css = (a, al = 1) => `rgba(${C(a).map(Math.round).join(',')},${al})`;
+
+
+/* Números falados na contagem */
+const NUMS = ['Um', 'Dois', 'Três', 'Quatro', 'Cinco', 'Seis', 'Sete', 'Oito', 'Nove', 'Dez'];
+</script>
+<script>
+/* =====================================================================
+   Fenômenos da Natureza — canvas, escala e área visível
+   ===================================================================== */
+"use strict";
+
+/* ---------------- Canvas e escala ----------------
+   O mundo lógico mede 1600x900 (16:9). Ele é ampliado até caber na tela
+   ("contain"); a área visível extra (V) é preenchida pelos fundos, então
+   nunca aparecem faixas pretas — em tablets 4:3 o céu e o chão crescem.
+   Em telas mais altas que 16:9, a sobra vai mais para cima (60%), onde ficam
+   os botões, para que eles não cubram o jogo. */
+const cv = document.getElementById('game');
+const ctx = cv.getContext('2d');
+const W = 1600, H = 900;
+let DPR = 1, scale = 1, offX = 0, offY = 0;
+let dprCap = 2;                       // baixa sozinho em aparelhos lentos (ver perf no main.js)
+const V = { x0: 0, x1: W, y0: 0, y1: H };
+
+/* tamanho real da janela (no iPad, visualViewport é mais confiável) */
+function viewSize() {
+  const vv = window.visualViewport;
+  const w = Math.round(vv ? vv.width : innerWidth), h = Math.round(vv ? vv.height : innerHeight);
+  return [Math.max(1, w || innerWidth), Math.max(1, h || innerHeight)];
+}
+
+function resize() {
+  DPR = Math.min(window.devicePixelRatio || 1, dprCap);
+  const [cw, ch] = viewSize();
+  cv.style.width = cw + 'px'; cv.style.height = ch + 'px';
+  cv.width = Math.round(cw * DPR); cv.height = Math.round(ch * DPR);
+  scale = Math.min(cw / W, ch / H);
+  const extraX = cw - W * scale, extraY = ch - H * scale;
+  offX = extraX / 2;
+  offY = extraY * .6;
+  V.x0 = -offX / scale; V.x1 = W + (extraX - offX) / scale;
+  V.y0 = -offY / scale; V.y1 = H + (extraY - offY) / scale;
+  document.documentElement.style.setProperty('--vh', ch + 'px');
+  if (typeof checkRotate === 'function') checkRotate();
+}
+
+/* Tablets giram e mostram/escondem barras do navegador: recalcula sempre,
+   e de novo um pouco depois (o iPad informa o tamanho final com atraso). */
+let resizeTimer = 0;
+function scheduleResize() { resize(); clearTimeout(resizeTimer); resizeTimer = setTimeout(resize, 250); }
+addEventListener('resize', scheduleResize);
+addEventListener('orientationchange', scheduleResize);
+if (window.visualViewport) visualViewport.addEventListener('resize', scheduleResize);
+</script>
+<script>
+/* =====================================================================
+   Fenômenos da Natureza — efeitos sonoros sintetizados (Web Audio)
+   ===================================================================== */
+"use strict";
+
+/* ---------------- Som (Web Audio, sintetizado) ---------------- */
+const Snd = {
+  ac: null, out: null, nb: null, muted: false,
+  init() {
+    try {
+      if (!this.ac) {
+        const AC = window.AudioContext || window.webkitAudioContext;
+        if (!AC) return;
+        this.ac = new AC();
+        this.out = this.ac.createGain(); this.out.gain.value = .55;
+        const comp = this.ac.createDynamicsCompressor();
+        this.out.connect(comp); comp.connect(this.ac.destination);
+        const len = this.ac.sampleRate;
+        this.nb = this.ac.createBuffer(1, len, this.ac.sampleRate);
+        const d = this.nb.getChannelData(0);
+        for (let i = 0; i < len; i++) d[i] = Math.random() * 2 - 1;
+      }
+      if (this.ac.state === 'suspended') this.ac.resume();
+    } catch (e) { /* sem som, tudo bem */ }
+  },
+  ok() { return this.ac && !this.muted; },
+  tone(f, dur, { type = 'sine', vol = .2, delay = 0, to = null, attack = .012 } = {}) {
+    if (!this.ok()) return;
+    const t0 = this.ac.currentTime + delay;
+    const o = this.ac.createOscillator(), g = this.ac.createGain();
+    o.type = type; o.frequency.setValueAtTime(f, t0);
+    if (to) o.frequency.exponentialRampToValueAtTime(to, t0 + dur);
+    g.gain.setValueAtTime(.0001, t0);
+    g.gain.exponentialRampToValueAtTime(vol, t0 + attack);
+    g.gain.exponentialRampToValueAtTime(.0001, t0 + dur);
+    o.connect(g); g.connect(this.out);
+    o.start(t0); o.stop(t0 + dur + .05);
+  },
+  noise(dur, { vol = .2, f = 800, to = null, q = 1, delay = 0 } = {}) {
+    if (!this.ok()) return;
+    const t0 = this.ac.currentTime + delay;
+    const s = this.ac.createBufferSource(); s.buffer = this.nb; s.loop = true;
+    const fl = this.ac.createBiquadFilter(); fl.type = 'bandpass'; fl.Q.value = q;
+    fl.frequency.setValueAtTime(f, t0);
+    if (to) fl.frequency.exponentialRampToValueAtTime(to, t0 + dur);
+    const g = this.ac.createGain();
+    g.gain.setValueAtTime(.0001, t0);
+    g.gain.exponentialRampToValueAtTime(vol, t0 + dur * .3);
+    g.gain.exponentialRampToValueAtTime(.0001, t0 + dur);
+    s.connect(fl); fl.connect(g); g.connect(this.out);
+    s.start(t0); s.stop(t0 + dur + .05);
+  },
+  pop()     { this.tone(480 + Math.random() * 220, .16, { vol: .25, to: 1100 }); },
+  drip()    { this.tone(1100 + Math.random() * 700, .09, { vol: .05, to: 480 }); },
+  twinkle() { this.tone(1700 + Math.random() * 900, .35, { vol: .06 }); },
+  grow()    { this.tone(392, .25, { type: 'triangle', vol: .17, to: 784 }); this.tone(784, .35, { vol: .1, delay: .12, to: 1046 }); },
+  hint()    { this.tone(660, .25, { vol: .1 }); this.tone(880, .3, { vol: .1, delay: .16 }); },
+  whoosh(s = 1) { this.noise(.75, { vol: .16 * s, f: 450, to: 1800, q: .7 }); },
+  boing(n)  { const b = [262, 330, 392][n % 3]; this.tone(b, .4, { vol: .26, to: b * 2 }); this.tone(80, .45, { vol: .18, to: 60 }); },
+  erupt()   { this.noise(1.3, { vol: .18, f: 300, to: 2600, q: .5 });
+              [523, 659, 784, 1047, 1319].forEach((f, i) => this.tone(f, .45, { type: 'triangle', vol: .12, delay: .2 + i * .1 })); },
+  hoot()    { this.tone(420, .35, { vol: .18, to: 380 }); this.tone(420, .5, { vol: .18, delay: .45, to: 350 }); },
+  chirp()   { for (let i = 0; i < 3; i++) this.tone(2300, .08, { vol: .06, delay: i * .1, to: 3300 }); },
+  lullaby() { [784, 659, 523, 392].forEach((f, i) => this.tone(f, .7, { vol: .13, delay: i * .28 })); },
+  boop()    { this.tone(330, .18, { vol: .13, to: 280 }); this.tone(300, .28, { vol: .11, delay: .17, to: 240 }); },  // "hum?" gentil
+  chime()   { [784, 988, 1175, 1568].forEach((f, i) => this.tone(f, .6, { type: 'triangle', vol: .12, delay: i * .08 })); },
+  splash()  { this.noise(.45, { vol: .14, f: 1400, to: 500, q: .8 }); },
+  count(n)  { this.tone(440 * Math.pow(2, ((n - 1) % 8) * 2 / 12), .32, { type: 'triangle', vol: .17 }); },
+  celebrate() {
+    [523, 659, 784, 1047, 784, 1047].forEach((f, i) => this.tone(f, .35, { type: 'triangle', vol: .15, delay: i * .11 }));
+    this.tone(1568, .9, { vol: .07, delay: .7 });
+  }
+};
+
+</script>
+<script>
+/* =====================================================================
+   Fenômenos da Natureza — narração em voz (speechSynthesis pt-BR)
+   ===================================================================== */
+"use strict";
+
+/* ---------------- Narração (voz do navegador, pt-BR) ---------------- */
+let voices = [];
+function loadVoices() { try { voices = speechSynthesis.getVoices(); } catch (e) {} }
+if ('speechSynthesis' in window) { loadVoices(); speechSynthesis.onvoiceschanged = loadVoices; }
+function say(text) {
+  if (Snd.muted || !('speechSynthesis' in window)) return;
+  try {
+    speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = 'pt-BR'; u.rate = .92; u.pitch = 1.25; u.volume = 1;
+    const v = voices.find(v => /pt[-_]BR/i.test(v.lang)) || voices.find(v => /^pt/i.test(v.lang));
+    if (v) u.voice = v;
+    speechSynthesis.speak(u);
+  } catch (e) {}
+}
+/* Igual a say(), mas espera a fala atual terminar (fila) */
+function sayQ(text) {
+  if (Snd.muted || !('speechSynthesis' in window)) return;
+  try {
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = 'pt-BR'; u.rate = .92; u.pitch = 1.25;
+    const v = voices.find(v => /pt[-_]BR/i.test(v.lang)) || voices.find(v => /^pt/i.test(v.lang));
+    if (v) u.voice = v;
+    speechSynthesis.speak(u);
+  } catch (e) {}
+}
+
+</script>
+<script>
+/* =====================================================================
+   Fenômenos da Natureza — primitivas e desenhos da natureza
+   ===================================================================== */
+"use strict";
+
+/* ---------------- Primitivas de desenho ---------------- */
+function circle(x, y, r, fill) { ctx.beginPath(); ctx.arc(x, y, r, 0, TAU); ctx.fillStyle = fill; ctx.fill(); }
+function ellipse(x, y, rx, ry, fill, rot = 0) { ctx.beginPath(); ctx.ellipse(x, y, Math.max(.1, rx), Math.max(.1, ry), rot, 0, TAU); ctx.fillStyle = fill; ctx.fill(); }
+function rrPath(x, y, w, h, r) {
+  r = Math.min(r, w / 2, h / 2);
+  ctx.moveTo(x + r, y); ctx.arcTo(x + w, y, x + w, y + h, r); ctx.arcTo(x + w, y + h, x, y + h, r);
+  ctx.arcTo(x, y + h, x, y, r); ctx.arcTo(x, y, x + w, y, r); ctx.closePath();
+}
+function rr(x, y, w, h, r, fill) { ctx.beginPath(); rrPath(x, y, w, h, r); ctx.fillStyle = fill; ctx.fill(); }
+function starPath(x, y, r, rot = 0, n = 5, inner = .5) {
+  ctx.beginPath();
+  for (let i = 0; i < n * 2; i++) {
+    const rad = i % 2 ? r * inner : r, a = rot + i * Math.PI / n - Math.PI / 2;
+    ctx.lineTo(x + Math.cos(a) * rad, y + Math.sin(a) * rad);
+  }
+  ctx.closePath();
+}
+function heartPath(x, y, s) {
+  ctx.beginPath(); ctx.moveTo(x, y + s * .45);
+  ctx.bezierCurveTo(x - s * 1.1, y - s * .2, x - s * .45, y - s * 1, x, y - s * .4);
+  ctx.bezierCurveTo(x + s * .45, y - s * 1, x + s * 1.1, y - s * .2, x, y + s * .45);
+  ctx.closePath();
+}
+function qpt(x0, y0, cx, cy, x1, y1, u) {
+  const a = (1 - u) * (1 - u), b = 2 * (1 - u) * u, c = u * u;
+  return [a * x0 + b * cx + c * x1, a * y0 + b * cy + c * y1];
+}
+function skyGrad(top, bottom, endY = 800) {
+  const g = ctx.createLinearGradient(0, V.y0, 0, endY);
+  g.addColorStop(0, top); g.addColorStop(1, bottom);
+  ctx.fillStyle = g; ctx.fillRect(V.x0, V.y0, V.x1 - V.x0, V.y1 - V.y0);
+}
+function groundPath(fn, fill) {
+  ctx.beginPath(); ctx.moveTo(V.x0 - 10, V.y1 + 10);
+  for (let x = V.x0 - 10; x <= V.x1 + 30; x += 20) ctx.lineTo(x, fn(x));
+  ctx.lineTo(V.x1 + 30, V.y1 + 10); ctx.closePath(); ctx.fillStyle = fill; ctx.fill();
+}
+function wave(y0, amp, len, speed, fill, t, off) {
+  groundPath(x => y0 + Math.sin(x / len + t * speed + off) * amp, fill);
+}
+
+/* Rostinho fofo (usado em sol, nuvens, flores, vulcão...) */
+function face(x, y, s, o = {}) {
+  const mood = o.mood || 'happy', ex = 20 * s, ey = y - 6 * s, ink = '#3b2b2b';
+  ctx.save(); ctx.lineCap = 'round'; ctx.strokeStyle = ink; ctx.lineWidth = 4.5 * s;
+  for (const sx of [-1, 1]) {
+    const X = x + sx * ex;
+    if (mood === 'sleep') { ctx.beginPath(); ctx.arc(X, ey - 2 * s, 7 * s, .15 * Math.PI, .85 * Math.PI); ctx.stroke(); }
+    else if (o.blink || mood === 'content') { ctx.beginPath(); ctx.arc(X, ey + 3 * s, 7 * s, 1.15 * Math.PI, 1.85 * Math.PI); ctx.stroke(); }
+    else { circle(X, ey, 8.5 * s, ink); circle(X + 2.8 * s, ey - 3 * s, 3 * s, '#fff'); }
+  }
+  ctx.globalAlpha *= .55;
+  ellipse(x - ex - 12 * s, y + 8 * s, 9 * s, 5.5 * s, '#ff8fa3');
+  ellipse(x + ex + 12 * s, y + 8 * s, 9 * s, 5.5 * s, '#ff8fa3');
+  ctx.globalAlpha /= .55;
+  if (mood === 'wow') ellipse(x, y + 14 * s, 7 * s, 9 * s, '#8a3443');
+  else if (mood === 'blow') ellipse(x + 5 * s, y + 12 * s, 6 * s, 6 * s, '#8a3443');
+  else if (mood === 'sleep') { ctx.beginPath(); ctx.arc(x, y + 9 * s, 5 * s, .1, Math.PI - .1); ctx.stroke(); }
+  else { ctx.beginPath(); ctx.arc(x, y + 6 * s, 12 * s, .15 * Math.PI, .85 * Math.PI); ctx.stroke(); }
+  ctx.restore();
+}
+
+function drawCloud(x, y, s, o = {}) {
+  const parts = [[-70, 10, 50], [-20, -25, 62], [45, -10, 55], [88, 18, 40], [0, 25, 60], [-98, 30, 32], [55, 32, 45]];
+  ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
+  const blob = (dx, dy) => { ctx.beginPath(); for (const [cx, cy, r] of parts) { ctx.moveTo(cx + dx + r, cy + dy); ctx.arc(cx + dx, cy + dy, r, 0, TAU); } ctx.fill(); };
+  ctx.fillStyle = 'rgba(40,90,150,.13)'; blob(5, 10);
+  ctx.fillStyle = o.color || '#fff'; blob(0, 0);
+  if (o.face) face(0, 14, 1, o);
+  ctx.restore();
+}
+
+function drawSun(x, y, r, t, o = {}) {
+  ctx.save(); ctx.translate(x, y);
+  const g = ctx.createRadialGradient(0, 0, r * .8, 0, 0, r * 2.4);
+  g.addColorStop(0, 'rgba(255,232,120,.55)'); g.addColorStop(1, 'rgba(255,232,120,0)');
+  ctx.fillStyle = g; ctx.beginPath(); ctx.arc(0, 0, r * 2.4, 0, TAU); ctx.fill();
+  ctx.save(); ctx.rotate(t * .25); ctx.fillStyle = '#ffc93c';
+  for (let i = 0; i < 12; i++) {
+    ctx.rotate(Math.PI / 6);
+    ctx.beginPath(); ctx.moveTo(-r * .2, -r * 1.02);
+    ctx.lineTo(0, -r * (1.48 + Math.sin(t * 3 + i) * .07)); ctx.lineTo(r * .2, -r * 1.02); ctx.closePath(); ctx.fill();
+  }
+  ctx.restore();
+  const b = ctx.createRadialGradient(-r * .3, -r * .3, r * .1, 0, 0, r);
+  b.addColorStop(0, '#fff6b0'); b.addColorStop(1, '#ffc22e');
+  circle(0, 0, r, b);
+  face(0, r * .12, r / 52, { mood: o.mood, blink: blink(t, 3) });
+  ctx.restore();
+}
+
+function drawMoon(x, y, r, t) {
+  ctx.save(); ctx.translate(x, y);
+  const g = ctx.createRadialGradient(0, 0, r * .9, 0, 0, r * 2.4);
+  g.addColorStop(0, 'rgba(220,230,255,.45)'); g.addColorStop(1, 'rgba(220,230,255,0)');
+  ctx.fillStyle = g; ctx.beginPath(); ctx.arc(0, 0, r * 2.4, 0, TAU); ctx.fill();
+  circle(0, 0, r, '#fff4c4');
+  circle(-r * .45, -r * .4, r * .16, 'rgba(225,205,140,.55)');
+  circle(r * .5, -r * .2, r * .11, 'rgba(225,205,140,.55)');
+  circle(r * .35, r * .55, r * .13, 'rgba(225,205,140,.55)');
+  face(0, r * .12, r / 52, { mood: 'content' });
+  ctx.restore();
+}
+
+function drawRainbow(cx, cy, r, prog, alpha = 1, band = 26) {
+  const cols = ['#ff5a5f', '#ff9f43', '#ffd93d', '#6bcb77', '#4d96ff', '#9b5de5'];
+  ctx.save(); ctx.globalAlpha *= alpha; ctx.lineWidth = band + 1; ctx.lineCap = 'butt';
+  cols.forEach((c, i) => {
+    ctx.beginPath(); ctx.strokeStyle = c;
+    ctx.arc(cx, cy, r - i * band, Math.PI, Math.PI + Math.PI * clamp(prog, 0, 1)); ctx.stroke();
+  });
+  ctx.restore();
+}
+
+/* Plantinha que cresce (g: 0..1) e floresce (b: 0..1) */
+function drawPlant(x, y, g, b, t, col) {
+  ellipse(x, y + 4, 44, 13, '#8b5a3c');
+  const h = 18 + 210 * g, sw = Math.sin(t * 1.6 + x * .01) * 8 * g;
+  const tx = x + sw, ty = y - h, cx = x - 14 * g, cy = y - h * .5;
+  ctx.save();
+  ctx.strokeStyle = '#3ea34a'; ctx.lineWidth = 8 + 5 * g; ctx.lineCap = 'round';
+  ctx.beginPath(); ctx.moveTo(x, y); ctx.quadraticCurveTo(cx, cy, tx, ty); ctx.stroke();
+  const leaf = (u, side, size) => {
+    const [lx, ly] = qpt(x, y, cx, cy, tx, ty, u);
+    ctx.save(); ctx.translate(lx, ly); ctx.rotate(side * -.55 + Math.sin(t * 2 + u * 5) * .08);
+    ellipse(side * size * .9, 0, size, size * .45, '#5cc85a');
+    ctx.strokeStyle = '#3ea34a'; ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(side * size * 1.6, 0); ctx.stroke();
+    ctx.restore();
+  };
+  if (g < .3) { const s = 12 + 50 * g; leaf(.96, -1, s); leaf(.96, 1, s); }
+  else {
+    const k = Math.min(1, (g - .3) * 2.2);
+    leaf(.3, -1, 22 + 16 * k); leaf(.5, 1, 22 + 16 * k);
+    if (g > .6) leaf(.72, -1, 18 + 14 * k);
+  }
+  if (b > 0) {
+    for (let i = 0; i < 8; i++) {
+      const a = i * Math.PI / 4 + t * .2;
+      ellipse(tx + Math.cos(a) * 30 * b, ty + Math.sin(a) * 30 * b, 24 * b, 15 * b, col, a);
+    }
+    circle(tx, ty, 25 * b, '#ffd93d');
+    face(tx, ty + 2, .55 * b, { blink: blink(t, x) });
+  } else if (g > .55) {
+    const k = (g - .55) / .45;
+    ellipse(tx, ty, 10 + 6 * k, 15 + 8 * k, '#5cc85a');
+    ellipse(tx, ty - 8 - 6 * k, 7 + 4 * k, 8 + 5 * k, col);
+  }
+  ctx.restore();
+}
+
+function drawSmallFlower(x, y, open, col, t, s = 1) {
+  ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
+  ctx.strokeStyle = '#3ea34a'; ctx.lineWidth = 5; ctx.lineCap = 'round';
+  const sw = Math.sin(t * 1.5 + x) * 3;
+  ctx.beginPath(); ctx.moveTo(0, 0); ctx.quadraticCurveTo(-4, -22, sw, -44); ctx.stroke();
+  ellipse(-9, -16, 10, 5, '#5cc85a', -.5);
+  const r = 5 + 9 * open;
+  for (let i = 0; i < 5; i++) { const a = i * TAU / 5 - Math.PI / 2; circle(sw + Math.cos(a) * r * .9, -44 + Math.sin(a) * r * .9, r * .75, col); }
+  circle(sw, -44, 5 + 2 * open, '#ffd93d');
+  ctx.restore();
+}
+
+function drawTuft(x, y, col = '#4fa83a') {
+  ctx.save(); ctx.strokeStyle = col; ctx.lineWidth = 5; ctx.lineCap = 'round';
+  for (const d of [-10, 0, 10]) { ctx.beginPath(); ctx.moveTo(x + d * .4, y); ctx.quadraticCurveTo(x + d, y - 14, x + d * 1.6, y - 22); ctx.stroke(); }
+  ctx.restore();
+}
+
+function drawButterfly(x, y, t, col, s = 1) {
+  const f = Math.abs(Math.sin(t * 13)) * .8 + .2;
+  ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
+  ctx.save(); ctx.scale(f, 1);
+  ellipse(-15, -8, 15, 19, col, -.4); ellipse(15, -8, 15, 19, col, .4);
+  ellipse(-11, 11, 10, 12, col, .3); ellipse(11, 11, 10, 12, col, -.3);
+  ctx.globalAlpha *= .6; circle(-15, -10, 5, '#fff'); circle(15, -10, 5, '#fff');
+  ctx.restore();
+  ellipse(0, 0, 4.5, 15, '#5a3a2a');
+  ctx.restore();
+}
+
+function drawPalm(x, y, s, t) {
+  ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
+  ctx.strokeStyle = '#b07a4a'; ctx.lineWidth = 24; ctx.lineCap = 'round';
+  ctx.beginPath(); ctx.moveTo(0, 0); ctx.quadraticCurveTo(-24, -110, 26, -220); ctx.stroke();
+  ctx.translate(26, -220);
+  for (const a of [-2.75, -2.15, -1.45, -.8, -.15]) {
+    ctx.save(); ctx.rotate(a + Math.sin(t * 1.3 + a) * .05);
+    ellipse(70, 8, 76, 19, '#3fae4a', .18); ctx.restore();
+  }
+  circle(-8, 12, 11, '#8b5a2b'); circle(10, 16, 11, '#8b5a2b');
+  ctx.restore();
+}
+
+/* Mãozinha que aparece nas dicas */
+function drawHand(x, y, press = 0, alpha = 1) {
+  ctx.save(); ctx.globalAlpha *= alpha; ctx.translate(x, y);
+  if (press > 0) circle(0, 0, 36, `rgba(255,255,255,${.5 * press})`);
+  ctx.rotate(-.35); const s = 1 - press * .1; ctx.scale(s, s);
+  const shapes = () => {
+    ctx.beginPath();
+    rrPath(-13, -4, 26, 74, 13);
+    rrPath(-30, 48, 64, 74, 26);
+    rrPath(-46, 64, 34, 22, 11);
+    rrPath(10, 40, 18, 30, 9); rrPath(22, 46, 16, 28, 8);
+  };
+  ctx.shadowColor = 'rgba(0,0,0,.25)'; ctx.shadowBlur = 10;
+  ctx.lineWidth = 9; ctx.strokeStyle = '#7a4a2a'; ctx.lineJoin = 'round'; shapes(); ctx.stroke();
+  ctx.shadowBlur = 0; ctx.fillStyle = '#ffe0c0'; shapes(); ctx.fill();
+  ctx.restore();
+}
+
+</script>
+<script>
+/* =====================================================================
+   Fenômenos da Natureza — desenhos extras (neve, praia, ursinho)
+   ===================================================================== */
+"use strict";
+
+/* ---------- Desenhos extras usados nas novas cenas ---------- */
+function drawFlake(x, y, r, rot) {
+  ctx.save(); ctx.translate(x, y); ctx.rotate(rot);
+  ctx.strokeStyle = '#fff'; ctx.lineWidth = Math.max(2, r * .25); ctx.lineCap = 'round';
+  for (let i = 0; i < 6; i++) {
+    ctx.rotate(Math.PI / 3); ctx.beginPath();
+    ctx.moveTo(0, 0); ctx.lineTo(0, -r);
+    ctx.moveTo(0, -r * .55); ctx.lineTo(r * .3, -r * .8);
+    ctx.moveTo(0, -r * .55); ctx.lineTo(-r * .3, -r * .8); ctx.stroke();
+  }
+  ctx.restore();
+}
+function drawDroplet(x, y, s, t, col = '#4aa8ff', withFace = true) {
+  ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
+  ctx.beginPath(); ctx.moveTo(0, -34); ctx.bezierCurveTo(14, -14, 26, 0, 26, 12);
+  ctx.arc(0, 12, 26, 0, Math.PI); ctx.bezierCurveTo(-26, 0, -14, -14, 0, -34); ctx.closePath();
+  ctx.fillStyle = col; ctx.fill();
+  ellipse(-9, 2, 6, 10, 'rgba(255,255,255,.6)', .4);
+  if (withFace) face(0, 15, .42, { blink: blink(t, x * .01) });
+  ctx.restore();
+}
+function drawFish(x, y, a, col = '#ff9f43') {
+  ctx.save(); ctx.translate(x, y); ctx.rotate(a);
+  ctx.beginPath(); ctx.moveTo(-20, 0); ctx.lineTo(-40, -15); ctx.lineTo(-40, 15); ctx.closePath(); ctx.fillStyle = col; ctx.fill();
+  ellipse(0, 0, 27, 15, col); circle(12, -4, 4, '#3b2b2b'); circle(13, -5, 1.4, '#fff');
+  ctx.restore();
+}
+function drawShell(x, y, kind, col, s = 1, rot = 0) {
+  ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s, s);
+  if (kind === 'star') {
+    starPath(0, 0, 32, 0, 5, .48); ctx.fillStyle = col; ctx.fill();
+    ctx.lineJoin = 'round'; ctx.lineWidth = 4; ctx.strokeStyle = 'rgba(0,0,0,.12)'; ctx.stroke();
+    face(0, 4, .36, {});
+  } else if (kind === 'snail') {
+    circle(0, 0, 26, col);
+    ctx.strokeStyle = 'rgba(255,255,255,.85)'; ctx.lineWidth = 4; ctx.beginPath();
+    for (let a = 0; a < TAU * 2.2; a += .2) { const r = 2 + a * 1.6; ctx.lineTo(Math.cos(a) * r, Math.sin(a) * r); }
+    ctx.stroke();
+  } else {
+    ctx.beginPath(); ctx.moveTo(0, 22); ctx.arc(0, 0, 32, Math.PI * 1.1, Math.PI * 1.9); ctx.closePath();
+    ctx.fillStyle = col; ctx.fill();
+    ctx.strokeStyle = 'rgba(255,255,255,.75)'; ctx.lineWidth = 3; ctx.lineCap = 'round';
+    for (let k = 1; k < 5; k++) { const a = Math.PI * (1.1 + .8 * k / 5); ctx.beginPath(); ctx.moveTo(0, 20); ctx.lineTo(Math.cos(a) * 29, Math.sin(a) * 29); ctx.stroke(); }
+    rr(-9, 16, 18, 10, 4, col);
+  }
+  ctx.restore();
+}
+function drawCrab(x, y, s = 1) {
+  ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
+  ctx.strokeStyle = '#e8483f'; ctx.lineWidth = 6; ctx.lineCap = 'round';
+  for (const sx of [-1, 1]) {
+    ctx.beginPath(); ctx.moveTo(sx * 12, -14); ctx.lineTo(sx * 16, -36); ctx.stroke();
+    ctx.beginPath(); ctx.moveTo(sx * 34, 0); ctx.lineTo(sx * 52, -16); ctx.stroke();
+    ctx.beginPath(); ctx.moveTo(sx * 30, 12); ctx.lineTo(sx * 44, 26); ctx.stroke();
+  }
+  circle(-52, -22, 13, '#ff6b5f'); circle(52, -22, 13, '#ff6b5f'); ellipse(0, 0, 42, 26, '#ff6b5f');
+  for (const sx of [-1, 1]) { circle(sx * 16, -40, 9, '#fff'); circle(sx * 16, -40, 4.5, '#3b2b2b'); }
+  ctx.strokeStyle = '#3b2b2b'; ctx.lineWidth = 3.5; ctx.beginPath(); ctx.arc(0, 2, 10, .2 * Math.PI, .8 * Math.PI); ctx.stroke();
+  ctx.restore();
+}
+function drawPine(x, y, s, snow) {
+  ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
+  rr(-14, -40, 28, 50, 6, '#8b5a2b');
+  for (let i = 0; i < 3; i++) {
+    const b = -30 - i * 62, hw = 95 - i * 22, tip = b - 115;
+    ctx.beginPath(); ctx.moveTo(-hw, b); ctx.lineTo(0, tip); ctx.lineTo(hw, b); ctx.closePath(); ctx.fillStyle = '#2f8f5b'; ctx.fill();
+    if (snow > 0) {
+      ctx.save(); ctx.globalAlpha *= snow; ctx.beginPath();
+      ctx.moveTo(-hw * .45, tip + 52); ctx.lineTo(0, tip); ctx.lineTo(hw * .45, tip + 52); ctx.quadraticCurveTo(0, tip + 40, -hw * .45, tip + 52);
+      ctx.fillStyle = '#fff'; ctx.fill(); ctx.restore();
+    }
+  }
+  ctx.restore();
+}
+function drawTree(x, y, s, snowA = 0) {
+  ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
+  rr(-16, -120, 32, 125, 12, '#8b5a2b');
+  for (const [ox, oy, r] of [[0, -190, 85], [-60, -140, 60], [60, -140, 60]]) circle(ox, oy, r, '#4caf50');
+  if (snowA > 0) { ctx.globalAlpha *= snowA; ellipse(0, -258, 55, 20, '#fff'); ellipse(-62, -192, 36, 14, '#fff'); ellipse(62, -192, 36, 14, '#fff'); }
+  ctx.restore();
+}
+function drawSnowball(x, y, r) {
+  const g = ctx.createRadialGradient(x - r * .35, y - r * .4, r * .1, x, y, r);
+  g.addColorStop(0, '#ffffff'); g.addColorStop(1, '#d3def2');
+  circle(x, y, r, g);
+  ctx.strokeStyle = 'rgba(140,160,200,.45)'; ctx.lineWidth = 3; ctx.beginPath(); ctx.arc(x, y, r, 0, TAU); ctx.stroke();
+}
+function drawHat(x, y) { rr(x - 36, y - 74, 72, 70, 8, '#2d2d3a'); rr(x - 36, y - 26, 72, 14, 2, '#ff5a5f'); rr(x - 58, y - 10, 116, 16, 8, '#2d2d3a'); }
+function drawCarrot(x, y) {
+  ctx.beginPath(); ctx.moveTo(x - 4, y - 10); ctx.lineTo(x + 50, y + 2); ctx.lineTo(x - 4, y + 10); ctx.closePath();
+  ctx.fillStyle = '#ff8c1a'; ctx.fill();
+  ctx.strokeStyle = 'rgba(160,70,0,.45)'; ctx.lineWidth = 3; ctx.lineCap = 'round';
+  for (const k of [12, 26]) { ctx.beginPath(); ctx.moveTo(x + k, y - 6); ctx.lineTo(x + k + 4, y + 1); ctx.stroke(); }
+}
+function drawScarf(x, y) {
+  rr(x - 60, y - 14, 120, 28, 14, '#ff5a5f'); rr(x + 16, y, 28, 66, 12, '#ff5a5f');
+  ctx.fillStyle = '#ffd93d'; ctx.fillRect(x - 30, y - 14, 10, 28); ctx.fillRect(x + 2, y - 14, 10, 28); ctx.fillRect(x + 16, y + 40, 28, 8);
+}
+/* Objetos do ursinho */
+function icoGlasses(x, y, s) {
+  ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
+  ctx.strokeStyle = '#2b2b3a'; ctx.lineWidth = 5; ctx.lineCap = 'round';
+  ctx.beginPath(); ctx.moveTo(-8, -4); ctx.quadraticCurveTo(0, -11, 8, -4); ctx.stroke();
+  rr(-46, -16, 40, 30, 13, '#2b2b3a'); rr(6, -16, 40, 30, 13, '#2b2b3a');
+  ellipse(-33, -7, 7, 4, 'rgba(255,255,255,.6)', -.4); ellipse(19, -7, 7, 4, 'rgba(255,255,255,.6)', -.4);
+  ctx.restore();
+}
+function umbrellaAt(x, y, r) {
+  ctx.save(); ctx.translate(x, y);
+  ctx.strokeStyle = '#6b4a3a'; ctx.lineWidth = Math.max(4, r * .09); ctx.lineCap = 'round';
+  ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(0, r * 1.3); ctx.arc(-r * .14, r * 1.3, r * .14, 0, Math.PI); ctx.stroke();
+  const cols = ['#ff5a5f', '#ffd93d', '#4d96ff', '#6bcb77'];
+  for (let i = 0; i < 4; i++) {
+    ctx.beginPath(); ctx.moveTo(0, 0); ctx.arc(0, 0, r, Math.PI + i * Math.PI / 4, Math.PI + (i + 1) * Math.PI / 4); ctx.closePath();
+    ctx.fillStyle = cols[i]; ctx.fill();
+  }
+  circle(0, -r, r * .08, '#6b4a3a');
+  ctx.restore();
+}
+function icoBeanie(x, y, s) {
+  ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
+  ctx.beginPath(); ctx.arc(0, 12, 40, Math.PI, 0); ctx.closePath(); ctx.fillStyle = '#ff5a5f'; ctx.fill();
+  ctx.fillStyle = 'rgba(255,255,255,.3)'; for (const k of [-18, 0, 18]) ctx.fillRect(k - 3, -22 + Math.abs(k) * .5, 6, 32 - Math.abs(k) * .5);
+  rr(-44, 6, 88, 18, 9, '#ffd93d'); circle(0, -30, 12, '#ffd93d');
+  ctx.restore();
+}
+function icoKite(x, y, s, t) {
+  ctx.save(); ctx.translate(x, y); ctx.scale(s, s); ctx.rotate(Math.sin(t * 2) * .12);
+  const pts = [[0, -40], [30, -4], [0, 40], [-30, -4]], cols = ['#ff5a5f', '#ffd93d', '#4d96ff', '#6bcb77'];
+  for (let i = 0; i < 4; i++) {
+    const a = pts[i], b = pts[(i + 1) % 4];
+    ctx.beginPath(); ctx.moveTo(0, -4); ctx.lineTo(a[0], a[1]); ctx.lineTo(b[0], b[1]); ctx.closePath(); ctx.fillStyle = cols[i]; ctx.fill();
+  }
+  ctx.strokeStyle = '#6b4a3a'; ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(0, 40);
+  for (let k = 1; k <= 4; k++) ctx.lineTo(Math.sin(t * 4 + k) * 8, 40 + k * 14);
+  ctx.stroke();
+  for (let k = 1; k <= 3; k++) {
+    const bx = Math.sin(t * 4 + k) * 8, by = 40 + k * 14; ctx.fillStyle = cols[k];
+    ctx.beginPath(); ctx.moveTo(bx, by); ctx.lineTo(bx - 9, by - 6); ctx.lineTo(bx - 9, by + 6); ctx.closePath(); ctx.fill();
+    ctx.beginPath(); ctx.moveTo(bx, by); ctx.lineTo(bx + 9, by - 6); ctx.lineTo(bx + 9, by + 6); ctx.closePath(); ctx.fill();
+  }
+  ctx.restore();
+}
+/* Ursinho (o.wear: 'sun' | 'rain' | 'snow' | 'wind') */
+function drawBear(x, y, t, o = {}) {
+  const fur = '#b5835a', light = '#efcfa8', dark = '#946640', w = o.wear;
+  const armUp = w === 'rain' || w === 'wind';
+  ctx.save(); ctx.translate(x, y - (o.bounce || 0));
+  ellipse(-48, 168, 42, 26, dark); ellipse(48, 168, 42, 26, dark);
+  ellipse(-104, 70, 30, 54, fur, .45);
+  if (armUp) ellipse(108, -20, 28, 56, fur, -.35); else ellipse(104, 70, 30, 54, fur, -.45);
+  ellipse(0, 85, 108, 102, fur); ellipse(0, 100, 64, 64, light);
+  // cabeça
+  ctx.save(); ctx.translate(0, -70); ctx.rotate(o.tilt || 0);
+  circle(-74, -72, 32, fur); circle(74, -72, 32, fur); circle(-74, -72, 17, light); circle(74, -72, 17, light);
+  circle(0, 0, 102, fur); ellipse(0, 38, 48, 36, light);
+  const closed = o.happy || o.squint || o.blink;
+  ctx.strokeStyle = '#3b2b2b'; ctx.lineCap = 'round'; ctx.lineWidth = 6;
+  for (const s of [-1, 1]) {
+    if (closed && w !== 'sun') { ctx.beginPath(); ctx.arc(s * 36, -8, 10, 1.15 * Math.PI, 1.85 * Math.PI); ctx.stroke(); }
+    else { circle(s * 36, -12, 12, '#3b2b2b'); circle(s * 36 + 4, -16, 4, '#fff'); }
+  }
+  ellipse(-62, 22, 14, 8, 'rgba(255,143,163,.55)'); ellipse(62, 22, 14, 8, 'rgba(255,143,163,.55)');
+  ellipse(0, 22, 15, 11, '#3b2b2b'); ellipse(-4, 18, 5, 3, 'rgba(255,255,255,.6)');
+  ctx.lineWidth = 5;
+  if (o.happy) ellipse(0, 50, 14, 12, '#8a3443');
+  else if (o.hmm) { ctx.beginPath(); ctx.moveTo(-12, 52); ctx.quadraticCurveTo(0, 46, 12, 52); ctx.stroke(); }
+  else { ctx.beginPath(); ctx.arc(-10, 36, 10, .15 * Math.PI, .85 * Math.PI); ctx.stroke(); ctx.beginPath(); ctx.arc(10, 36, 10, .15 * Math.PI, .85 * Math.PI); ctx.stroke(); }
+  if (w === 'sun') icoGlasses(0, -12, 1.3);
+  if (w === 'snow') icoBeanie(0, -86, 2.2);
+  ctx.restore();
+  if (w === 'snow') {
+    rr(-86, 2, 172, 34, 17, '#ff5a5f'); rr(36, 22, 32, 82, 14, '#ff5a5f');
+    ctx.fillStyle = '#ffd93d'; ctx.fillRect(-40, 2, 12, 34); ctx.fillRect(0, 2, 12, 34); ctx.fillRect(36, 80, 32, 10);
+  }
+  if (w === 'rain') { ctx.save(); ctx.translate(127, -73); ctx.rotate(-.3); umbrellaAt(0, -210, 150); ctx.restore(); }
+  if (w === 'wind') {
+    ctx.strokeStyle = 'rgba(90,70,60,.8)'; ctx.lineWidth = 3;
+    ctx.beginPath(); ctx.moveTo(127, -73); ctx.quadraticCurveTo(250, -100, 330, -258); ctx.stroke();
+    icoKite(330, -330, 1.8, t);
+  }
+  if (armUp) circle(127, -73, 22, light);
+  ctx.restore();
+}
+
+</script>
+<script>
+/* =====================================================================
+   Fenômenos da Natureza — sistema de partículas
+   ===================================================================== */
+"use strict";
+
+/* ---------------- Partículas ---------------- */
+const P = [];
+function addP(o) {
+  if (P.length > 700) P.shift();
+  P.push(Object.assign({ type: 'circle', x: 0, y: 0, vx: 0, vy: 0, g: 0, drag: 0, life: 1, decay: .02, size: 8, rot: 0, vr: 0, grow: 0, color: '#fff' }, o));
+}
+function sparkle(x, y, n = 8) {
+  for (let i = 0; i < n; i++) {
+    const a = rand(0, TAU), sp = rand(2, 6);
+    addP({ type: 'sparkle', x, y, vx: Math.cos(a) * sp, vy: Math.sin(a) * sp, size: rand(8, 16), color: pick(['#fff', '#fff6a8', '#ffd93d']), decay: .03, drag: .95, vr: rand(-.1, .1) });
+  }
+}
+function confetti(x, y, n = 60) {
+  for (let i = 0; i < n; i++) {
+    addP({ type: pick(['confetti', 'star', 'confetti', 'heart']), x: x + rand(-40, 40), y, vx: rand(-13, 13), vy: rand(-16, -3), g: .32, drag: .99,
+      size: rand(12, 22), color: pick(COLORS), decay: rand(.008, .014), rot: rand(0, TAU), vr: rand(-.2, .2) });
+  }
+}
+function updP(dt) {
+  for (let i = P.length - 1; i >= 0; i--) {
+    const p = P[i];
+    p.vy += p.g * dt;
+    if (p.drag) { const k = Math.pow(p.drag, dt); p.vx *= k; p.vy *= k; }
+    p.x += p.vx * dt; p.y += p.vy * dt; p.rot += p.vr * dt;
+    if (p.grow) p.size += p.grow * dt;
+    p.life -= p.decay * dt;
+    if (p.life <= 0 || p.y > V.y1 + 200 || p.y < V.y0 - 400) P.splice(i, 1);
+  }
+}
+function drawBubble(x, y, r, t) {
+  const g = ctx.createRadialGradient(x - r * .3, y - r * .3, r * .1, x, y, r);
+  g.addColorStop(0, 'rgba(255,255,255,.75)'); g.addColorStop(.7, 'rgba(200,235,255,.25)'); g.addColorStop(1, 'rgba(255,160,230,.6)');
+  circle(x, y, r, g);
+  ctx.strokeStyle = 'rgba(255,255,255,.9)'; ctx.lineWidth = 3;
+  ctx.beginPath(); ctx.arc(x, y, r, 0, TAU); ctx.stroke();
+  ellipse(x - r * .38, y - r * .38, r * .22, r * .13, 'rgba(255,255,255,.95)', -.7);
+}
+function drawP(t) {
+  for (const p of P) {
+    ctx.save(); ctx.globalAlpha = clamp(p.life, 0, 1); ctx.translate(p.x, p.y);
+    switch (p.type) {
+      case 'star': ctx.rotate(p.rot); ctx.fillStyle = p.color; starPath(0, 0, p.size); ctx.fill(); break;
+      case 'sparkle': ctx.rotate(p.rot); ctx.fillStyle = p.color; starPath(0, 0, p.size, 0, 4, .3); ctx.fill(); break;
+      case 'heart': ctx.rotate(p.rot * .3); ctx.fillStyle = p.color; heartPath(0, 0, p.size); ctx.fill(); break;
+      case 'confetti': ctx.rotate(p.rot); ctx.fillStyle = p.color; ctx.fillRect(-p.size / 2, -p.size / 4, p.size, p.size / 2); break;
+      case 'bubble': drawBubble(Math.sin(t * 2 + p.size) * 4, 0, p.size, t); break;
+      case 'smoke': circle(0, 0, p.size, p.color); break;
+      case 'leaf': ctx.rotate(p.rot); ellipse(0, 0, p.size, p.size * .5, p.color); break;
+      case 'streak': {
+        ctx.strokeStyle = p.color; ctx.lineWidth = 6; ctx.lineCap = 'round';
+        const L = p.size * (p.vx < 0 ? -1 : 1);
+        ctx.beginPath(); ctx.moveTo(0, 0); ctx.quadraticCurveTo(-L * .5, -10, -L, 0); ctx.stroke(); break;
+      }
+      case 'shoot': {
+        const g = ctx.createLinearGradient(0, 0, -p.vx * 14, -p.vy * 14);
+        g.addColorStop(0, 'rgba(255,255,255,1)'); g.addColorStop(1, 'rgba(255,255,255,0)');
+        ctx.strokeStyle = g; ctx.lineWidth = 6; ctx.lineCap = 'round';
+        ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(-p.vx * 14, -p.vy * 14); ctx.stroke();
+        ctx.fillStyle = '#fff6a8'; starPath(0, 0, p.size); ctx.fill(); break;
+      }
+      case 'text': ctx.fillStyle = p.color; ctx.font = `bold ${p.size}px ${FONT}`; ctx.textAlign = 'center'; ctx.fillText(p.txt, 0, 0); break;
+      default: circle(0, 0, p.size, p.color);
+    }
+    ctx.restore();
+  }
+}
+
+/* Nuvens de fundo que passeiam */
+function mkClouds(n, y0, y1) {
+  const a = []; for (let i = 0; i < n; i++) a.push({ x: rand(-200, 1800), y: rand(y0, y1), s: rand(.45, .8), sp: rand(.15, .4) });
+  return a;
+}
+function updClouds(list, dt, extra = 0) {
+  for (const c of list) {
+    c.x += (c.sp + extra) * dt;
+    if (c.x > V.x1 + 220) c.x = V.x0 - 200;
+    if (c.x < V.x0 - 240) c.x = V.x1 + 200;
+  }
+}
+function drawClouds(list, color = 'rgba(255,255,255,.92)') { for (const c of list) drawCloud(c.x, c.y, c.s, { color }); }
+
+</script>
+<script>
+/* =====================================================================
+   Fenômenos da Natureza — dicas visuais (mãozinha)
+   ===================================================================== */
+"use strict";
+
+/* ---------------- Dicas (mãozinha + caminho pontilhado) ---------------- */
+let hintShow = 0, hintT = 0, idle = 0;
+function pokeHint() { hintShow = 3.6; hintT = 0; Snd.hint(); }
+function drawHint(h) {
+  const cyc = 1.8, p = (hintT % cyc) / cyc;
+  ctx.save(); ctx.globalAlpha = Math.min(1, hintShow * 2, hintT * 3);
+  if (h.tap) {
+    const [x, y] = h.path(0);
+    ctx.strokeStyle = `rgba(255,255,255,${1 - p})`; ctx.lineWidth = 8;
+    ctx.beginPath(); ctx.arc(x, y, 24 + p * 80, 0, TAU); ctx.stroke();
+    const pr = Math.max(0, Math.sin(p * TAU));
+    drawHand(x + 6, y + 6 + (1 - pr) * 18, pr);
+  } else {
+    ctx.shadowColor = 'rgba(0,0,0,.2)'; ctx.shadowBlur = 6;
+    for (let k = 0; k <= 16; k++) {
+      const u = k / 16, [x, y] = h.path(u);
+      const lit = ((u - p) % 1 + 1) % 1 < .2 ? 1 : .55;
+      circle(x, y, 8, `rgba(255,255,255,${lit})`);
+    }
+    const [ax, ay] = h.path(.94), [bx, by] = h.path(1.06), an = Math.atan2(by - ay, bx - ax);
+    ctx.save(); ctx.translate(bx, by); ctx.rotate(an); ctx.fillStyle = '#fff';
+    ctx.beginPath(); ctx.moveTo(26, 0); ctx.lineTo(-14, -24); ctx.lineTo(-14, 24); ctx.closePath(); ctx.fill(); ctx.restore();
+    ctx.shadowBlur = 0;
+    const u = p < .15 ? 0 : p < .8 ? ease((p - .15) / .65) : 1;
+    const press = p < .8 ? 1 : Math.max(0, 1 - (p - .8) / .1);
+    const [hx, hy] = h.path(u);
+    drawHand(hx, hy, press, p > .9 ? 1 - (p - .9) / .1 : 1);
+  }
+  ctx.restore();
+}
+
+</script>
+<script>
+/* =====================================================================
+   Fenômenos da Natureza — comemoração e painel de Parabéns
+   ===================================================================== */
+"use strict";
+
+/* ---------------- Comemoração ---------------- */
+const celeb = { active: false, t: 0 };
+const won = new Array(8).fill(false);
+let allWonSaid = false;
+function celebrate() {
+  won[curIdx] = true; updateNav();
+  Snd.celebrate(); celeb.active = true; celeb.t = 0;
+  confetti(800, 240, 70);
+  document.getElementById('nextBtn').classList.add('glow');
+  // Depois da estrela sorridente, aparece o painel "Parabéns!"
+  const scene = cur;
+  clearTimeout(winTimer);
+  winTimer = setTimeout(() => { if (cur === scene && mode === 'game') showWin(); }, 2800);
+}
+let winTimer = 0;
+/* Painel de vitória: estrelas ganhas + botão grande para o próximo desafio */
+const STAR_SVG = '<svg viewBox="0 0 100 100" class="%c"><path d="M50 5 L62 36 L95 37 L69 58 L78 91 L50 72 L22 91 L31 58 L5 37 L38 36 Z" fill="%f" stroke="%s" stroke-width="6" stroke-linejoin="round"/></svg>';
+const HOME_SVG = '<svg viewBox="0 0 100 100"><path d="M50 14 L88 46 H77 V84 H23 V46 H12 Z" fill="#ff8a5b" stroke="#ff8a5b" stroke-width="6" stroke-linejoin="round"/><rect x="41" y="58" width="18" height="26" rx="6" fill="#fff"/></svg>';
+function showWin() {
+  $('winStars').innerHTML = won.map((w, i) => STAR_SVG.replace('%c', w ? 'on' : '')
+    .replace('%f', w ? '#ffd93d' : '#eee6cf').replace('%s', w ? '#f2a900' : '#d9cfb4')).join('');
+  [...$('winStars').children].forEach((s, i) => s.style.animationDelay = (i * .07) + 's');
+  const last = curIdx === SCENES.length - 1, peek = $('winPeek');
+  if (last) { peek.style.background = '#fff'; peek.innerHTML = HOME_SVG; }
+  else {
+    const b = document.querySelector(`.sceneBtn[data-i="${curIdx + 1}"]`);
+    peek.style.background = b.style.background; peek.innerHTML = b.querySelector('svg.ic').outerHTML;
+  }
+  $('winPanel').classList.remove('hidden');
+  Snd.chime();
+  if (!allWonSaid && won.every(Boolean)) {   // todas as estrelas: festa extra
+    allWonSaid = true;
+    confetti(400, 200, 60); confetti(1200, 200, 60); Snd.celebrate();
+    sayQ('Parabéns! Você ganhou todas as estrelas! Você é um grande explorador da natureza!');
+  } else sayQ(last ? 'Parabéns! Você conseguiu!' : 'Parabéns! Toque na seta verde para o próximo desafio!');
+}
+function hideWin() { $('winPanel').classList.add('hidden'); }
+function drawCeleb(t) {
+  const k = celeb.t;
+  let s = k < .6 ? easeOutBack(k / .6) : k > 2.4 ? Math.max(0, 1 - (k - 2.4) / .5) : 1 + Math.sin((k - .6) * 6) * .04;
+  if (k < 2.4 && Math.random() < .3) sparkle(800 + rand(-160, 160), 230 + rand(-130, 130), 2);
+  ctx.save(); ctx.translate(800, 230); ctx.scale(s, s); ctx.rotate(Math.sin(k * 3) * .08);
+  const g = ctx.createRadialGradient(0, 0, 40, 0, 0, 220);
+  g.addColorStop(0, 'rgba(255,240,150,.7)'); g.addColorStop(1, 'rgba(255,240,150,0)');
+  circle(0, 0, 220, g);
+  starPath(0, 8, 118, 0, 5, .52); ctx.fillStyle = '#ffd93d'; ctx.fill();
+  ctx.lineWidth = 12; ctx.lineJoin = 'round'; ctx.strokeStyle = '#f2a900'; ctx.stroke();
+  face(0, 22, 1.25, { mood: k > 1 && k < 1.3 ? 'content' : 'happy' });
+  ctx.restore();
+}
+
+</script>
+<script>
+/* =====================================================================
+   Fenômenos da Natureza — cena 1: chuva e arco-íris
+   ===================================================================== */
+"use strict";
+
+/* =====================================================================
+   CENA 1 — CHUVA, CRESCIMENTO E ARCO-ÍRIS
+   Desafio: arrastar a nuvem e regar as 3 plantinhas até florescerem.
+   Depois, sol + chuva formam um arco-íris; no modo livre, tocar no chão planta sementes.
+   ===================================================================== */
+const SRain = {
+  intro: 'Arraste a nuvem e regue todas as plantinhas!',
+  gy(x) { return 730 + 22 * Math.sin(x / 230 + 1); },
+  init() {
+    this.done = false;
+    this.cloud = { x: 250, y: 200, hx: 250, hy: 200, drag: false, ox: 0, oy: 0, tx: null, ty: null };
+    // Três plantinhas com sede: é preciso regar TODAS para passar de fase
+    this.plants = [[560, '#ff6fa8'], [960, '#ffd93d'], [1360, '#b46bff']]
+      .map(([x, col]) => ({ x, g: 0, b: 0, col, main: true, lvl: 0 }));
+    this.drops = []; this.dim = 0; this.rainbow = 0; this.flies = []; this.dripT = 0; this.acc = 0;
+    this.raining = false; this.saidGrow = false; this.bloomed = 0;
+    this.bg = mkClouds(3, 90, 260);
+    this.deco = [];
+    for (let x = -300; x < 1900; x += rand(90, 160)) {
+      if (this.plants.some(p => Math.abs(x - p.x) < 120)) continue;
+      this.deco.push({ x, f: Math.random() < .35, col: pick(['#ffd93d', '#ff8fd8', '#fff', '#b46bff']) });
+    }
+  },
+  down(x, y) {
+    const c = this.cloud;
+    if (dist(x, y, c.x, c.y + 10) < 175) { c.drag = true; c.ox = c.x - x; c.oy = c.y - y; c.tx = null; Snd.pop(); return; }
+    for (const f of this.flies) if (dist(x, y, f.x, f.y) < 70) { f.spin = 1; sparkle(f.x, f.y, 10); Snd.twinkle(); return; }
+    // Modo livre: tocar no chão planta uma sementinha nova
+    if (this.done && y > this.gy(x) - 50 && this.plants.length < 9 && x > V.x0 + 60 && x < V.x1 - 60 &&
+        this.plants.every(p => Math.abs(p.x - x) > 110)) {
+      this.plants.push({ x, g: .02, b: 0, col: pick(['#ff6fa8', '#ffd93d', '#b46bff', '#ff9f43', '#4d96ff']), lvl: 0 });
+      Snd.pop(); sparkle(x, this.gy(x), 6); return;
+    }
+    sparkle(x, y, 5); Snd.twinkle();
+  },
+  move(x, y) {
+    const c = this.cloud;
+    if (c.drag) { c.x = clamp(x + c.ox, V.x0 + 130, V.x1 - 130); c.y = clamp(y + c.oy, 120, 460); }
+  },
+  up() {
+    const c = this.cloud; if (!c.drag) return; c.drag = false;
+    if (this.done) return;
+    const m = this.thirsty(c.x);
+    if (m && Math.abs(c.x - m.x) < 230) { c.tx = m.x; c.ty = clamp(c.y, 200, 320); }  // perto de uma planta com sede: encaixa
+    else { c.tx = null; pokeHint(); }                                                  // longe: fica onde está e mostra a dica
+  },
+  /* plantinha com sede mais próxima de x */
+  thirsty(x) {
+    let best = null;
+    for (const p of this.plants) if (p.main && p.g < 1 && (!best || Math.abs(p.x - x) < Math.abs(best.x - x))) best = p;
+    return best;
+  },
+  hint() {
+    if (this.done) return null;
+    const c = this.cloud, m = this.thirsty(c.x); if (!m) return null;
+    return { path: u => [lerp(c.x, m.x, u), lerp(c.y + 20, 290, u)] };
+  },
+  help() { return this.bloomed > 0 ? 'Ainda tem plantinha com sede! Leve a nuvem até ela.' : this.intro; },
+  update(dt, t, dts) {
+    const c = this.cloud;
+    if (c.tx !== null) {
+      const k = 1 - Math.pow(.9, dt);
+      c.x += (c.tx - c.x) * k; c.y += (c.ty - c.y) * k;
+      if (Math.abs(c.tx - c.x) < 1 && Math.abs(c.ty - c.y) < 1) c.tx = null;
+    }
+    const over = this.plants.some(p => p.g < 1 && Math.abs(p.x - c.x) < 150);
+    this.raining = c.drag || over;
+    this.dim += ((this.raining ? 1 : 0) - this.dim) * (1 - Math.pow(.95, dt));
+    updClouds(this.bg, dt);
+
+    if (this.raining) {
+      this.acc += .9 * dt;
+      while (this.acc >= 1) { this.acc--; this.drops.push({ x: c.x + rand(-95, 95), y: c.y + 60 + rand(0, 20), vy: rand(6, 9) }); }
+      this.dripT -= dts; if (this.dripT <= 0) { Snd.drip(); this.dripT = rand(.08, .18); }
+    }
+    for (let i = this.drops.length - 1; i >= 0; i--) {
+      const d = this.drops[i];
+      d.vy = Math.min(d.vy + .4 * dt, 18); d.y += d.vy * dt;
+      const gy = this.gy(d.x);
+      if (d.y >= gy - 4) {
+        this.drops.splice(i, 1);
+        addP({ x: d.x, y: gy - 4, vx: rand(-2, 2), vy: rand(-4, -2), g: .3, size: 4, color: '#8ccfff', decay: .07 });
+        for (const p of this.plants) {
+          if (Math.abs(p.x - d.x) < 75 && p.g < 1) {
+            p.g = Math.min(1, p.g + (p.main ? .0065 : .012));
+            const lvl = Math.floor(p.g * 4);
+            if (lvl > p.lvl) {
+              p.lvl = lvl; Snd.grow(); sparkle(p.x, gy - (20 + 210 * p.g), 8);
+              if (p.main && lvl === 1 && !this.saidGrow) { this.saidGrow = true; say('Olha! A plantinha está crescendo!'); }
+            }
+          }
+        }
+      }
+    }
+    for (const p of this.plants) {
+      if (p.g >= 1 && p.b < 1) {
+        p.b = Math.min(1, p.b + .025 * dt);
+        if (p.b >= 1) {
+          sparkle(p.x, this.gy(p.x) - 228, 14);
+          if (p.main && !this.done) {
+            this.bloomed++; Snd.count(this.bloomed);
+            const left = this.plants.filter(q => q.main && q.b < 1).length;
+            if (left === 0) this.win();
+            else say(this.bloomed === 1 ? 'Uma flor! Agora regue as outras plantinhas.' : 'Mais uma! Falta só uma plantinha!');
+          }
+        }
+      }
+    }
+    if (this.done) this.rainbow = Math.min(1, this.rainbow + .008 * dt);
+    for (const f of this.flies) {
+      f.ph += dts; f.spin = Math.max(0, f.spin - dts);
+      f.x = f.cx + Math.sin(f.ph * .7 + f.o) * f.rx;
+      f.y = f.cy + Math.sin(f.ph * 1.3 + f.o) * 60 - f.spin * 40;
+    }
+  },
+  win() {
+    this.done = true; celebrate();
+    say('Chuva e sol juntos fazem o arco-íris!');
+    ['#ff8fd8', '#ffd93d', '#8fd3ff'].forEach(col =>
+      this.flies.push({ cx: rand(450, 1250), cy: rand(380, 540), rx: rand(150, 320), o: rand(0, 6), ph: 0, x: 0, y: 0, col, spin: 0 }));
+  },
+  draw(t) {
+    const d = this.dim * .55;
+    skyGrad(css(mixA('#5ec4ff', '#9db4cf', d)), css(mixA('#d8f3ff', '#e2e8f0', d)));
+    drawSun(1400, 170, 70, t);
+    if (this.rainbow > 0) drawRainbow(800, this.gy(800) + 60, 660, ease(this.rainbow), .9);
+    drawClouds(this.bg);
+    groundPath(x => 620 + 40 * Math.sin(x / 300), '#a6e38f');
+    const gg = ctx.createLinearGradient(0, 680, 0, 900);
+    gg.addColorStop(0, '#76cc52'); gg.addColorStop(1, '#4fa83a');
+    groundPath(x => this.gy(x), gg);
+    for (const k of this.deco) {
+      const y = this.gy(k.x) + 20;
+      if (k.f) drawSmallFlower(k.x, y, 1, k.col, t, .8); else drawTuft(k.x, y);
+    }
+    // Alvo brilhante sob cada plantinha com sede
+    if (!this.done) {
+      const pul = .5 + .5 * Math.sin(t * 4), near = this.thirsty(this.cloud.x);
+      for (const m of this.plants) if (m.main && m.g < 1) {
+        ctx.save(); ctx.globalAlpha = .3 + .3 * pul; ellipse(m.x, this.gy(m.x) + 4, 95 + pul * 12, 24, '#fff7b0'); ctx.restore();
+      }
+      if (this.cloud.drag && near) {
+        ctx.save(); ctx.globalAlpha = .45 + .25 * pul; ctx.setLineDash([14, 16]); ctx.lineDashOffset = -t * 30;
+        ctx.strokeStyle = '#fff'; ctx.lineWidth = 7; ctx.beginPath(); ctx.ellipse(near.x, 290, 150, 95, 0, 0, TAU); ctx.stroke(); ctx.restore();
+      }
+      // contador: uma florzinha acende para cada planta que floresceu
+      this.plants.filter(p => p.main).forEach((p, i) => {
+        const x = 800 + (i - 1) * 78, on = p.b >= 1;
+        circle(x, 62, 34, on ? 'rgba(255,255,255,.95)' : 'rgba(255,255,255,.55)');
+        drawSmallFlower(x, 96, on ? 1 : .7, on ? p.col : '#bdb6c9', t, .8);
+      });
+    }
+    for (const p of this.plants) drawPlant(p.x, this.gy(p.x), p.g, p.b, t, p.col);
+    ctx.fillStyle = '#4aa8ff';
+    for (const dr of this.drops) {
+      ctx.beginPath(); ctx.moveTo(dr.x, dr.y - 14);
+      ctx.quadraticCurveTo(dr.x + 7, dr.y, dr.x, dr.y + 4); ctx.quadraticCurveTo(dr.x - 7, dr.y, dr.x, dr.y - 14); ctx.fill();
+    }
+    const c = this.cloud;
+    drawCloud(c.x, c.y, c.drag ? 1.06 : 1 + Math.sin(t * 2) * .015,
+      { face: true, mood: c.drag ? 'wow' : 'happy', blink: blink(t, 1), color: this.raining ? '#eef3fa' : '#fff' });
+    for (const f of this.flies) drawButterfly(f.x, f.y, t, f.col, 1 + f.spin * .4);
+  }
+};
+
+</script>
+<script>
+/* =====================================================================
+   Fenômenos da Natureza — cena 2: vento
+   ===================================================================== */
+"use strict";
+
+/* =====================================================================
+   CENA 2 — VENTO
+   Deslizar o dedo (ou tocar na nuvem) cria vento. Desafio: resgatar 3 patinhos
+   no caminho e chegar à ilha; uma correnteza leve puxa o barco de volta.
+   ===================================================================== */
+const SWind = {
+  intro: 'Passe o dedo no céu para fazer vento! Pegue os patinhos e leve o barquinho até a ilha!',
+  seaY: 640, target: 1250, wc: { x: 240, y: 170 },
+  init() {
+    this.done = false; this.wind = 0; this.boat = { x: 380, vx: 0 };
+    // Três patinhos boiando no caminho: o barco para um pouquinho para cada um subir
+    this.ducks = [620, 850, 1070].map(x => ({ x, on: false, hop: 0 }));
+    this.aboard = 0;
+    this.pin = 0; this.puff = 0; this.drag = null; this.gustT = 0; this.crab = 0; this.flag = 0;
+    this.leaves = [];
+    for (let i = 0; i < 12; i++) this.leaves.push({ x: rand(-100, 1700), y: rand(200, 560), rot: rand(0, 6), ph: rand(0, 6), col: pick(['#ff9f43', '#ffd93d', '#ff6b6b', '#8bd450']) });
+    this.balloons = [];
+    this.bg = mkClouds(4, 90, 300);
+  },
+  blow() {
+    this.wind = clamp(this.wind + 3.5, -7, 7); this.puff = 1; Snd.whoosh(1);
+    for (let i = 0; i < 9; i++)
+      addP({ type: 'streak', x: this.wc.x + 130 + rand(0, 50), y: this.wc.y + rand(-50, 60), vx: rand(10, 16), vy: rand(-.4, .4), size: rand(60, 120), decay: .02 });
+  },
+  down(x, y) {
+    if (dist(x, y, this.wc.x, this.wc.y) < 165) { this.blow(); return; }
+    if (dist(x, y, 1440, this.seaY - 30) < 75) { this.crab = 1.2; Snd.pop(); sparkle(1440, this.seaY - 60, 6); return; }
+    this.drag = { lx: x, ly: y, moved: 0 };
+  },
+  move(x, y) {
+    const d = this.drag; if (!d) return;
+    const dx = x - d.lx, dy = y - d.ly;
+    d.moved += Math.hypot(dx, dy);
+    this.wind = clamp(this.wind + dx * .012, -7, 7);
+    if (Math.abs(dx) > 3) addP({ type: 'streak', x, y, vx: dx * .6 + Math.sign(dx) * 2, size: clamp(Math.abs(dx) * 2.5, 40, 130), decay: .03 });
+    if (Math.abs(dx) > 12 && this.gustT <= 0) { Snd.whoosh(.8); this.gustT = .35; }
+    d.lx = x; d.ly = y;
+  },
+  up(x, y) {
+    const d = this.drag; this.drag = null;
+    if (!d || d.moved >= 20) return;
+    // Toque simples: no modo livre solta um balão; antes disso, dá um soprinho
+    if (this.done && y < this.seaY - 60) { this.balloons.push({ x, y, col: pick(COLORS), ph: rand(0, 6), s: 0 }); Snd.pop(); }
+    else {
+      this.wind = clamp(this.wind + 1.6, -7, 7); Snd.whoosh(.5);
+      for (let i = 0; i < 4; i++) addP({ type: 'streak', x: x + rand(-20, 20), y: y + rand(-30, 30), vx: rand(8, 12), size: rand(50, 90), decay: .03 });
+    }
+  },
+  hint() {
+    if (this.done) return null;
+    return { path: u => [lerp(480, 1000, u), 420 + Math.sin(u * Math.PI) * -30] };
+  },
+  help() { return this.intro; },
+  update(dt, t, dts) {
+    this.gustT -= dts; this.puff = Math.max(0, this.puff - dts * 1.5);
+    this.wind *= Math.pow(.985, dt);
+    const b = this.boat;
+    // correnteza suave puxa o barco de volta: é preciso continuar soprando
+    const current = this.done ? 0 : -.55;
+    b.vx += (this.wind * 1.1 + current - b.vx) * (1 - Math.pow(.96, dt));
+    b.x += b.vx * dt;
+    if (b.x < 330) { b.x = 330; b.vx = 0; }
+    if (b.x > this.target + 15) { b.x = this.target + 15; b.vx = 0; }
+    for (const d of this.ducks) {
+      d.hop = Math.max(0, d.hop - dts * 1.6);
+      if (!d.on && Math.abs(b.x + 60 - d.x) < 50) {
+        d.on = true; d.hop = 1; this.aboard++;
+        this.wind *= .15; b.vx *= .15;                       // parada rápida para o patinho subir
+        Snd.count(this.aboard); Snd.chirp(); sparkle(d.x, this.seaY - 40, 10);
+        if (!this.done) say(['Um patinho!', 'Dois patinhos!', 'Três patinhos! Agora para a ilha!'][this.aboard - 1]);
+      }
+    }
+    if (!this.done && b.x >= this.target) {
+      this.done = true; celebrate(); this.crab = 2.5;
+      say('O vento levou o barquinho e os patinhos até a ilha!');
+    }
+    this.pin += (.012 + Math.abs(this.wind) * .06) * dt * (this.wind < -.2 ? -1 : 1);
+    this.flag += dts * (2 + Math.abs(this.wind));
+    this.crab = Math.max(0, this.crab - dts);
+    updClouds(this.bg, dt, this.wind * .5);
+    for (const l of this.leaves) {
+      l.x += (this.wind * 2 + .35) * dt + Math.sin(t * 2 + l.ph) * .5;
+      l.y += Math.sin(t * 1.5 + l.ph) * .8;
+      l.y = clamp(l.y, 160, 580);
+      l.rot += (.02 + Math.abs(this.wind) * .03) * dt;
+      if (l.x > V.x1 + 40) l.x = V.x0 - 40;
+      if (l.x < V.x0 - 50) l.x = V.x1 + 40;
+    }
+    for (let i = this.balloons.length - 1; i >= 0; i--) {
+      const bl = this.balloons[i];
+      bl.s = Math.min(1, bl.s + .08 * dt);
+      bl.y -= 1.3 * dt; bl.x += (this.wind * 1.5 + Math.sin(t + bl.ph) * .4) * dt;
+      if (bl.y < V.y0 - 160) this.balloons.splice(i, 1);
+    }
+    if (Math.abs(this.wind) > 1 && Math.random() < Math.abs(this.wind) * .05 * dt)
+      addP({ type: 'streak', x: rand(V.x0, V.x1), y: rand(120, 580), vx: this.wind * 3, size: rand(50, 110), decay: .02, color: 'rgba(255,255,255,.9)' });
+  },
+  drawPinwheel(x, y) {
+    ctx.save(); ctx.strokeStyle = '#c98b5e'; ctx.lineWidth = 10; ctx.lineCap = 'round';
+    ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x, y + 165); ctx.stroke();
+    ctx.translate(x, y); ctx.rotate(this.pin);
+    ['#ff5a8a', '#ffd93d', '#4d96ff', '#6bcb77'].forEach(col => {
+      ctx.rotate(Math.PI / 2); ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(0, -82);
+      ctx.quadraticCurveTo(40, -70, 52, -28); ctx.closePath(); ctx.fillStyle = col; ctx.fill();
+    });
+    circle(0, 0, 11, '#fff'); ctx.restore();
+  },
+  /* patinho amarelo (boiando ou no barco) */
+  drawDuckling(x, y, s) {
+    ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
+    ellipse(0, 6, 34, 22, '#ffd93d'); ellipse(-22, -6, 12, 9, '#ffd93d', -.6);
+    circle(14, -22, 20, '#ffe14d');
+    ellipse(34, -18, 13, 6, '#ff9f1c');
+    circle(19, -27, 4.5, '#3b2b2b'); circle(20.5, -28.5, 1.6, '#fff');
+    ellipse(-2, 6, 14, 9, '#ffc61a', .3);
+    ctx.restore();
+  },
+  drawBoat(x, y, tilt, bulge, t) {
+    ctx.save(); ctx.translate(x, y); ctx.rotate(tilt);
+    rr(-5, -205, 10, 175, 5, '#8b5a2b');
+    // bandeirinha no mastro
+    const fw = Math.sin(this.flag * 3) * 6;
+    ctx.beginPath(); ctx.moveTo(5, -205); ctx.quadraticCurveTo(25, -200 + fw, 42, -192); ctx.lineTo(5, -180); ctx.closePath(); ctx.fillStyle = '#ff5a5f'; ctx.fill();
+    // velas (estufam com o vento)
+    ctx.beginPath(); ctx.moveTo(8, -178); ctx.quadraticCurveTo(40 + bulge * 70, -115, 115 + bulge * 18, -48); ctx.lineTo(8, -48); ctx.closePath();
+    ctx.fillStyle = '#fff'; ctx.fill(); ctx.strokeStyle = '#d4e3f2'; ctx.lineWidth = 4; ctx.stroke();
+    ctx.beginPath(); ctx.moveTo(-8, -160); ctx.quadraticCurveTo(-30 + bulge * 40, -105, -78 + bulge * 18, -52); ctx.lineTo(-8, -52); ctx.closePath();
+    ctx.fillStyle = '#ffd93d'; ctx.fill();
+    // patinho passageiro
+    circle(-62, -48, 25, '#ffe14d'); ellipse(-38, -44, 12, 6, '#ff9f1c');
+    circle(-58, -55, 4.5, '#3b2b2b'); circle(-56.5, -56.5, 1.6, '#fff');
+    // patinhos resgatados sentam no convés
+    let k = 0;
+    for (const d of this.ducks) if (d.on) {
+      const hop = Math.sin(d.hop * Math.PI) * 30;
+      this.drawDuckling(-10 + k * 52, -46 - hop, .72); k++;
+    }
+    // casco
+    ctx.beginPath(); ctx.moveTo(-145, -32); ctx.lineTo(145, -32); ctx.quadraticCurveTo(120, 40, 80, 42); ctx.lineTo(-80, 42);
+    ctx.quadraticCurveTo(-120, 40, -145, -32); ctx.closePath(); ctx.fillStyle = '#ff6b6b'; ctx.fill();
+    rr(-138, -32, 276, 14, 7, '#fff');
+    for (const px of [-60, 0, 60]) { circle(px, 6, 11, '#fff'); circle(px, 6, 7, '#8fd3ff'); }
+    ctx.restore();
+  },
+  draw(t) {
+    skyGrad('#7fd3ff', '#e3f6ff', 640);
+    drawSun(1440, 130, 55, t);
+    drawClouds(this.bg);
+    const s = 1 + this.puff * .18;
+    if (!this.done) { ctx.save(); ctx.globalAlpha = .25 + .15 * Math.sin(t * 3); circle(this.wc.x, this.wc.y + 10, 150, '#fff'); ctx.restore(); }
+    drawCloud(this.wc.x, this.wc.y, .95 * s, { face: true, mood: this.puff > .05 ? 'blow' : 'happy', blink: blink(t, 2) });
+    // terra à esquerda com catavento
+    ctx.beginPath(); ctx.moveTo(V.x0 - 10, V.y1); ctx.lineTo(V.x0 - 10, 560); ctx.lineTo(200, 560);
+    ctx.quadraticCurveTo(285, 560, 305, 720); ctx.lineTo(305, V.y1); ctx.closePath(); ctx.fillStyle = '#7ccf5a'; ctx.fill();
+    drawTuft(80, 562); drawTuft(230, 562);
+    this.drawPinwheel(150, 400);
+    // ilha à direita
+    ellipse(1520, this.seaY + 25, 280, 90, '#ffe08a');
+    drawPalm(1570, this.seaY - 20, 1, t);
+    ctx.save(); ctx.strokeStyle = '#8b5a2b'; ctx.lineWidth = 9; ctx.lineCap = 'round';
+    ctx.beginPath(); ctx.moveTo(1340, this.seaY - 5); ctx.lineTo(1340, this.seaY - 175); ctx.stroke(); ctx.restore();
+    const fw = Math.sin(this.flag * 3) * (6 + Math.abs(this.wind) * 2);
+    ctx.beginPath(); ctx.moveTo(1344, this.seaY - 175); ctx.quadraticCurveTo(1380, this.seaY - 170 + fw, 1420, this.seaY - 155);
+    ctx.quadraticCurveTo(1380, this.seaY - 140 - fw, 1344, this.seaY - 130); ctx.closePath(); ctx.fillStyle = '#b46bff'; ctx.fill();
+    // caranguejo amigo
+    const cj = this.crab > 0 ? Math.abs(Math.sin(t * 9)) * 34 : 0;
+    const cx = 1440, cy = this.seaY - 22 - cj;
+    ctx.save(); ctx.strokeStyle = '#e8483f'; ctx.lineWidth = 6; ctx.lineCap = 'round';
+    for (const sx of [-1, 1]) { ctx.beginPath(); ctx.moveTo(cx + sx * 12, cy - 14); ctx.lineTo(cx + sx * 16, cy - 36); ctx.stroke();
+      ctx.beginPath(); ctx.moveTo(cx + sx * 34, cy); ctx.lineTo(cx + sx * 52, cy - 16); ctx.stroke(); }
+    ctx.restore();
+    circle(cx - 52, cy - 22, 13, '#ff6b5f'); circle(cx + 52, cy - 22, 13, '#ff6b5f');
+    ellipse(cx, cy, 42, 26, '#ff6b5f');
+    for (const sx of [-1, 1]) { circle(cx + sx * 16, cy - 40, 9, '#fff'); circle(cx + sx * 16, cy - 40, 4.5, '#3b2b2b'); }
+    ctx.save(); ctx.strokeStyle = '#3b2b2b'; ctx.lineWidth = 3.5; ctx.lineCap = 'round';
+    ctx.beginPath(); ctx.arc(cx, cy + 2, 10, .2 * Math.PI, .8 * Math.PI); ctx.stroke(); ctx.restore();
+    // mar (camada de trás)
+    wave(this.seaY, 10, 90, 1.2, '#59b9ea', t, 0);
+    if (!this.done) {
+      const pul = .5 + .5 * Math.sin(t * 4);
+      ctx.save(); ctx.globalAlpha = .35 + .3 * pul; ctx.strokeStyle = '#fff'; ctx.lineWidth = 7; ctx.setLineDash([16, 14]);
+      ctx.beginPath(); ctx.ellipse(this.target, this.seaY + 40, 150 + pul * 10, 34, 0, 0, TAU); ctx.stroke(); ctx.restore();
+    }
+    const b = this.boat;
+    const by = this.seaY + 22 + Math.sin(b.x / 90 + t * 1.2) * 10;
+    const tilt = Math.cos(b.x / 90 + t * 1.2) * .06 + clamp(this.wind, -7, 7) * .006;
+    this.drawBoat(b.x, by, tilt, clamp(this.wind / 5, -1, 1), t);
+    // patinhos esperando na água (com brilho para chamar atenção)
+    for (const d of this.ducks) if (!d.on) {
+      const dy = this.seaY + 30 + Math.sin(t * 2.2 + d.x) * 7;
+      ctx.save(); ctx.globalAlpha = .35 + .2 * Math.sin(t * 4 + d.x); circle(d.x, dy - 10, 52, '#fff6a8'); ctx.restore();
+      this.drawDuckling(d.x, dy - 6, 1);
+    }
+    wave(this.seaY + 42, 12, 120, 1.6, 'rgba(46,150,214,.88)', t, 2);
+    wave(this.seaY + 120, 9, 70, 2, '#2a88c9', t, 4);
+    for (const l of this.leaves) ellipse(l.x, l.y, 16, 8, l.col, l.rot);
+    for (const bl of this.balloons) {
+      ctx.save(); ctx.translate(bl.x, bl.y); ctx.scale(bl.s, bl.s);
+      ctx.strokeStyle = 'rgba(80,80,80,.6)'; ctx.lineWidth = 2;
+      ctx.beginPath(); ctx.moveTo(0, 46); ctx.quadraticCurveTo(10, 80, 0, 110); ctx.stroke();
+      ellipse(0, 0, 36, 46, bl.col); ellipse(-12, -16, 8, 13, 'rgba(255,255,255,.6)', -.4);
+      ctx.restore();
+    }
+  }
+};
+
+</script>
+<script>
+/* =====================================================================
+   Fenômenos da Natureza — cena 3: dia e noite
+   ===================================================================== */
+"use strict";
+
+/* =====================================================================
+   CENA 3 — DIA E NOITE
+   Arrastar o céu gira a "roda" do Sol e da Lua: o céu muda de cor,
+   estrelas aparecem, a corujinha acorda e as luzes da casa acendem.
+   Desafio: trazer a noite, acender as 5 estrelinhas e trazer o dia de volta.
+   ===================================================================== */
+const SDay = {
+  intro: 'Arraste o Sol para baixo e veja a noite chegar!',
+  cx: 800, cy: 1040, R: 780,
+  init() {
+    this.a = -Math.PI / 2 - .45; this.av = 0; this.grab = null; this.auto = null;
+    this.phase = 0; this.done = false; this.prevD = 1;
+    this.stars = []; for (let i = 0; i < 50; i++) this.stars.push({ x: rand(-300, 1900), y: rand(30, 540), r: rand(2.5, 5.5), ph: rand(0, 6) });
+    this.flies = []; for (let i = 0; i < 12; i++) this.flies.push({ x: rand(100, 1500), y: rand(560, 820), ph: rand(0, 6) });
+    this.owlB = 0; this.birdB = 0; this.houseB = 0; this.zT = 1; this.chirpT = 2;
+    this.flowers = [[150, '#ff6fa8'], [300, '#ffd93d'], [560, '#b46bff'], [700, '#ff9f43'], [1010, '#4d96ff'], [1400, '#ff6fa8'], [1520, '#ffd93d']];
+    // Desafio da noite: 5 estrelinhas dormindo para acender com um toque
+    this.big = [[230, 150], [520, 90], [1080, 90], [1370, 160], [800, 440]].map(([x, y]) => ({ x, y, lit: 0, pop: 0 }));
+    this.litN = 0;
+  },
+  /* fase: 0 = trazer a noite, 1 = acender estrelas, 2 = trazer o dia, 3 = pronto */
+  day() { return smooth(.3, .62, -Math.sin(this.a)); },
+  body(moon) { const a = this.a + (moon ? Math.PI : 0); return [this.cx + this.R * Math.cos(a), this.cy + this.R * Math.sin(a)]; },
+  down(x, y) {
+    if (dist(x, y, 400, 560) < 75) { this.owlB = 1; Snd.hoot(); sparkle(400, 540, 6); return; }
+    if (dist(x, y, 905, 625) < 60) { this.birdB = 1; Snd.chirp(); addP({ type: 'text', txt: '♪', x: 930, y: 590, vy: -1.2, vx: .5, size: 34, color: '#ff6b9a', decay: .015 }); return; }
+    if (x > 1060 && x < 1300 && y > 470 && y < 710) { this.houseB = 1; Snd.twinkle(); sparkle(1180, 590, 10); return; }
+    if (this.day() < .4) for (const s of this.big) if (!s.lit && dist(x, y, s.x, s.y) < 80) {
+      s.lit = 1; s.pop = 1; this.litN++; Snd.count(this.litN); sparkle(s.x, s.y, 14);
+      if (this.phase === 1 && this.litN < this.big.length) say(NUMS[this.litN - 1] + '!');
+      return;
+    }
+    const [sx, sy] = this.body(0), [mx, my] = this.body(1);
+    const onBody = dist(x, y, sx, sy) < 150 || dist(x, y, mx, my) < 150;
+    if (onBody || y < 700) { this.grab = { on: onBody, la: Math.atan2(y - this.cy, x - this.cx), moved: 0 }; this.auto = null; this.av = 0; }
+  },
+  move(x, y) {
+    const g = this.grab; if (!g) return;
+    const ang = Math.atan2(y - this.cy, x - this.cx);
+    let da = ang - g.la;
+    while (da > Math.PI) da -= TAU; while (da < -Math.PI) da += TAU;
+    this.a += da; g.moved += Math.abs(da); this.av = clamp(da, -.08, .08); g.la = ang;
+  },
+  up(x, y) {
+    const g = this.grab; this.grab = null; if (!g) return;
+    if (g.moved < .03) {
+      this.av = 0;
+      if (g.on) { this.auto = this.a + Math.PI; Snd.pop(); }       // tocar no Sol/Lua: gira sozinho
+      else if (this.day() < .4) {                                   // à noite: estrela cadente
+        addP({ type: 'shoot', x, y, vx: rand(9, 13), vy: rand(3, 5), size: 12, decay: .02 }); Snd.twinkle();
+      } else { sparkle(x, y, 6); Snd.twinkle(); }
+    }
+  },
+  hint() {
+    if (this.done) return null;
+    if (this.phase === 1 && this.day() < .4) {
+      const s = this.big.find(s => !s.lit);
+      if (s) return { tap: true, path: () => [s.x, s.y] };
+    }
+    const a0 = this.a + (this.day() > .5 ? 0 : Math.PI);
+    return { path: u => { const a = a0 + u * 1.3; return [this.cx + (this.R - 10) * Math.cos(a), this.cy + (this.R - 10) * Math.sin(a)]; } };
+  },
+  help() {
+    return this.phase === 1 ? (this.day() < .4 ? 'Toque nas estrelinhas para acender!' : 'Traga a noite de novo para acender as estrelinhas!')
+      : this.phase === 2 ? 'Agora traga o Sol de volta!' : this.intro;
+  },
+  update(dt, t, dts) {
+    if (this.auto !== null) {
+      this.a += (this.auto - this.a) * (1 - Math.pow(.95, dt));
+      if (Math.abs(this.auto - this.a) < .005) { this.a = this.auto; this.auto = null; }
+    } else if (!this.grab) {
+      this.a += this.av * dt; this.av *= Math.pow(.9, dt);
+    }
+    // mantém o ângulo entre 0 e 2π, deslocando o alvo automático junto
+    const na = ((this.a % TAU) + TAU) % TAU;
+    if (this.auto !== null) this.auto += na - this.a;
+    this.a = na;
+    const d = this.day();
+    if (this.prevD > .5 && d <= .5) setTimeout(() => Snd.hoot(), 300);
+    if (this.prevD < .5 && d >= .5) Snd.chirp();
+    if (this.phase === 0 && d < .06) {
+      this.phase = 1; Snd.lullaby(); sparkle(800, 250, 18);
+      say('Boa noite! As estrelinhas estão dormindo. Toque nelas para acender!');
+    } else if (this.phase === 1 && this.litN >= this.big.length) {
+      this.phase = 2; Snd.chime();
+      say('Que céu lindo! Agora traga o Sol de volta!');
+    } else if (this.phase === 2 && d > .94) {
+      this.phase = 3; this.done = true; celebrate(); say('Bom dia! O Sol voltou!');
+    }
+    for (const s of this.big) s.pop = Math.max(0, s.pop - dts * 2);
+    this.prevD = d;
+    this.owlB = Math.max(0, this.owlB - dts * 1.5); this.birdB = Math.max(0, this.birdB - dts * 1.5); this.houseB = Math.max(0, this.houseB - dts);
+    this.zT -= dts;
+    if (this.zT <= 0) {
+      this.zT = 1.1;
+      const zp = d < .4 ? [925, 600] : d > .6 ? [430, 520] : null;   // dorme o passarinho à noite; a coruja de dia
+      if (zp) addP({ type: 'text', txt: 'z', x: zp[0], y: zp[1], vx: .5, vy: -.7, size: rand(24, 34), color: '#fff', decay: .009 });
+    }
+    this.chirpT -= dts;
+    if (d > .7 && this.chirpT <= 0) { this.chirpT = rand(4, 7); addP({ type: 'text', txt: '♪', x: 930, y: 590, vy: -1, vx: .6, size: 30, color: '#ff6b9a', decay: .012 }); }
+    for (const f of this.flies) f.ph += dts;
+  },
+  draw(t) {
+    const d = this.day(), n = 1 - d, sunset = Math.max(0, 1 - Math.abs(d - .5) * 2.2);
+    let top = mixA('#141a4a', '#5cc3ff', d), bot = mixA('#3e3a8c', '#cdf1ff', d);
+    top = mixA(top, '#ff8fa3', sunset * .25); bot = mixA(bot, '#ffb36b', sunset * .75);
+    skyGrad(css(top), css(bot), 700);
+    if (n > .02) for (const s of this.stars) {
+      ctx.save(); ctx.globalAlpha = n * (.55 + .45 * Math.sin(t * 2.5 + s.ph));
+      ctx.fillStyle = '#fff8c8'; starPath(s.x, s.y, s.r * 2, 0, 4, .35); ctx.fill(); ctx.restore();
+    }
+    // estrelinhas grandes: dormindo (cinza) ou acesas (amarelas e sorrindo)
+    if (n > .02) for (const s of this.big) {
+      const sc = 1 + Math.sin(s.pop * Math.PI) * .35 + (s.lit ? Math.sin(t * 3 + s.x) * .04 : 0);
+      ctx.save(); ctx.globalAlpha = n; ctx.translate(s.x, s.y); ctx.scale(sc, sc);
+      if (s.lit) {
+        const g = ctx.createRadialGradient(0, 0, 10, 0, 0, 90);
+        g.addColorStop(0, 'rgba(255,240,150,.55)'); g.addColorStop(1, 'rgba(255,240,150,0)'); circle(0, 0, 90, g);
+      } else if (this.phase === 1) { ctx.globalAlpha = n * (.25 + .2 * Math.sin(t * 4 + s.x)); circle(0, 0, 70, '#fff'); ctx.globalAlpha = n; }
+      starPath(0, 4, 50, 0, 5, .5); ctx.fillStyle = s.lit ? '#ffd93d' : '#8d93b8'; ctx.fill();
+      ctx.lineWidth = 7; ctx.lineJoin = 'round'; ctx.strokeStyle = s.lit ? '#f2a900' : '#6b7199'; ctx.stroke();
+      face(0, 10, .5, { mood: s.lit ? 'happy' : 'sleep' });
+      ctx.restore();
+    }
+    if (!this.done) {
+      ctx.save(); ctx.globalAlpha = .22; ctx.strokeStyle = '#fff'; ctx.lineWidth = 6; ctx.setLineDash([4, 24]); ctx.lineCap = 'round';
+      ctx.beginPath(); ctx.arc(this.cx, this.cy, this.R, Math.PI, TAU); ctx.stroke(); ctx.restore();
+    }
+    const [sx, sy] = this.body(0), [mx, my] = this.body(1);
+    drawMoon(mx, my, 72, t);
+    drawSun(sx, sy, 80, t);
+    const hill = css(mixA('#2c4870', '#8fdc6f', d));
+    groundPath(x => 640 + 45 * Math.sin(x / 320 + 2), hill);
+    // árvore com corujinha
+    const trunk = css(mixA('#4a3526', '#8b5a2b', d)), leaf = css(mixA('#1f4a3a', '#4caf50', d));
+    rr(375, 470, 50, 240, 20, trunk);
+    for (const [ox, oy, r] of [[0, -40, 110], [-90, 10, 80], [90, 10, 80], [-40, 60, 70], [50, 60, 70]]) circle(400 + ox, 430 + oy, r, leaf);
+    ellipse(400, 565, 42, 52, '#2a1c14');
+    const peek = n * 12 + this.owlB * 10, ox = 400, oy = 578 - peek;
+    ctx.save(); ctx.beginPath(); ctx.ellipse(400, 565, 42, 52, 0, 0, TAU); ctx.clip();
+    circle(ox, oy, 36, '#b07a4a'); ellipse(ox, oy + 16, 20, 18, '#e6c39a');
+    ctx.restore();
+    ctx.beginPath(); ctx.moveTo(ox - 30, oy - 26); ctx.lineTo(ox - 22, oy - 46); ctx.lineTo(ox - 12, oy - 30); ctx.fillStyle = '#b07a4a'; ctx.fill();
+    ctx.beginPath(); ctx.moveTo(ox + 30, oy - 26); ctx.lineTo(ox + 22, oy - 46); ctx.lineTo(ox + 12, oy - 30); ctx.fill();
+    const owlAwake = n > .5 || this.owlB > 0;
+    for (const s of [-1, 1]) {
+      circle(ox + s * 15, oy - 6, 13, '#fff');
+      if (owlAwake) { circle(ox + s * 15, oy - 6, 7, '#3b2b2b'); circle(ox + s * 15 + 2, oy - 9, 2.5, '#fff'); }
+      else { ctx.save(); ctx.strokeStyle = '#3b2b2b'; ctx.lineWidth = 4; ctx.lineCap = 'round'; ctx.beginPath(); ctx.arc(ox + s * 15, oy - 8, 7, .15 * Math.PI, .85 * Math.PI); ctx.stroke(); ctx.restore(); }
+    }
+    ctx.beginPath(); ctx.moveTo(ox - 6, oy + 6); ctx.lineTo(ox + 6, oy + 6); ctx.lineTo(ox, oy + 16); ctx.closePath(); ctx.fillStyle = '#ff9f1c'; ctx.fill();
+    // casinha
+    const hx = 1180, hy = 700;
+    ctx.save(); ctx.translate(hx, hy); const hs = 1 + Math.sin(this.houseB * Math.PI) * .04; ctx.scale(hs, 2 - hs); ctx.translate(-hx, -hy);
+    rr(hx - 110, hy - 150, 220, 152, 14, css(mixA('#8a76a0', '#ffe1b3', d)));
+    ctx.beginPath(); ctx.moveTo(hx - 138, hy - 142); ctx.lineTo(hx, hy - 255); ctx.lineTo(hx + 138, hy - 142); ctx.closePath();
+    ctx.fillStyle = css(mixA('#8a3b5a', '#ff6b6b', d)); ctx.lineJoin = 'round'; ctx.fill();
+    rr(hx - 26, hy - 88, 52, 90, 14, css(mixA('#5c3a2a', '#b5653a', d)));
+    for (const wx of [hx - 92, hx + 42]) {
+      if (n > .1) { const g = ctx.createRadialGradient(wx + 25, hy - 100, 5, wx + 25, hy - 100, 90); g.addColorStop(0, `rgba(255,226,122,${.6 * n})`); g.addColorStop(1, 'rgba(255,226,122,0)'); circle(wx + 25, hy - 100, 90, g); }
+      rr(wx, hy - 125, 50, 50, 10, css(mixA('#bfe8ff', '#ffe27a', n)));
+      ctx.fillStyle = css(mixA('#ffffff', '#c98b2e', n)); ctx.fillRect(wx + 23, hy - 125, 4, 50); ctx.fillRect(wx, hy - 102, 50, 4);
+    }
+    ctx.restore();
+    // cerca + passarinho
+    ctx.fillStyle = css(mixA('#6d5a50', '#e8c79a', d));
+    for (let fx = 820; fx <= 1000; fx += 45) rr(fx, 640, 18, 70, 8, ctx.fillStyle);
+    ctx.fillRect(812, 658, 200, 12);
+    const bj = this.birdB * Math.abs(Math.sin(t * 12)) * 14, bx = 905, byy = 628 - bj, awake = d > .5 || this.birdB > 0;
+    ellipse(bx, byy, 26, 20, '#5ab0ff'); circle(bx + 18, byy - 14, 15, '#5ab0ff');
+    ellipse(bx - 8, byy + 2, 14, 9, '#3d8fe0', .3);
+    ctx.beginPath(); ctx.moveTo(bx + 31, byy - 16); ctx.lineTo(bx + 44, byy - 12); ctx.lineTo(bx + 31, byy - 8); ctx.fillStyle = '#ff9f1c'; ctx.fill();
+    if (awake) { circle(bx + 22, byy - 17, 4, '#3b2b2b'); circle(bx + 23, byy - 18.5, 1.4, '#fff'); }
+    else { ctx.save(); ctx.strokeStyle = '#3b2b2b'; ctx.lineWidth = 3; ctx.lineCap = 'round'; ctx.beginPath(); ctx.arc(bx + 22, byy - 18, 4.5, .15 * Math.PI, .85 * Math.PI); ctx.stroke(); ctx.restore(); }
+    // chão da frente e flores (fecham à noite)
+    groundPath(x => 705 + 15 * Math.sin(x / 200), css(mixA('#24425f', '#6cc24a', d)));
+    for (const [fx, col] of this.flowers) drawSmallFlower(fx, 790 + 10 * Math.sin(fx / 200), d, col, t, 1.1);
+    if (n > .05) for (const f of this.flies) {
+      const x = f.x + Math.sin(f.ph * .8) * 60, y = f.y + Math.cos(f.ph * 1.1) * 30, a = n * (.4 + .6 * Math.abs(Math.sin(f.ph * 2)));
+      const g = ctx.createRadialGradient(x, y, 1, x, y, 18); g.addColorStop(0, `rgba(255,250,150,${a})`); g.addColorStop(1, 'rgba(255,250,150,0)');
+      circle(x, y, 18, g);
+    }
+  }
+};
+
+</script>
+<script>
+/* =====================================================================
+   Fenômenos da Natureza — cena 4: vulcão
+   ===================================================================== */
+"use strict";
+
+/* =====================================================================
+   CENA 4 — VULCÃO DIVERTIDO
+   Tocar no vulcão 3 vezes: ele entra em erupção e solta 6 bolhas grandes com
+   sementinhas. Cada bolha estourada vira uma flor na encosta (desafio: as 6).
+   ===================================================================== */
+const SVolc = {
+  intro: 'Toque no vulcão para ver a surpresa!',
+  cx: 800, baseY: 800, topY: 380, th: 92, bh: 440,
+  init() {
+    this.done = false; this.taps = 0; this.heat = 0; this.wob = 0; this.erupt = 0; this.acc = 0; this.bloom = false;
+    this.popped = 0; this.goal = 6; this.erupted = false;
+    this.bg = mkClouds(4, 80, 260);
+    this.flowers = [[-1, .3], [1, .38], [-1, .6], [1, .68], [-1, .88], [1, .92], [-1, .45], [1, .2]]
+      .map(([s, k], i) => ({ s, k, g: 0, d: 0, grow: false, col: COLORS[i % COLORS.length] }));
+    // Desafio: a erupção solta 6 BOLHAS GRANDES, cada uma com uma sementinha de flor.
+    // Elas ficam paradas no céu (sem pressa). Tocar estoura a bolha, a semente cai e nasce uma flor.
+    this.seeds = [[300, 330], [470, 200], [680, 135], [920, 135], [1130, 200], [1290, 340]]
+      .map(([x, y], i) => ({ hx: x, hy: y, x: this.cx, y: this.topY, t: -i * .22, popped: false, fall: null, f: this.flowers[i] }));
+  },
+  flowerPos(f) { const y = lerp(this.topY + 140, this.baseY - 30, f.k); return [this.cx + f.s * (this.halfAt(y) - 60), y]; },
+  /* bolha de semente pronta para estourar (já chegou ao lugar) */
+  ready(s) { return this.erupted && !s.popped && s.t >= 1; },
+  halfAt(y) { const k = clamp((y - this.topY) / (this.baseY - this.topY), 0, 1); return lerp(this.th, this.bh, Math.pow(k, 1.6)); },
+  hit(x, y) { return y > this.topY - 70 && y < this.baseY + 20 && Math.abs(x - this.cx) < this.halfAt(y) + 60; },
+  down(x, y) {
+    // 1º: bolhas de semente (o desafio)
+    for (const s of this.seeds) if (this.ready(s) && dist(x, y, s.x, s.y) < 95) { this.popSeed(s); return; }
+    // bolhinhas soltas (só no modo livre, por diversão)
+    for (let i = P.length - 1; i >= 0; i--) {
+      const p = P[i];
+      if (p.type === 'bubble' && dist(x, y, p.x, p.y) < p.size + 28) {
+        P.splice(i, 1); Snd.pop(); sparkle(p.x, p.y, 9);
+        for (let k = 0; k < 6; k++) addP({ x: p.x, y: p.y, vx: rand(-4, 4), vy: rand(-4, 4), size: 4, color: '#fff', decay: .06 });
+        return;
+      }
+    }
+    if (this.hit(x, y)) { this.tap(); return; }
+    sparkle(x, y, 5); Snd.twinkle();
+  },
+  popSeed(s) {
+    s.popped = true; this.popped++;
+    Snd.pop(); Snd.count(this.popped); sparkle(s.x, s.y, 14);
+    for (let k = 0; k < 10; k++) addP({ x: s.x, y: s.y, vx: rand(-5, 5), vy: rand(-5, 5), size: 5, color: '#fff', decay: .05 });
+    const [fx, fy] = this.flowerPos(s.f);
+    s.fall = { x0: s.x, y0: s.y, x1: fx, y1: fy, t: 0 };   // a sementinha cai até a encosta
+    const left = this.goal - this.popped;
+    if (left > 0) say(left === 3 ? 'Muito bem! Faltam três!' : left === 1 ? 'Só falta uma bolha!' : NUMS[this.popped - 1] + '!');
+  },
+  tap() {
+    this.wob = 1;
+    if (this.erupt > 0) { for (let i = 0; i < 6; i++) this.emit(); Snd.pop(); return; }
+    if (this.done) { this.startErupt(1.8); return; }                 // modo livre: um toque basta
+    if (this.erupted) { Snd.boop(); pokeHint(); say('Estoure as bolhas com sementinhas!'); return; }
+    this.taps++; Snd.boing(this.taps);
+    for (let i = 0; i < 7; i++)
+      addP({ type: 'smoke', x: this.cx + rand(-40, 40), y: this.topY - 10, vx: rand(-1.5, 1.5), vy: rand(-3, -1.5), size: rand(14, 24), grow: .5, color: pick(['#ffd6ec', '#d6ecff', '#fff3c4', '#e0d6ff']), decay: .016, drag: .98 });
+    if (this.taps >= 3) {
+      this.taps = 0; this.erupted = true; this.startErupt(2.4);
+      say('Uau! Saíram bolhas com sementinhas! Toque nelas para estourar.');
+    }
+  },
+  startErupt(dur) { this.erupt = dur; Snd.erupt(); },
+  move() {}, up() {},
+  emit() {
+    const x = this.cx + rand(-55, 55), y = this.topY - 5, r = Math.random();
+    // bolhinhas soltas só no modo livre (no desafio, as bolhas que contam são as grandes com semente)
+    if (r < .42) { if (this.done) addP({ type: 'bubble', x, y, vx: rand(-8, 8), vy: rand(-7, -3.5), g: .004, drag: .97, size: rand(24, 38), decay: .0028 }); }
+    else if (r < .72) addP({ type: 'star', x, y, vx: rand(-7, 7), vy: rand(-19, -10), g: .38, drag: .995, size: rand(12, 22), color: pick(COLORS), decay: .011, vr: rand(-.15, .15) });
+    else if (r < .87) addP({ type: 'heart', x, y, vx: rand(-6, 6), vy: rand(-18, -10), g: .38, drag: .995, size: rand(14, 22), color: pick(['#ff5a8a', '#ff8fd8', '#ff9f43']), decay: .011 });
+    else addP({ type: 'confetti', x, y, vx: rand(-8, 8), vy: rand(-20, -10), g: .35, drag: .99, size: rand(12, 18), color: pick(COLORS), decay: .01, vr: rand(-.3, .3) });
+  },
+  hint() {
+    if (this.done) return null;
+    if (this.erupted) {
+      const s = this.seeds.find(s => this.ready(s));
+      return s ? { tap: true, path: () => [s.x, s.y] } : null;
+    }
+    return { tap: true, path: () => [this.cx, this.topY + 190] };
+  },
+  help() { return this.erupted ? 'Toque nas bolhas grandes para soltar as sementinhas!' : this.intro; },
+  update(dt, t, dts) {
+    this.wob = Math.max(0, this.wob - dts * 2);
+    updClouds(this.bg, dt);
+    if (this.erupt > 0) {
+      this.erupt -= dts;
+      this.acc += 2.3 * dt; while (this.acc >= 1) { this.acc--; this.emit(); }
+      if (this.erupt <= 0) this.erupt = 0;
+    }
+    const target = this.erupt > 0 ? 1 : this.taps / 3;
+    this.heat += (target - this.heat) * (1 - Math.pow(.92, dt));
+    // bolhas de semente: saem da cratera, vão para o lugar e ficam boiando
+    if (this.erupted) for (const s of this.seeds) {
+      if (!s.popped) {
+        if (s.t < 1) { s.t = Math.min(1, s.t + dts * .9); if (s.t >= 1) Snd.twinkle(); }
+        const u = easeOutBack(clamp(s.t, 0, 1));
+        s.x = lerp(this.cx, s.hx, u) + Math.sin(t * 1.3 + s.hx) * 10 * clamp(s.t, 0, 1);
+        s.y = lerp(this.topY, s.hy, u) + Math.sin(t * 1.7 + s.hy) * 12 * clamp(s.t, 0, 1);
+      } else if (s.fall) {
+        s.fall.t += dts * 1.3;
+        if (s.fall.t >= 1) {
+          s.fall = null; s.f.grow = true; Snd.grow(); sparkle(...this.flowerPos(s.f), 8);
+          if (!this.done && this.flowers.every((f, i) => i >= this.goal || f.grow)) {
+            this.done = true; this.bloom = true; celebrate(); say('Todas as sementinhas viraram flores! O vulcão ficou florido!');
+            this.flowers.forEach((f, i) => { if (i >= this.goal) { f.grow = true; f.d = (i - this.goal + 1) * 20; } });
+          }
+        }
+      }
+    }
+    for (const f of this.flowers) if (f.grow) { if (f.d > 0) f.d -= dt; else if (f.g < 1) f.g = Math.min(1, f.g + .03 * dt); }
+  },
+  bodyPath() {
+    const { cx, topY, baseY, th, bh } = this;
+    ctx.beginPath(); ctx.moveTo(cx - bh, baseY);
+    ctx.bezierCurveTo(cx - bh * .55, baseY - 40, cx - th * 1.3, topY + 120, cx - th, topY);
+    ctx.quadraticCurveTo(cx, topY + 18, cx + th, topY);
+    ctx.bezierCurveTo(cx + th * 1.3, topY + 120, cx + bh * .55, baseY - 40, cx + bh, baseY);
+    ctx.closePath();
+  },
+  draw(t) {
+    skyGrad('#ffd3ea', '#c9ecff', 760);
+    drawSun(1380, 150, 60, t);
+    drawClouds(this.bg);
+    groundPath(x => 660 + 50 * Math.sin(x / 260), '#a8e6a0');
+    const { cx, topY, baseY, th } = this;
+    // brilho acima da cratera
+    if (this.heat > .02) {
+      const g = ctx.createRadialGradient(cx, topY, 10, cx, topY, 200 * this.heat + 40);
+      g.addColorStop(0, `rgba(255,240,150,${.65 * this.heat})`); g.addColorStop(1, 'rgba(255,200,230,0)');
+      circle(cx, topY, 200 * this.heat + 40, g);
+    }
+    ctx.save();
+    const sh = this.wob * Math.sin(t * 50) * 6 + (this.erupt > 0 ? Math.sin(t * 40) * 2 : 0);
+    const sq = Math.sin(this.wob * Math.PI) * .06;
+    ctx.translate(cx + sh, baseY); ctx.scale(1 + sq, 1 - sq); ctx.translate(-cx, -baseY);
+    const bg = ctx.createLinearGradient(0, topY, 0, baseY);
+    bg.addColorStop(0, '#c49a84'); bg.addColorStop(1, '#94695a');
+    this.bodyPath(); ctx.fillStyle = bg; ctx.fill();
+    // cobertura colorida (tipo glacê) — muda de cor ao "esquentar"
+    ctx.save(); this.bodyPath(); ctx.clip();
+    ctx.beginPath(); ctx.moveTo(cx - 200, topY - 20); ctx.lineTo(cx + 200, topY - 20); ctx.lineTo(cx + 200, topY + 55);
+    const drips = [[150, 60], [110, 100], [70, 64], [30, 110], [-10, 70], [-50, 104], [-90, 62], [-130, 96], [-200, 58]];
+    let px = cx + 200;
+    for (const [dx, dy] of drips) { const nx = cx + dx; ctx.quadraticCurveTo((px + nx) / 2, topY + dy + 18, nx, topY + 55); px = nx; }
+    ctx.closePath(); ctx.fillStyle = css(mixA('#ff9ec7', '#ffcf3f', this.heat)); ctx.fill();
+    ctx.restore();
+    ellipse(cx, topY + 3, th - 6, 17, css(mixA('#5a3a30', '#fff0a0', this.heat)));
+    const mood = this.erupt > 0 ? 'content' : this.wob > .1 ? 'wow' : 'happy';
+    face(cx, topY + 210, 1.6, { mood, blink: mood === 'happy' && blink(t, 4) });
+    ctx.restore();
+    // flores nascendo nas encostas
+    for (const f of this.flowers) {
+      if (f.g <= 0) continue;
+      const y = lerp(topY + 140, baseY - 30, f.k), x = cx + f.s * (this.halfAt(y) - 60);
+      drawSmallFlower(x, y, f.g, f.col, t, .5 + .5 * easeOutBack(f.g));
+    }
+    drawPalm(230, 810, 1.05, t); drawPalm(1390, 815, .95, t);
+    const gg = ctx.createLinearGradient(0, 780, 0, 900); gg.addColorStop(0, '#7ccf5a'); gg.addColorStop(1, '#58ad3f');
+    groundPath(x => 800 + 12 * Math.sin(x / 180), gg);
+    for (let x = -200; x < 1800; x += 140) drawTuft(x, 830 + 10 * Math.sin(x));
+    // contador visual de toques (3 bolinhas)
+    if (!this.done && !this.erupted && this.erupt <= 0) for (let i = 0; i < 3; i++) {
+      const on = i < this.taps;
+      circle(cx - 50 + i * 50, topY + 300, on ? 17 : 13, on ? '#ffcf3f' : 'rgba(255,255,255,.6)');
+    }
+    // lugarzinhos marcados na encosta onde cada flor vai nascer
+    if (this.erupted && !this.done) for (const s of this.seeds) if (!s.f.grow) {
+      const [fx, fy] = this.flowerPos(s.f);
+      ctx.save(); ctx.globalAlpha = .55 + .2 * Math.sin(t * 4 + fx); ellipse(fx, fy + 4, 30, 10, '#6b4a3a'); ctx.restore();
+    }
+    // bolhas grandes com sementinha dentro
+    if (this.erupted) for (const s of this.seeds) {
+      if (!s.popped && s.t > 0) {
+        const r = 62 * (.4 + .6 * clamp(s.t, 0, 1));
+        if (this.ready(s)) { ctx.save(); ctx.globalAlpha = .25 + .2 * Math.sin(t * 4 + s.hx); circle(s.x, s.y, r + 18, '#fff6a8'); ctx.restore(); }
+        this.drawSeed(s.x, s.y + 6, s.f.col, r / 62);
+        drawBubble(s.x, s.y, r, t);
+      } else if (s.fall) {
+        const u = ease(Math.min(1, s.fall.t));
+        const x = lerp(s.fall.x0, s.fall.x1, u), y = lerp(s.fall.y0, s.fall.y1, u) - Math.sin(u * Math.PI) * 60;
+        this.drawSeed(x, y, s.f.col, 1);
+      }
+    }
+  },
+  /* sementinha com um brotinho colorido */
+  drawSeed(x, y, col, s) {
+    ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
+    ellipse(0, 10, 16, 20, '#a8744f'); ellipse(-5, 4, 4, 7, 'rgba(255,255,255,.35)', -.3);
+    ctx.strokeStyle = '#3ea34a'; ctx.lineWidth = 5; ctx.lineCap = 'round';
+    ctx.beginPath(); ctx.moveTo(0, -8); ctx.quadraticCurveTo(3, -20, 0, -28); ctx.stroke();
+    for (let k = 0; k < 5; k++) { const a = k / 5 * TAU; circle(Math.cos(a) * 9, -34 + Math.sin(a) * 9, 7, col); }
+    circle(0, -34, 6, '#fff3a0');
+    ctx.restore();
+  }
+};
+
+</script>
+<script>
+/* =====================================================================
+   Fenômenos da Natureza — cena 5: ciclo da água
+   ===================================================================== */
+"use strict";
+
+/* =====================================================================
+   CENA 5 — CICLO DA ÁGUA (desafio em etapas)
+   Tocar no Sol esquenta o lago: gotinhas sobem e enchem a nuvem (5 gotinhas).
+   Nuvem cheia → tocar faz chover; arrastar a nuvem mira a chuva. Desafio: molhar as 6 flores.
+   ===================================================================== */
+const SWater = {
+  intro: 'Toque no Sol para esquentar a água do lago!',
+  lakeX: 540,
+  gy(x) { return 720 + 18 * Math.sin(x / 240); },
+  init() {
+    this.done = false; this.cloud = { x: 1240, y: 215, w: 0, wob: 0 }; this.grab = null;
+    this.lake = 1; this.river = 0; this.vapors = []; this.drops = [];
+    this.rain = 0; this.sunP = 0; this.cd = 0; this.acc = 0; this.dripT = 0; this.saidFull = false; this.saidMove = false;
+    this.fish = [{ j: 0, x0: 400 }, { j: 0, x0: 600 }];
+    // 6 flores espalhadas: é preciso arrastar a nuvem para regar todas (e encher a nuvem mais de uma vez)
+    this.flowers = [1000, 1090, 1180, 1300, 1390, 1480].map((x, i) => ({ x, wet: 0, col: ['#ff6fa8', '#ffd93d', '#b46bff', '#ff9f43', '#4d96ff', '#ff5a8a'][i] }));
+    this.bg = mkClouds(2, 90, 170);
+  },
+  cs() { return .65 + .08 * Math.min(this.cloud.w, 6); },
+  full() { return this.cloud.w >= 5; },
+  heat() {
+    if (this.cd > 0) return;
+    this.cd = .3; this.sunP = 1;
+    this.vapors.push({ x0: rand(320, 760), t: 0, ph: rand(0, 6) });
+    this.lake = Math.max(.55, this.lake - .05);
+    Snd.tone(523, .25, { type: 'triangle', vol: .12, to: 784 });
+  },
+  tapCloud() {
+    const c = this.cloud; c.wob = 1;
+    if (this.rain > 0) return;
+    if (this.full() || (this.done && c.w >= 1)) {
+      this.rain = Math.floor(c.w) * .8; Snd.whoosh(.4);
+      if (!this.done) say(this.saidMove ? 'Choveu de novo!' : 'Choveu! Arraste a nuvem para molhar todas as flores.');
+      this.saidMove = true;
+    } else { Snd.boop(); pokeHint(); }   // ainda não está cheia: mostra o Sol
+  },
+  down(x, y) {
+    const c = this.cloud;
+    if (dist(x, y, c.x, c.y) < 200 * this.cs()) { this.grab = { ox: c.x - x, moved: 0 }; return; }   // tocar = chover; arrastar = mover
+    if (dist(x, y, 260, 170) < 150 || (y > 700 && Math.abs(x - this.lakeX) < 420)) { this.heat(); return; }
+    sparkle(x, y, 5); Snd.twinkle();
+  },
+  move(x) {
+    const g = this.grab; if (!g) return;
+    const nx = clamp(x + g.ox, 960, 1500); g.moved += Math.abs(nx - this.cloud.x); this.cloud.x = nx;
+  },
+  up() {
+    const g = this.grab; this.grab = null;
+    if (g && g.moved < 15) this.tapCloud();
+  },
+  /* flor com sede mais perto da nuvem */
+  dry() {
+    let best = null;
+    for (const f of this.flowers) if (f.wet < 1 && (!best || Math.abs(f.x - this.cloud.x) < Math.abs(best.x - this.cloud.x))) best = f;
+    return best;
+  },
+  hint() {
+    if (this.done) return null;
+    const c = this.cloud, f = this.dry();
+    if (this.rain > 0) {
+      if (!f || Math.abs(f.x - c.x) < 70) return null;
+      return { path: u => [lerp(c.x, f.x, u), c.y + 10] };     // arraste a nuvem até a flor seca
+    }
+    if (this.full()) return { tap: true, path: () => [c.x, c.y + 10] };
+    return { tap: true, path: () => [260, 175] };
+  },
+  help() {
+    return this.rain > 0 ? 'Arraste a nuvem até as flores secas!'
+      : this.full() ? 'A nuvem está cheia! Toque nela para chover.'
+      : this.flowers.some(f => f.wet > 0) ? 'Ainda tem flor com sede! Toque no Sol para encher a nuvem de novo.' : this.intro;
+  },
+  update(dt, t, dts) {
+    const c = this.cloud;
+    this.cd -= dts; this.sunP = Math.max(0, this.sunP - dts * 2); c.wob = Math.max(0, c.wob - dts * 2);
+    updClouds(this.bg, dt);
+    for (let i = this.vapors.length - 1; i >= 0; i--) {
+      const v = this.vapors[i]; v.t += .007 * dt;
+      if (v.t >= 1) {
+        this.vapors.splice(i, 1); c.w = Math.min(8, c.w + 1); c.wob = .6; Snd.pop(); sparkle(c.x, c.y, 6);
+        if (!this.done && this.full() && !this.saidFull) { this.saidFull = true; say('A nuvem ficou cheia de gotinhas! Toque nela para chover.'); }
+      }
+    }
+    if (this.rain > 0) {
+      this.rain -= dts; c.w = Math.max(0, c.w - dts * 1.25);
+      this.acc += .9 * dt;
+      while (this.acc >= 1) { this.acc--; this.drops.push({ x: c.x + rand(-120, 120) * this.cs(), y: c.y + 55, vy: rand(6, 9) }); }
+      this.dripT -= dts; if (this.dripT <= 0) { Snd.drip(); this.dripT = rand(.08, .18); }
+      if (this.rain <= 0) {
+        this.rain = 0; c.w = 0; this.saidFull = false;
+        setTimeout(() => {   // espera as últimas gotas caírem antes de avisar
+          if (cur === this && !this.done && this.rain <= 0 && !this.full()) { say('A nuvem esvaziou! Toque no Sol para encher de novo.'); pokeHint(); }
+        }, 1000);
+      }
+    }
+    for (let i = this.drops.length - 1; i >= 0; i--) {
+      const d = this.drops[i]; d.vy = Math.min(d.vy + .4 * dt, 18); d.y += d.vy * dt;
+      const gy = this.gy(d.x);
+      if (d.y >= gy) {
+        this.drops.splice(i, 1);
+        addP({ x: d.x, y: gy, vx: rand(-2, 2), vy: rand(-4, -2), g: .3, size: 4, color: '#8ccfff', decay: .07 });
+        for (const f of this.flowers) if (Math.abs(f.x - d.x) < 45 && f.wet < 1) {
+          f.wet = Math.min(1, f.wet + .035);
+          if (f.wet >= 1) { Snd.grow(); sparkle(f.x, gy - 40, 8); }
+        }
+        this.river = Math.min(1, this.river + .006); this.lake = Math.min(1, this.lake + .002);
+      }
+    }
+    if (!this.done && this.flowers.every(f => f.wet >= 1)) {
+      this.done = true; celebrate(); say('A água deu uma volta: subiu, virou nuvem e choveu!');
+    }
+    for (const f of this.fish) {
+      if (f.j > 0) f.j = Math.max(0, f.j - dts * .9);
+      else if ((this.done || this.river > .4) && Math.random() < .005 * dt) { f.j = 1; f.x0 = rand(300, 650); }
+    }
+  },
+  draw(t) {
+    skyGrad('#6fc6ff', '#e0f5ff', 720);
+    if (this.sunP > 0) {
+      ctx.save(); ctx.globalAlpha = this.sunP * .35; ctx.fillStyle = '#fff3a0';
+      ctx.beginPath(); ctx.moveTo(220, 210); ctx.lineTo(320, 190); ctx.lineTo(920, 770); ctx.lineTo(180, 800); ctx.closePath(); ctx.fill(); ctx.restore();
+    }
+    drawSun(260, 170, 70 * (1 + this.sunP * .12), t, { mood: this.sunP > .2 ? 'wow' : 'happy' });
+    drawClouds(this.bg);
+    // montanhas
+    ctx.beginPath(); ctx.moveTo(1000, 700); ctx.lineTo(1300, 380); ctx.lineTo(1600, 700); ctx.closePath(); ctx.fillStyle = '#9db8d8'; ctx.fill();
+    ctx.beginPath(); ctx.moveTo(1240, 444); ctx.lineTo(1300, 380); ctx.lineTo(1360, 444); ctx.quadraticCurveTo(1300, 430, 1240, 444); ctx.fillStyle = '#fff'; ctx.fill();
+    groundPath(x => 640 + 40 * Math.sin(x / 280 + .5), '#a6e38f');
+    const wetAvg = this.flowers.reduce((a, f) => a + f.wet, 0) / this.flowers.length;
+    const lg = ctx.createLinearGradient(900, 0, 1500, 0);
+    lg.addColorStop(0, '#76cc52'); lg.addColorStop(1, css(mixA('#d9b77a', '#76cc52', wetAvg)));
+    groundPath(x => this.gy(x), lg);
+    // riacho do jardim até o lago
+    ctx.save(); ctx.lineCap = 'round';
+    const river = () => { ctx.beginPath(); ctx.moveTo(1190, this.gy(1190) + 14); ctx.quadraticCurveTo(1060, 800, 900, 782); };
+    ctx.strokeStyle = '#c9a77a'; ctx.lineWidth = 34; river(); ctx.stroke();
+    if (this.river > 0) { ctx.globalAlpha = this.river; ctx.strokeStyle = '#4aa8ff'; ctx.lineWidth = 24; river(); ctx.stroke(); }
+    ctx.restore();
+    // lago
+    ellipse(this.lakeX, 780, 410, 82, '#c9a77a');
+    const L = this.lake, wg = ctx.createLinearGradient(0, 720, 0, 860);
+    wg.addColorStop(0, '#5cc0ff'); wg.addColorStop(1, '#2f8fe0');
+    ellipse(this.lakeX, 780 + (1 - L) * 18, 400 * (.7 + .3 * L), 74 * L, wg);
+    ctx.save(); ctx.strokeStyle = 'rgba(255,255,255,.6)'; ctx.lineWidth = 4; ctx.lineCap = 'round';
+    for (let i = 0; i < 4; i++) { const sx = this.lakeX - 220 + i * 140 + Math.sin(t + i) * 20; ctx.beginPath(); ctx.moveTo(sx, 770 + i % 2 * 20); ctx.lineTo(sx + 40, 770 + i % 2 * 20); ctx.stroke(); }
+    ctx.restore();
+    for (const f of this.fish) if (f.j > 0) {
+      const p = 1 - f.j, fx = f.x0 + p * 140, fy = 780 - Math.sin(p * Math.PI) * 130;
+      drawFish(fx, fy, (p - .5) * 1.6);
+      if (p > .9) addP({ x: fx, y: 785, vx: rand(-3, 3), vy: rand(-5, -2), g: .3, size: 5, color: '#bfe9ff', decay: .05 });
+    }
+    // jardim (flores murchas ganham cor com a chuva)
+    for (const f of this.flowers) drawSmallFlower(f.x, this.gy(f.x) + 22, f.wet, css(mixA('#b9a58c', f.col, f.wet)), t, 1.3 + .6 * f.wet);
+    // gotinhas subindo (evaporação)
+    const c = this.cloud;
+    for (const v of this.vapors) {
+      let [x, y] = qpt(v.x0, 750, v.x0 + 160, 320, c.x, c.y + 30, v.t);
+      x += Math.sin(t * 5 + v.ph) * 16 * (1 - v.t);
+      ctx.save(); ctx.globalAlpha = .9; drawDroplet(x, y, .95 * (1 - v.t * .4), t, '#bfe6ff'); ctx.restore();
+    }
+    // nuvem que enche
+    const w = Math.min(c.w, 5) / 5;
+    drawCloud(c.x + Math.sin(t * 30) * c.wob * 6, c.y, this.cs(),
+      { face: true, mood: this.full() && this.rain <= 0 ? 'wow' : 'happy', blink: blink(t, 6), color: css(mixA('#ffffff', '#a9bdd6', w)) });
+    if (!this.done) for (let i = 0; i < 5; i++) {
+      const on = i < Math.floor(c.w);
+      drawDroplet(c.x - 100 + i * 50, c.y - 100 * this.cs() - 30, on ? .42 : .32, t, on ? '#4aa8ff' : 'rgba(255,255,255,.7)', false);
+    }
+    ctx.fillStyle = '#4aa8ff';
+    for (const dr of this.drops) {
+      ctx.beginPath(); ctx.moveTo(dr.x, dr.y - 14);
+      ctx.quadraticCurveTo(dr.x + 7, dr.y, dr.x, dr.y + 4); ctx.quadraticCurveTo(dr.x - 7, dr.y, dr.x, dr.y - 14); ctx.fill();
+    }
+  }
+};
+
+</script>
+<script>
+/* =====================================================================
+   Fenômenos da Natureza — cena 6: neve e boneco de neve
+   ===================================================================== */
+"use strict";
+
+/* =====================================================================
+   CENA 6 — NEVE E BONECO DE NEVE (desafio de ordem por tamanho)
+   Tocar nas nuvens faz nevar. Com bastante neve, surgem 3 bolas:
+   empilhar da maior para a menor. Depois, montar o boneco com 9 peças
+   (olhos, nariz, boca, botões, braços, chapéu e cachecol).
+   ===================================================================== */
+const SSnow = {
+  intro: 'Toque nas nuvens para fazer nevar!',
+  sx: 1080, R: [95, 70, 50],
+  gy(x) { return 770 + 14 * Math.sin(x / 210); },
+  init() {
+    this.done = false; this.phase = 0; this.snow = 0; this.wave = 0; this.wrong = 0; this.grab = null; this.allDressed = false;
+    this.clouds = [{ x: 430, y: 180, t: 0, wob: 0 }, { x: 1130, y: 160, t: 0, wob: 0 }];
+    this.flakes = []; this.balls = []; this.stack = []; this.extras = []; this.order = [];
+    this.used = {}; this.placedN = { eye: 0, arm: 0 }; this.hintItem = null;
+    this.trees = [[110, 1], [250, .8], [1650, 1]];
+    this.bg = mkClouds(2, 90, 220);
+  },
+  stackPos(i) {
+    const R = this.R, y0 = this.gy(this.sx) - R[0] + 10, y1 = y0 - R[0] - R[1] + 20, y2 = y1 - R[1] - R[2] + 14;
+    return [this.sx, [y0, y1, y2][i]];
+  },
+  /* Lugares de cada peça no boneco (olhos e braços têm dois lugares cada) */
+  slotPos(name) {
+    const hx = this.sx, hy = this.stackPos(2)[1], my = this.stackPos(1)[1];
+    return {
+      hat: [hx, hy - 42], scarf: [hx, hy + 44], nose: [hx + 4, hy + 2], mouth: [hx, hy + 12],
+      eyeL: [hx - 18, hy - 12], eyeR: [hx + 18, hy - 12], buttons: [hx, my],
+      armL: [hx - 55, my - 10], armR: [hx + 55, my - 10]
+    }[name];
+  },
+  slotsOf(kind) { return kind === 'eye' ? ['eyeL', 'eyeR'] : kind === 'arm' ? ['armL', 'armR'] : [kind]; },
+  freeSlots(kind) { return this.slotsOf(kind).filter(s => !this.used[s]); },
+  /* ponto de encaixe (onde o dedo deve soltar a peça) */
+  dropPt(slot) { const [x, y] = this.slotPos(slot); return slot === 'armL' ? [x - 50, y - 28] : slot === 'armR' ? [x + 50, y - 28] : slot === 'nose' ? [x + 22, y] : slot === 'mouth' ? [x, y + 14] : slot === 'scarf' ? [x, y + 14] : slot === 'hat' ? [x, y - 30] : [x, y]; },
+  /* desenha uma peça; no lugar (slot) ou solta na bandeja */
+  drawPart(kind, x, y, slot, t) {
+    const ink = '#2d2d3a';
+    if (kind === 'hat') drawHat(x, y);
+    else if (kind === 'scarf') drawScarf(x, y);
+    else if (kind === 'nose') drawCarrot(x, y);
+    else if (kind === 'eye') { circle(x, y, 8, ink); circle(x + 2.5, y - 2.5, 2.6, '#fff'); }
+    else if (kind === 'mouth') for (let k = 0; k < 5; k++) { const a = Math.PI * (.2 + .6 * k / 4); circle(x + Math.cos(a) * 22, y + Math.sin(a) * 18, 4, ink); }
+    else if (kind === 'buttons') for (let k = 0; k < 3; k++) circle(x, y - 30 + k * 30, 8, ink);
+    else if (kind === 'arm') {
+      const side = slot === 'armL' ? -1 : 1, wave = slot === 'armR' ? Math.sin(t * 12) * .5 * Math.min(1, this.wave) : 0;
+      ctx.save(); ctx.strokeStyle = '#7a4a2a'; ctx.lineWidth = 9; ctx.lineCap = 'round';
+      ctx.translate(x, y); ctx.scale(side, 1); ctx.rotate(-.55 + wave);
+      ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(100, 0); ctx.moveTo(72, 0); ctx.lineTo(92, -26); ctx.moveTo(50, 0); ctx.lineTo(62, 18); ctx.stroke();
+      ctx.restore();
+    }
+  },
+  /* na bandeja, cada peça é desenhada centralizada no seu círculo */
+  drawTray(e, t) {
+    const off = { hat: [0, 30], scarf: [0, -24], nose: [-23, 0], mouth: [0, -10], arm: [-44, 26] }[e.kind] || [0, 0];
+    // peças pequenas aparecem maiores na bandeja; ao arrastar, ficam do tamanho real
+    const s = e.drag ? 1 : ({ eye: 2.4, mouth: 1.7, nose: 1.4 }[e.kind] || 1);
+    ctx.save(); ctx.translate(e.x, e.y); ctx.scale(s, s); ctx.translate(-e.x, -e.y);
+    this.drawPart(e.kind, e.x + off[0], e.y + off[1], e.kind === 'arm' ? 'armR' : null, 0);
+    ctx.restore();
+  },
+  makeBalls() {
+    const xs = shuffle([300, 520, 740]);
+    this.balls = this.R.map((r, i) => {
+      const hx = xs[i], hy = this.gy(hx) - r + 8;
+      return { r, x: V.x0 - 150 - i * 90, y: hy, hx, hy, tx: hx, ty: hy, ret: true, placed: false, glow: 0, drag: false };
+    });
+    this.order = [...this.balls];   // grande → média → pequena
+  },
+  finish() {
+    // boneco montado: agora a criança coloca TODAS as peças (olhos, boca, nariz, botões, braços, chapéu, cachecol)
+    this.phase = 2; Snd.chime(); sparkle(this.sx, 450, 16);
+    say('Que lindo! Agora monte o boneco: os olhos, o nariz, a boca, os botões, os braços, o chapéu e o cachecol!');
+    this.used = {}; this.placedN = { eye: 0, arm: 0 }; this.hintItem = null;
+    const spots = shuffle([[250, 430], [420, 430], [590, 430], [250, 585], [420, 585], [590, 585], [250, 740], [420, 740], [590, 740]]);
+    this.extras = ['eye', 'eye', 'nose', 'mouth', 'buttons', 'arm', 'arm', 'hat', 'scarf'].map((k, i) => {
+      const [hx, hy] = spots[i];
+      return { kind: k, x: V.x0 - 120 - i * 50, y: hy, hx, hy, tx: hx, ty: hy, ret: true, on: false, slot: null, drag: false, glow: 0, r: 42 };
+    });
+  },
+  down(x, y) {
+    const list = this.phase === 1 ? this.balls.filter(b => !b.placed) : this.phase === 2 ? this.extras.filter(e => !e.on) : [];
+    for (const o of list) if (dist(x, y, o.x, o.y) < o.r + 45) { this.grab = { o, ox: o.x - x, oy: o.y - y }; o.drag = true; o.ret = false; Snd.pop(); return; }
+    for (const c of this.clouds) if (dist(x, y, c.x, c.y) < 175) { c.t = 2.5; c.wob = 1; Snd.twinkle(); return; }
+    if (this.phase === 2 && Math.abs(x - this.sx) < 110 && y > 330 && y < 780) { this.wave = 1.6; Snd.chirp(); sparkle(x, y, 6); return; }
+    if (y < 480) {   // tocar no céu também faz nevar na nuvem mais próxima
+      const c = this.clouds.reduce((a, b) => Math.abs(b.x - x) < Math.abs(a.x - x) ? b : a);
+      c.t = Math.max(c.t, 1.6); c.wob = .7; Snd.twinkle(); return;
+    }
+    sparkle(x, y, 5); Snd.twinkle();
+  },
+  move(x, y) { const g = this.grab; if (g) { g.o.x = x + g.ox; g.o.y = y + g.oy; } },
+  up() {
+    const g = this.grab; if (!g) return; this.grab = null;
+    const o = g.o; o.drag = false;
+    const back = () => { o.tx = o.hx; o.ty = o.hy; o.ret = true; };
+    if (this.phase === 1) {
+      const i = this.stack.length, next = this.order[i], [tx, ty] = this.stackPos(i);
+      if (Math.abs(o.x - this.sx) < 230 && o.y > 250) {
+        if (o === next) {
+          o.placed = true; o.tx = tx; o.ty = ty; o.ret = true; this.stack.push(o); this.wrong = 0;
+          Snd.grow(); sparkle(tx, ty, 10);
+          if (this.stack.length === 3) this.finish();
+        } else {
+          back(); Snd.boop(); this.wrong++; next.glow = 3; pokeHint();
+          if (this.wrong <= 2) say(i === 0 ? 'Hum... primeiro a bola maior!' : i === 1 ? 'Hum... agora a bola média!' : 'Agora a bolinha pequena!');
+        }
+      } else back();
+    } else if (this.phase === 2) {
+      // encaixa no lugar livre mais perto (para olhos e braços, qualquer um dos dois)
+      let best = null, bd = 1e9;
+      for (const s of this.freeSlots(o.kind)) { const [dx, dy] = this.dropPt(s), d = dist(o.x, o.y, dx, dy); if (d < bd) { bd = d; best = s; } }
+      const tol = o.kind === 'eye' || o.kind === 'nose' || o.kind === 'mouth' ? 120 : 160;
+      if (best && bd < tol) {
+        o.on = true; o.slot = best; o.ret = false; this.used[best] = true; this.hintItem = null;
+        Snd.grow(); sparkle(...this.dropPt(best), 10);
+        if (o.kind === 'arm' && best === 'armR') this.wave = 1.2;
+        const n = o.kind in this.placedN ? ++this.placedN[o.kind] : 0;
+        const names = { hat: 'O chapéu!', scarf: 'O cachecol!', nose: 'O nariz de cenoura!', mouth: 'A boca sorrindo!', buttons: 'Os botões!',
+                        eye: n === 2 ? 'Dois olhos!' : 'Um olho!', arm: n === 2 ? 'Dois braços!' : 'Um braço!' };
+        if (this.extras.some(e => !e.on)) say(names[o.kind]);
+      } else { back(); this.hintItem = o; if (!this.done) pokeHint(); }
+    }
+  },
+  hint() {
+    if (this.phase === 0) { const c = this.clouds[0]; return { tap: true, path: () => [c.x, c.y + 10] }; }
+    if (this.phase === 1) {
+      const n = this.order[this.stack.length]; if (!n) return null;
+      const [tx, ty] = this.stackPos(this.stack.length);
+      return { path: u => [lerp(n.hx, tx, u), lerp(n.hy, ty, u) - Math.sin(u * Math.PI) * 90] };
+    }
+    if (this.phase === 2 && !this.done) {
+      const e = (this.hintItem && !this.hintItem.on) ? this.hintItem : this.extras.find(e => !e.on); if (!e) return null;
+      const [ax, ay] = this.dropPt(this.freeSlots(e.kind)[0]);
+      return { path: u => [lerp(e.hx, ax, u), lerp(e.hy, ay, u) - Math.sin(u * Math.PI) * 80] };
+    }
+    return null;
+  },
+  help() {
+    return this.phase === 0 ? this.intro
+      : this.phase === 1 ? 'Monte o boneco: primeiro a bola grande, depois a média e por último a pequena.'
+      : 'Arraste as peças para o boneco: olhos, nariz, boca, botões, braços, chapéu e cachecol!';
+  },
+  update(dt, t, dts) {
+    updClouds(this.bg, dt);
+    for (const c of this.clouds) {
+      c.wob = Math.max(0, c.wob - dts * 2);
+      if (c.t > 0) { c.t -= dts; if (Math.random() < .9 * dt) this.flakes.push({ x: c.x + rand(-110, 110), y: c.y + 50, vy: rand(1.6, 2.6), ph: rand(0, 6), r: rand(7, 13), rot: rand(0, 6) }); }
+    }
+    if (this.phase > 0 && Math.random() < .08 * dt) this.flakes.push({ x: rand(V.x0, V.x1), y: V.y0 - 20, vy: rand(1, 2), ph: rand(0, 6), r: rand(5, 9), rot: 0 });
+    for (let i = this.flakes.length - 1; i >= 0; i--) {
+      const f = this.flakes[i]; f.y += f.vy * dt; f.x += Math.sin(t * 2 + f.ph) * .8 * dt; f.rot += .02 * dt;
+      if (f.y > this.gy(f.x) - 5) { this.flakes.splice(i, 1); if (this.phase === 0) this.snow = Math.min(1, this.snow + .0035); }
+    }
+    if (this.phase === 0 && this.snow >= 1) {
+      this.phase = 1; this.makeBalls(); Snd.chime();
+      say('Quanta neve! Agora monte o boneco: primeiro a bola grande, depois a média e por último a pequena.');
+    }
+    for (const o of [...this.balls, ...this.extras]) {
+      if (o.glow > 0) o.glow -= dts;
+      if (o.ret && !o.drag) {
+        const k = 1 - Math.pow(.85, dt);
+        o.x += (o.tx - o.x) * k; o.y += (o.ty - o.y) * k;
+        if (Math.abs(o.tx - o.x) < .5 && Math.abs(o.ty - o.y) < .5) { o.x = o.tx; o.y = o.ty; o.ret = false; }
+      }
+    }
+    this.wave = Math.max(0, this.wave - dts);
+    if (this.phase === 2 && !this.allDressed && this.extras.every(e => e.on)) {
+      this.allDressed = true; this.done = true; this.wave = 2.5; celebrate(); say('Você montou o boneco de neve inteirinho! Ele está dando tchau!');
+    }
+  },
+  draw(t) {
+    const s = this.snow;
+    skyGrad('#9fb4ea', '#eef2ff', 760);
+    drawSun(1430, 130, 45, t);
+    drawClouds(this.bg, 'rgba(255,255,255,.8)');
+    groundPath(x => 650 + 45 * Math.sin(x / 300 + 1), css(mixA('#b5d6a4', '#f3f6ff', s)));
+    for (const [tx, sc] of this.trees) drawPine(tx, this.gy(tx) + 10, sc, s);
+    groundPath(x => this.gy(x), css(mixA('#9cc78a', '#ffffff', s)));
+    for (const c of this.clouds)
+      drawCloud(c.x + Math.sin(t * 30) * c.wob * 5, c.y, .95, { face: true, mood: c.t > 0 ? 'wow' : 'happy', blink: blink(t, c.x * .01), color: '#f4f7ff' });
+    // contorno-guia de onde vai a próxima bola
+    if (this.phase === 1 && this.stack.length < 3) {
+      const i = this.stack.length, [tx, ty] = this.stackPos(i), pul = .5 + .5 * Math.sin(t * 4);
+      ctx.save(); ctx.globalAlpha = .45 + .3 * pul; ctx.setLineDash([14, 14]); ctx.lineDashOffset = -t * 20;
+      ctx.strokeStyle = '#fff'; ctx.lineWidth = 7; ctx.beginPath(); ctx.arc(tx, ty, this.R[i], 0, TAU); ctx.stroke(); ctx.restore();
+    }
+    const [hx, hy] = this.stackPos(2);
+    const placed = this.extras.filter(e => e.on);
+    // braços ficam atrás das bolas de neve
+    for (const e of placed) if (e.kind === 'arm') this.drawPart('arm', ...this.slotPos(e.slot), e.slot, t);
+    for (const b of this.stack) drawSnowball(b.x, b.y, b.r);
+    if (this.phase === 2) {
+      ctx.save(); ctx.globalAlpha = .5; ellipse(hx - 34, hy + 8, 9, 5, '#ff8fa3'); ellipse(hx + 34, hy + 8, 9, 5, '#ff8fa3'); ctx.restore();
+      // ao arrastar uma peça, o lugar dela aparece "fantasminha" piscando no boneco
+      const g = this.grab && this.grab.o, ghost = g && this.extras.includes(g) ? g : (hintShow > 0 && !this.done ? (this.hintItem && !this.hintItem.on ? this.hintItem : this.extras.find(e => !e.on)) : null);
+      if (ghost) for (const s of (g ? this.freeSlots(ghost.kind) : this.freeSlots(ghost.kind).slice(0, 1))) {
+        ctx.save(); ctx.globalAlpha = .28 + .2 * Math.sin(t * 6); this.drawPart(ghost.kind, ...this.slotPos(s), s, 0); ctx.restore();
+      }
+    }
+    // peças já colocadas (o cachecol e o chapéu por cima)
+    for (const k of ['buttons', 'eye', 'mouth', 'nose', 'scarf', 'hat'])
+      for (const e of placed) if (e.kind === k) this.drawPart(k, ...this.slotPos(e.slot), e.slot, t);
+    for (const b of this.balls) if (!b.placed) {
+      if (b.glow > 0) { ctx.save(); ctx.globalAlpha = .5 + .4 * Math.sin(t * 8); circle(b.x, b.y, b.r + 22, '#fff6a8'); ctx.restore(); }
+      drawSnowball(b.x, b.y, b.r);
+    }
+    // bandeja de peças (a que está sendo arrastada fica por cima)
+    for (const e of this.extras) if (!e.on && !e.drag) {
+      ctx.save(); ctx.globalAlpha = .6; circle(e.x, e.y, 62, '#fff'); ctx.restore();
+      if (e.glow > 0) { ctx.save(); ctx.globalAlpha = .5 + .4 * Math.sin(t * 8); circle(e.x, e.y, 70, '#fff6a8'); ctx.restore(); }
+      this.drawTray(e, t);
+    }
+    for (const e of this.extras) if (!e.on && e.drag) this.drawTray(e, t);
+    for (const f of this.flakes) drawFlake(f.x, f.y, f.r, f.rot);
+  }
+};
+
+</script>
+<script>
+/* =====================================================================
+   Fenômenos da Natureza — cena 7: maré e conchinhas
+   ===================================================================== */
+"use strict";
+
+/* =====================================================================
+   CENA 7 — MARÉ E CONCHINHAS (desafio de contagem)
+   Tocar na Lua faz o mar baixar e aparecem 4 conchinhas. Quando a praia esvazia,
+   o mar volta sozinho com mais. Desafio: 8 conchinhas no balde, contando juntos.
+   ===================================================================== */
+const STide = {
+  intro: 'Toque na Lua! Ela puxa o mar e aparecem conchinhas.',
+  bk: [1400, 770],
+  init() {
+    this.done = false; this.mx = 800; this.mdrag = null; this.mauto = null; this.tide = 1; this.got = 0;
+    this.fly = []; this.bucketB = 0; this.saidLow = false; this.returnT = 0; this.moonB = 0;
+    this.goal = 8;   // desafio: 8 conchinhas, em duas marés (4 de cada vez)
+    this.crab = { x: 300, dir: 1, j: 0 };
+    this.bg = mkClouds(3, 70, 220);
+    this.spawnShells();
+  },
+  spawnShells() {
+    const pos = shuffle([[330, 705], [560, 650], [760, 740], [980, 672], [1170, 722], [450, 768], [1080, 615], [660, 600]]).slice(0, 4);
+    this.shells = pos.map(([x, y]) => ({ x, y, kind: pick(['shell', 'shell', 'star', 'snail']), col: pick(['#ff8fb1', '#ffb36b', '#c9a0ff', '#ffd93d', '#7fd6d0']), rot: rand(-.4, .4), got: false }));
+  },
+  edge() { return lerp(570, 800, this.tide); },
+  moonY(x) { const k = (x - 800) / 620; return 150 + k * k * 120; },
+  crabY() { return Math.max(this.edge() + 60, 800); },
+  visible(s) { return !s.got && s.y > this.edge() + 14; },
+  down(x, y) {
+    if (dist(x, y, this.mx, this.moonY(this.mx)) < 150) { this.mdrag = { ox: this.mx - x, moved: 0 }; this.mauto = null; Snd.pop(); return; }
+    for (const s of this.shells) if (this.visible(s) && dist(x, y, s.x, s.y) < 80) { this.collect(s); return; }
+    if (dist(x, y, this.crab.x, this.crabY()) < 80) { this.crab.j = 1; Snd.pop(); return; }
+    if (y > 420 && y < this.edge()) {
+      for (let i = 0; i < 10; i++) addP({ x, y, vx: rand(-5, 5), vy: rand(-9, -3), g: .4, size: rand(5, 9), color: pick(['#fff', '#bfe9ff']), decay: .03 });
+      Snd.splash(); return;
+    }
+    sparkle(x, y, 5); Snd.twinkle();
+  },
+  move(x) { const m = this.mdrag; if (!m) return; const nx = clamp(x + m.ox, 150, 1450); m.moved += Math.abs(nx - this.mx); this.mx = nx; },
+  up() {
+    const m = this.mdrag; this.mdrag = null;
+    if (!m || m.moved >= 15) return;
+    // toque na Lua: ela anda sozinha para o lado e o mar baixa
+    if (this.tide > .5) { this.mauto = this.mx >= 800 ? 1380 : 220; this.moonB = 1; Snd.whoosh(.5); }
+    else if (this.done) this.mauto = 800;                       // modo livre: o mar volta
+    else { this.moonB = 1; sparkle(this.mx, this.moonY(this.mx), 8); Snd.twinkle(); pokeHint(); }  // mar já baixo: a dica mostra as conchas
+  },
+  /* o pequeno pode tocar na Lua? (mar alto, sem conchas à vista) */
+  moonTurn() { return !this.done && this.tide > .6 && this.returnT <= 0 && this.mauto === null && !this.shells.some(s => this.visible(s)); },
+  collect(s) {
+    s.got = true; this.got++;
+    this.fly.push({ s, t: 0, x0: s.x, y0: s.y });
+    Snd.count(this.got); sparkle(s.x, s.y, 8);
+    say(this.got <= NUMS.length ? NUMS[this.got - 1] + '!' : 'Mais uma!');
+  },
+  hint() {
+    if (this.done) return null;
+    const vis = this.shells.find(s => this.visible(s));
+    if (vis) return { tap: true, path: () => [vis.x, vis.y] };
+    if (this.moonTurn()) return { tap: true, path: () => [this.mx, this.moonY(this.mx)] };
+    return null;
+  },
+  help() {
+    return this.shells.some(s => this.visible(s)) ? 'Toque nas conchinhas e vamos contar juntos!' : this.intro;
+  },
+  update(dt, t, dts) {
+    if (this.mauto !== null) { this.mx += (this.mauto - this.mx) * (1 - Math.pow(.94, dt)); if (Math.abs(this.mauto - this.mx) < 1) this.mauto = null; }
+    const target = clamp(1 - Math.abs(this.mx - 800) / 480, 0, 1);
+    this.tide += (target - this.tide) * (1 - Math.pow(.975, dt));
+    if (!this.saidLow && !this.done && this.tide < .35) { this.saidLow = true; Snd.chime(); say(this.got === 0 ? 'O mar baixou! Toque nas conchinhas.' : 'Mais conchinhas! Vamos continuar contando.'); }
+    this.moonB = Math.max(0, this.moonB - dts * 1.5);
+    updClouds(this.bg, dt);
+    this.bucketB = Math.max(0, this.bucketB - dts * 2);
+    const cr = this.crab; cr.x += cr.dir * .7 * dt; if (cr.x > 1200) cr.dir = -1; if (cr.x < 150) cr.dir = 1; cr.j = Math.max(0, cr.j - dts * 1.2);
+    for (let i = this.fly.length - 1; i >= 0; i--) {
+      const f = this.fly[i]; f.t += dts * 1.4;
+      if (f.t >= 1) { this.fly.splice(i, 1); this.bucketB = 1; Snd.pop(); sparkle(this.bk[0], this.bk[1] - 60, 6); }
+    }
+    if (!this.done && this.got >= this.goal && this.fly.length === 0) { this.done = true; celebrate(); say('Oito conchinhas! A Lua puxa o mar e faz a maré.'); }
+    const empty = this.shells.every(s => s.got);
+    // praia vazia: a Lua volta SOZINHA para o meio e o mar sobe trazendo mais conchinhas
+    if (!this.done && empty && this.fly.length === 0 && this.got < this.goal && this.returnT <= 0 && this.tide < .5 && this.mauto === null) {
+      this.returnT = 1.4; say('Muito bem! Olha, o mar está voltando e trazendo mais conchinhas!');
+    }
+    if (this.returnT > 0) { this.returnT -= dts; if (this.returnT <= 0) { this.returnT = 0; this.mauto = 800; Snd.splash(); } }
+    if (empty && this.tide > .9) {
+      this.spawnShells(); this.saidLow = false;
+      if (!this.done && this.got > 0) setTimeout(() => { if (cur === this && !this.done) { say('Toque na Lua de novo!'); pokeHint(); } }, 600);
+    }
+  },
+  drawBucket(t) {
+    const [bx, by] = this.bk, s = 1 + Math.sin(this.bucketB * Math.PI) * .1;
+    const inB = this.got - this.fly.length;
+    // contador: 8 conchinhas (2 fileiras de 4) que ganham cor ao entrar no balde
+    if (!this.done) {
+      rr(bx - 118, by - 268, 236, 128, 30, 'rgba(255,255,255,.55)');
+      for (let i = 0; i < this.goal; i++) {
+        const on = i < inB, x = bx - 81 + (i % 4) * 54, y = by - 235 + Math.floor(i / 4) * 58;
+        drawShell(x, y, 'shell', on ? ['#ff8fb1', '#ffd93d', '#c9a0ff', '#7fd6d0'][i % 4] : '#d9cbb4', on ? .62 : .5);
+      }
+    }
+    ctx.save(); ctx.translate(bx, by); ctx.scale(s, 2 - s);
+    ctx.strokeStyle = '#c94a4a'; ctx.lineWidth = 6; ctx.beginPath(); ctx.arc(0, -55, 62, Math.PI * 1.05, Math.PI * 1.95); ctx.stroke();
+    for (let i = 0; i < Math.min(6, inB); i++) drawShell(-40 + i * 16, -62 - (i % 2) * 8, 'shell', ['#ff8fb1', '#ffd93d', '#c9a0ff'][i % 3], .5);
+    ctx.beginPath(); ctx.moveTo(-62, -55); ctx.lineTo(62, -55); ctx.lineTo(46, 50); ctx.lineTo(-46, 50); ctx.closePath(); ctx.fillStyle = '#ff5a5f'; ctx.fill();
+    rr(-68, -64, 136, 18, 9, '#ff8a8a');
+    ellipse(-20, 0, 8, 24, 'rgba(255,255,255,.35)', .1);
+    ctx.restore();
+  },
+  draw(t) {
+    skyGrad('#86ccff', '#ffe6c9', 430);
+    drawClouds(this.bg);
+    // Lua brilha e pulsa quando é a vez de tocar nela
+    const my = this.moonY(this.mx);
+    if (this.moonTurn()) {
+      const p = (t * .8) % 1;
+      ctx.save(); ctx.strokeStyle = `rgba(255,255,255,${.9 * (1 - p)})`; ctx.lineWidth = 8;
+      ctx.beginPath(); ctx.arc(this.mx, my, 80 + p * 70, 0, TAU); ctx.stroke(); ctx.restore();
+      ctx.save(); ctx.globalAlpha = .3 + .15 * Math.sin(t * 4); circle(this.mx, my, 100, '#fff6c8'); ctx.restore();
+    }
+    const ms = 1 + Math.sin(this.moonB * Math.PI) * .15 + (this.moonTurn() ? Math.sin(t * 4) * .04 : 0);
+    ctx.save(); ctx.translate(this.mx, my); ctx.scale(ms, ms); drawMoon(0, 0, 64, t); ctx.restore();
+    const E = this.edge();
+    const sg = ctx.createLinearGradient(0, 420, 0, 900); sg.addColorStop(0, '#f7dca0'); sg.addColorStop(1, '#efc77f');
+    ctx.fillStyle = sg; ctx.fillRect(V.x0, 420, V.x1 - V.x0, V.y1 - 420);
+    const wg = ctx.createLinearGradient(0, E - 10, 0, E + 60); wg.addColorStop(0, 'rgba(190,150,90,.45)'); wg.addColorStop(1, 'rgba(190,150,90,0)');
+    ctx.fillStyle = wg; ctx.fillRect(V.x0, E - 10, V.x1 - V.x0, 70);
+    for (const s of this.shells) if (!s.got) {
+      // conchinhas à vista ganham um círculo claro e pulsam, para ficar claro que dá para pegar
+      if (this.visible(s)) { const p = .5 + .5 * Math.sin(t * 4 + s.x); ctx.save(); ctx.globalAlpha = .35 + .25 * p; circle(s.x, s.y, 58 + p * 6, '#fffbe6'); ctx.restore(); }
+      drawShell(s.x, s.y, s.kind, s.col, this.visible(s) ? 1.3 + Math.sin(t * 4 + s.x) * .05 : 1.1, s.rot);
+    }
+    const wavy = x => E + Math.sin(x / 90 + t * 1.5) * 8 + Math.sin(x / 37 + t * 2.3) * 3;
+    ctx.beginPath(); ctx.moveTo(V.x0 - 10, 420); ctx.lineTo(V.x1 + 10, 420);
+    for (let x = V.x1 + 10; x >= V.x0 - 30; x -= 20) ctx.lineTo(x, wavy(x));
+    ctx.closePath();
+    const sea = ctx.createLinearGradient(0, 420, 0, 800); sea.addColorStop(0, '#2f9fe0'); sea.addColorStop(1, '#8fe0f5');
+    ctx.save(); ctx.globalAlpha = .88; ctx.fillStyle = sea; ctx.fill(); ctx.restore();
+    ctx.save(); ctx.strokeStyle = 'rgba(255,255,255,.9)'; ctx.lineWidth = 9; ctx.lineCap = 'round'; ctx.beginPath();
+    for (let x = V.x0 - 10; x <= V.x1 + 10; x += 20) ctx.lineTo(x, wavy(x));
+    ctx.stroke(); ctx.restore();
+    ctx.fillStyle = 'rgba(255,255,255,.35)'; ctx.fillRect(V.x0, 420, V.x1 - V.x0, 5);
+    for (const s of this.shells) if (this.visible(s)) {
+      ctx.save(); ctx.globalAlpha = .5 + .5 * Math.sin(t * 4 + s.x); ctx.fillStyle = '#fff'; starPath(s.x + 26, s.y - 26, 11, 0, 4, .3); ctx.fill(); ctx.restore();
+    }
+    const cr = this.crab;
+    drawCrab(cr.x, this.crabY() - (cr.j > 0 ? Math.abs(Math.sin(cr.j * 9)) * 30 : 0) + Math.abs(Math.sin(t * 6)) * 3, .8);
+    this.drawBucket(t);
+    for (const f of this.fly) {
+      const u = ease(Math.min(1, f.t)), [x, y] = qpt(f.x0, f.y0, (f.x0 + this.bk[0]) / 2, 330, this.bk[0], this.bk[1] - 60, u);
+      drawShell(x, y, f.s.kind, f.s.col, 1 - u * .4, f.t * 6);
+    }
+  }
+};
+
+</script>
+<script>
+/* =====================================================================
+   Fenômenos da Natureza — cena 8: que tempo faz?
+   ===================================================================== */
+"use strict";
+
+/* =====================================================================
+   CENA 8 — QUE TEMPO FAZ? (desafio de associação)
+   O tempo muda (sol, chuva, neve, vento) e a criança arrasta para o
+   ursinho o objeto certo (6 rodadas). Errar só faz o objeto voltar com um "hum?".
+   No modo livre, o objeto escolhido muda o tempo.
+   ===================================================================== */
+const WX = { sun: ['#5cc3ff', '#d8f3ff'], rain: ['#7d93b2', '#c9d4e2'], snow: ['#a9b8e0', '#eef2ff'], wind: ['#7fd3ff', '#e3f6ff'] };
+const SDress = {
+  prompts: {
+    sun: 'Está sol! O que o ursinho precisa?',
+    rain: 'Está chovendo! O que o ursinho precisa?',
+    snow: 'Está nevando! O que vai esquentar o ursinho?',
+    wind: 'Está ventando! Com o que o ursinho pode brincar?'
+  },
+  bx: 800, by: 450,
+  init() {
+    // desafio: 6 rodadas (os 4 tempos + 2 repetidos), sem repetir o mesmo tempo seguido
+    const a = shuffle(['sun', 'rain', 'snow', 'wind']), b = shuffle(['sun', 'rain', 'snow', 'wind'].filter(k => k !== a[3])).slice(0, 2);
+    this.done = false; this.order = [...a, ...b]; this.r = 0;
+    this.wx = this.pwx = this.order[0]; this.wk = 1;
+    this.wear = null; this.nextT = 0; this.wrong = 0; this.tilt = 0; this.happy = 0; this.grab = null; this.fx = []; this.acc = 0;
+    this.items = ['sun', 'rain', 'snow', 'wind'].map(k => ({ k, x: 800, y: V.y1 + 120, hx: 0, hy: 0, tx: 0, ty: 0, ret: true, drag: false, glow: 0, hide: false }));
+    this.layout();
+    this.intro = this.prompts[this.wx];
+  },
+  layout() {
+    const xs = shuffle([380, 650, 950, 1220]);
+    this.items.forEach((it, i) => { it.hx = it.tx = xs[i]; it.hy = it.ty = 760; it.ret = true; it.hide = false; it.glow = 0; });
+  },
+  setWx(k) { if (k === this.wx) return; this.pwx = this.wx; this.wx = k; this.wk = 0; },
+  down(x, y) {
+    for (const it of this.items) if (!it.hide && dist(x, y, it.x, it.y) < 90) { this.grab = { it, ox: it.x - x, oy: it.y - y }; it.drag = true; it.ret = false; Snd.pop(); return; }
+    if (dist(x, y, this.bx, this.by + 20) < 190) { this.happy = Math.max(this.happy, .8); Snd.chirp(); sparkle(this.bx, this.by - 140, 6); return; }
+    sparkle(x, y, 5); Snd.twinkle();
+  },
+  move(x, y) { const g = this.grab; if (g) { g.it.x = x + g.ox; g.it.y = y + g.oy; } },
+  up() {
+    const g = this.grab; if (!g) return; this.grab = null;
+    const it = g.it; it.drag = false;
+    const back = () => { it.tx = it.hx; it.ty = it.hy; it.ret = true; };
+    if (dist(it.x, it.y, this.bx, this.by) > 270) { back(); return; }
+    if (this.done) { this.wear = it.k; this.setWx(it.k); this.happy = 1; Snd.grow(); sparkle(this.bx, this.by - 100, 10); back(); return; }
+    if (this.nextT > 0) { back(); return; }
+    if (it.k === this.wx) {
+      this.wear = it.k; it.hide = true; this.happy = 1.4; this.wrong = 0;
+      Snd.grow(); Snd.chime(); sparkle(this.bx, this.by - 100, 14);
+      say(pick(['Muito bem!', 'Isso mesmo!', 'Acertou!'])); this.nextT = 2.4;
+    } else {
+      back(); this.tilt = 1; Snd.boop(); this.wrong++;
+      if (this.wrong === 1) say('Hum... vamos tentar outro?');
+      if (this.wrong >= 2) { this.items.find(i => i.k === this.wx).glow = 4; pokeHint(); }
+    }
+  },
+  hint() {
+    if (this.done || this.nextT > 0) return null;
+    const it = this.items.find(i => i.k === this.wx);
+    return { path: u => [lerp(it.hx, this.bx, u), lerp(it.hy, this.by - 20, u) - Math.sin(u * Math.PI) * 60] };
+  },
+  help() { return this.done ? 'Leve um objeto até o ursinho e veja o tempo mudar!' : this.prompts[this.wx]; },
+  update(dt, t, dts) {
+    this.wk = Math.min(1, this.wk + .02 * dt);
+    this.happy = Math.max(0, this.happy - dts); this.tilt = Math.max(0, this.tilt - dts * 1.2);
+    for (const it of this.items) {
+      if (it.glow > 0) it.glow -= dts;
+      if (it.ret && !it.drag) {
+        const k = 1 - Math.pow(.85, dt); it.x += (it.tx - it.x) * k; it.y += (it.ty - it.y) * k;
+        if (Math.abs(it.tx - it.x) < .5 && Math.abs(it.ty - it.y) < .5) { it.x = it.tx; it.y = it.ty; it.ret = false; }
+      }
+    }
+    if (this.nextT > 0) {
+      this.nextT -= dts;
+      if (this.nextT <= 0) {
+        this.r++;
+        if (this.r >= this.order.length) { this.done = true; celebrate(); say('Você ajudou o ursinho em todo tipo de tempo!'); this.layout(); }
+        else {
+          const k = this.order[this.r]; this.setWx(k); this.wear = null; this.layout();
+          setTimeout(() => { if (cur === this && this.wx === k && !this.done) say(this.prompts[k]); }, 700);
+        }
+      }
+    }
+    // efeitos do tempo
+    const W = this.wx, a = this.wk;
+    this.acc += (W === 'rain' ? 1.4 : W === 'snow' ? .5 : 0) * a * dt;
+    while (this.acc >= 1) {
+      this.acc--;
+      this.fx.push(W === 'rain' ? { s: false, x: rand(V.x0, V.x1), y: rand(V.y0 - 40, 120), vy: rand(10, 14) }
+                                : { s: true, x: rand(V.x0, V.x1), y: V.y0 - 20, vy: rand(1.4, 2.4), ph: rand(0, 6), sz: rand(6, 11), rot: 0 });
+    }
+    const ux = this.bx + 65, uy = this.by - 274;
+    for (let i = this.fx.length - 1; i >= 0; i--) {
+      const f = this.fx[i]; f.y += f.vy * dt;
+      if (f.s) { f.x += Math.sin(t * 2 + f.ph) * .7 * dt; f.rot += .02 * dt; }
+      let hit = f.y > 660;
+      if (!f.s && this.wear === 'rain' && f.y < uy + 5 && dist(f.x, f.y, ux, uy) < 150) hit = true;
+      if (hit) { if (!f.s) addP({ x: f.x, y: f.y, vx: rand(-2, 2), vy: rand(-3, -1), g: .3, size: 4, color: '#cfe6ff', decay: .08 }); this.fx.splice(i, 1); }
+    }
+    if (W === 'wind' && Math.random() < .12 * a * dt) addP({ type: 'streak', x: rand(V.x0, V.x1), y: rand(120, 560), vx: rand(10, 15), size: rand(60, 120), decay: .02 });
+    if (W === 'wind' && Math.random() < .05 * a * dt) addP({ type: 'leaf', x: V.x0 - 20, y: rand(150, 600), vx: rand(6, 10), vy: rand(-1, 1), size: 14, color: pick(['#ff9f43', '#ffd93d', '#8bd450']), decay: .005, vr: .1 });
+  },
+  drawItem(it, t) {
+    const { x, y } = it;
+    if (it.glow > 0) { ctx.save(); ctx.globalAlpha = .5 + .4 * Math.sin(t * 8); circle(x, y, 86, '#fff6a8'); ctx.restore(); }
+    ctx.save(); ctx.shadowColor = 'rgba(0,40,90,.25)'; ctx.shadowBlur = 14; ctx.shadowOffsetY = 6; circle(x, y, 64, '#fff'); ctx.restore();
+    if (it.k === 'sun') icoGlasses(x, y, 1);
+    else if (it.k === 'rain') umbrellaAt(x, y - 16, 44);
+    else if (it.k === 'snow') icoBeanie(x, y + 4, 1);
+    else icoKite(x, y - 14, .9, t);
+  },
+  draw(t) {
+    const A = WX[this.pwx], B = WX[this.wx], k = this.wk;
+    skyGrad(css(mixA(A[0], B[0], k)), css(mixA(A[1], B[1], k)), 640);
+    const amt = w => (this.wx === w ? k : 0) + (this.pwx === w && this.pwx !== this.wx ? 1 - k : 0);
+    const sunA = Math.min(1, amt('sun') + amt('wind') * .8);
+    if (sunA > .01) { ctx.save(); ctx.globalAlpha = sunA; drawSun(1350, 150, 65, t); ctx.restore(); }
+    const cl = amt('rain') + amt('snow');
+    if (cl > .01) {
+      ctx.save(); ctx.globalAlpha = Math.min(1, cl);
+      const col = amt('rain') > .5 ? '#dfe7f2' : '#f4f7ff';
+      drawCloud(420, 150, 1, { face: true, color: col, blink: blink(t, 7) });
+      drawCloud(1180, 130, .9, { face: true, color: col, blink: blink(t, 8) });
+      ctx.restore();
+    }
+    const sn = amt('snow');
+    groundPath(x => 560 + 40 * Math.sin(x / 300), css(mixA('#a6e38f', '#eef3ff', sn)));
+    drawTree(180, 640, 1, sn); drawTree(1440, 640, .9, sn);
+    groundPath(x => 640 + 12 * Math.sin(x / 200), css(mixA('#76cc52', '#f8fbff', sn * .9)));
+    const rn = amt('rain');
+    if (rn > .01) { ctx.save(); ctx.globalAlpha = rn * .6; ellipse(520, 690, 80, 14, '#8fb8e8'); ellipse(1100, 700, 60, 11, '#8fb8e8'); ctx.restore(); }
+    const shiver = this.wx === 'snow' && this.wear !== 'snow' && this.happy <= 0 ? Math.sin(t * 40) * 3 : 0;
+    drawBear(this.bx + shiver, this.by, t, {
+      bounce: this.happy > 0 ? Math.abs(Math.sin(this.happy * 8)) * 26 : 0,
+      tilt: Math.sin(this.tilt * 10) * .12 * this.tilt,
+      happy: this.happy > 0, hmm: this.tilt > 0,
+      squint: this.wx === 'sun' && this.wear !== 'sun',
+      wear: this.wear, blink: blink(t, 9)
+    });
+    for (const f of this.fx) {
+      if (f.s) drawFlake(f.x, f.y, f.sz, f.rot);
+      else { ctx.strokeStyle = 'rgba(80,140,230,.75)'; ctx.lineWidth = 4; ctx.lineCap = 'round'; ctx.beginPath(); ctx.moveTo(f.x, f.y); ctx.lineTo(f.x - 3, f.y - 18); ctx.stroke(); }
+    }
+    rr(250, 684, 1100, 152, 56, 'rgba(255,255,255,.5)');
+    for (const it of this.items) if (!it.hide && !it.drag) this.drawItem(it, t);
+    for (const it of this.items) if (!it.hide && it.drag) this.drawItem(it, t);
+    // progresso: um coração para cada rodada certa
+    if (!this.done) for (let i = 0; i < this.order.length; i++) {
+      const x = 800 + (i - (this.order.length - 1) / 2) * 62, y = 60, on = i < this.r || (i === this.r && this.nextT > 0);
+      circle(x, y, 26, on ? 'rgba(255,255,255,.95)' : 'rgba(255,255,255,.5)');
+      ctx.save(); ctx.translate(x, y + 2); ctx.scale(on ? 1 : .8, on ? 1 : .8);
+      ctx.beginPath(); ctx.moveTo(0, 12); ctx.bezierCurveTo(-26, -6, -12, -24, 0, -10); ctx.bezierCurveTo(12, -24, 26, -6, 0, 12);
+      ctx.fillStyle = on ? '#ff5a8a' : 'rgba(200,190,210,.9)'; ctx.fill(); ctx.restore();
+    }
+  }
+};
+
+</script>
+<script>
+/* =====================================================================
+   Fenômenos da Natureza — tela inicial
+   ===================================================================== */
+"use strict";
+
+const titleClouds = mkClouds(4, 80, 300);
+function drawTitleText(str, y, size, t, off) {
+  ctx.save(); ctx.font = `900 ${size}px ${FONT}`; ctx.textBaseline = 'middle'; ctx.textAlign = 'left'; ctx.lineJoin = 'round';
+  const chars = [...str], ws = chars.map(c => ctx.measureText(c).width), total = ws.reduce((a, b) => a + b, 0);
+  let x = 800 - total / 2;
+  chars.forEach((ch, i) => {
+    const yy = y + Math.sin(t * 2.5 + i * .5 + off) * 8;
+    ctx.lineWidth = size * .24; ctx.strokeStyle = '#fff';
+    ctx.shadowColor = 'rgba(0,60,120,.25)'; ctx.shadowBlur = 0; ctx.shadowOffsetY = 8;
+    ctx.strokeText(ch, x, yy);
+    ctx.shadowOffsetY = 0; ctx.fillStyle = COLORS[(i + off) % COLORS.length]; ctx.fillText(ch, x, yy);
+    x += ws[i];
+  });
+  ctx.restore();
+}
+function drawTitle(t) {
+  skyGrad('#6ccaff', '#e8f8ff', 700);
+  drawRainbow(800, 880, 760, 1, .85, 30);
+  drawSun(1390, 170, 70, t);
+  drawClouds(titleClouds);
+  drawCloud(260, 200, .9, { face: true, blink: blink(t, 5) });
+  groundPath(x => 650 + 40 * Math.sin(x / 280), '#a6e38f');
+  groundPath(x => 740 + 20 * Math.sin(x / 200 + 1), '#6cc24a');
+  for (let x = -200, i = 0; x < 1800; x += 120, i++) drawSmallFlower(x, 790 + 12 * Math.sin(x / 200 + 1), 1, COLORS[i % COLORS.length], t, .9);
+  drawButterfly(300 + Math.sin(t * .6) * 180, 560 + Math.sin(t * 1.3) * 40, t, '#ff8fd8');
+  drawButterfly(1250 + Math.sin(t * .5 + 2) * 160, 520 + Math.sin(t * 1.1) * 40, t, '#ffd93d', .9);
+  drawTitleText('Fenômenos', 165, 132, t, 0);
+  drawTitleText('da Natureza', 300, 108, t, 3);
+  if (won.some(Boolean)) for (let i = 0; i < won.length; i++) {
+    ctx.save(); starPath(800 - (won.length - 1) * 37 + i * 74, 405, 28, 0, 5, .5);
+    ctx.fillStyle = won[i] ? '#ffd93d' : 'rgba(255,255,255,.5)'; ctx.fill();
+    ctx.lineWidth = 5; ctx.strokeStyle = won[i] ? '#f2a900' : 'rgba(255,255,255,.8)'; ctx.stroke(); ctx.restore();
+  }
+}
+
+</script>
+<script>
+/* =====================================================================
+   Fenômenos da Natureza — controle geral: cenas, entrada, interface e laço
+   ===================================================================== */
+"use strict";
+
+/* =====================================================================
+   CONTROLE GERAL: cenas, transições, entrada e interface
+   ===================================================================== */
+const SCENES = [SRain, SWind, SDay, SVolc, SWater, SSnow, STide, SDress];
+let mode = 'title', curIdx = 0, cur = null;
+let fade = 0, fadeDir = 0, pending = null;
+const $ = id => document.getElementById(id);
+
+function goTo(target) {
+  if (fadeDir !== 0) return;
+  pending = target; fadeDir = 1;
+}
+function switchScene(target) {
+  P.length = 0; hintShow = 0; idle = 0; celeb.active = false;
+  $('nextBtn').classList.remove('glow');
+  $('menu').classList.add('hidden');
+  hideWin(); clearTimeout(winTimer);
+  try { speechSynthesis.cancel(); } catch (e) {}
+  if (target === 'title') {
+    mode = 'title'; cur = null;
+    $('ui').classList.add('hidden'); $('playBtn').classList.remove('hidden');
+  } else {
+    mode = 'game'; curIdx = target; cur = SCENES[target]; cur.init();
+    $('ui').classList.remove('hidden'); $('playBtn').classList.add('hidden');
+    updateNav();
+    setTimeout(() => { if (cur === SCENES[target]) say(cur.intro); }, 450);
+  }
+  checkRotate();
+}
+function updateNav() {
+  document.querySelectorAll('.sceneBtn').forEach(b => {
+    const i = +b.dataset.i;
+    b.classList.toggle('active', mode === 'game' && i === curIdx);
+    b.classList.toggle('won', won[i]);
+  });
+}
+
+/* Ponteiro (mouse e toque unificados) */
+let activePointer = null;
+function toL(e) { return { x: (e.clientX - offX) / scale, y: (e.clientY - offY) / scale }; }
+cv.addEventListener('pointerdown', e => {
+  Snd.init();
+  if (activePointer !== null) return;
+  activePointer = e.pointerId;
+  try { cv.setPointerCapture(e.pointerId); } catch (err) {}
+  const p = toL(e); idle = 0; hintShow = 0;
+  if (mode === 'game' && cur && fadeDir === 0) cur.down(p.x, p.y);
+  else if (mode === 'title') { sparkle(p.x, p.y, 8); Snd.twinkle(); }
+});
+cv.addEventListener('pointermove', e => {
+  if (e.pointerId !== activePointer) return;
+  const p = toL(e);
+  if (mode === 'game' && cur) cur.move(p.x, p.y);
+});
+function endPointer(e) {
+  if (e.pointerId !== activePointer) return;
+  activePointer = null;
+  const p = toL(e); idle = 0;
+  if (mode === 'game' && cur) cur.up(p.x, p.y);
+}
+cv.addEventListener('pointerup', endPointer);
+cv.addEventListener('pointercancel', endPointer);
+addEventListener('contextmenu', e => e.preventDefault());
+document.addEventListener('gesturestart', e => e.preventDefault());
+// iPad/Safari: impede rolagem, zoom com dois dedos e o efeito elástico da página
+document.addEventListener('touchmove', e => { if (e.touches.length > 1 || e.target === cv) e.preventDefault(); }, { passive: false });
+document.addEventListener('dblclick', e => e.preventDefault());
+
+/* Botões */
+function uiClick(idOrEl, fn) {
+  const el = typeof idOrEl === 'string' ? $(idOrEl) : idOrEl;
+  el.addEventListener('click', e => { Snd.init(); Snd.pop(); fn(e); });
+}
+/* Ao tocar em Jogar: SEMPRE entra em tela cheia (computador, tablet ou celular)
+   e, em aparelhos de toque, trava na horizontal (quando o navegador permite).
+   Precisa acontecer dentro do clique, senão o navegador recusa.
+   A primeira fala também precisa nascer de um toque para o iPad liberar a voz. */
+const isTouch = matchMedia('(pointer: coarse)').matches || 'ontouchstart' in window;
+function enterFullscreen() {
+  const el = document.documentElement;
+  const req = el.requestFullscreen || el.webkitRequestFullscreen;
+  if (!req || document.fullscreenElement || document.webkitFullscreenElement) return;
+  try {
+    const p = req.call(el, { navigationUI: 'hide' });
+    const lock = () => { if (isTouch) try { screen.orientation.lock('landscape').catch(() => {}); } catch (e) {} };
+    if (p && p.then) p.then(lock).catch(() => {}); else lock();
+  } catch (e) {}
+}
+$('playBtn').addEventListener('click', enterFullscreen);   // primeiro de tudo, ainda dentro do clique
+uiClick('playBtn', () => { sayQ('Vamos lá!'); goTo(0); });
+uiClick('homeBtn', () => goTo('title'));
+uiClick('prevBtn', () => goTo((curIdx + SCENES.length - 1) % SCENES.length));
+uiClick('nextBtn', () => goTo((curIdx + 1) % SCENES.length));
+uiClick('helpBtn', () => { if (cur) { pokeHint(); say(cur.help()); } });
+document.querySelectorAll('.sceneBtn').forEach(b => uiClick(b, e => { e.stopPropagation(); $('menu').classList.add('hidden'); goTo(+b.dataset.i); }));
+uiClick('mapBtn', () => { updateNav(); $('menu').classList.remove('hidden'); });
+$('menu').addEventListener('click', e => { if (e.target.id === 'menu') $('menu').classList.add('hidden'); });
+uiClick('winNext', () => { hideWin(); goTo(curIdx === SCENES.length - 1 ? 'title' : curIdx + 1); });
+uiClick('winStay', () => { hideWin(); try { speechSynthesis.cancel(); } catch (e) {} say('Vamos brincar mais um pouco!'); });
+const MUTE_ON  = '<path d="M16 38 H32 L54 20 V80 L32 62 H16 Z" fill="#4d96ff" stroke="#4d96ff" stroke-width="4" stroke-linejoin="round"/><path d="M66 36 Q76 50 66 64 M74 26 Q92 50 74 74" stroke="#4d96ff" stroke-width="8" fill="none" stroke-linecap="round"/>';
+const MUTE_OFF = '<path d="M16 38 H32 L54 20 V80 L32 62 H16 Z" fill="#9aa7b8" stroke="#9aa7b8" stroke-width="4" stroke-linejoin="round"/><path d="M66 38 L88 62 M88 38 L66 62" stroke="#ff6b6b" stroke-width="8" stroke-linecap="round"/>';
+$('muteIcon').innerHTML = MUTE_ON;
+$('muteBtn').addEventListener('click', () => {
+  Snd.init();
+  Snd.muted = !Snd.muted;
+  $('muteIcon').innerHTML = Snd.muted ? MUTE_OFF : MUTE_ON;
+  if (Snd.muted) { try { speechSynthesis.cancel(); } catch (e) {} } else Snd.pop();
+});
+
+/* Sugestão de girar o aparelho: em qualquer tablet ou celular em pé.
+   O jogo funciona em pé também (fica menor); o ✓ continua assim mesmo. */
+let rotateDismissed = false;
+function checkRotate() {
+  const el = $('rotate'); if (!el) return;
+  const [w, h] = viewSize();
+  const show = mode === 'game' && !rotateDismissed && isTouch && h > w * 1.05;
+  el.classList.toggle('hidden', !show);
+}
+$('rotate').addEventListener('click', () => { rotateDismissed = true; checkRotate(); });
+
+/* Ao sair do app/aba (tablet bloqueado, troca de app): silencia e pausa o som;
+   ao voltar, retoma sem "pulo" na animação. */
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden) {
+    try { speechSynthesis.cancel(); } catch (e) {}
+    try { if (Snd.ac) Snd.ac.suspend(); } catch (e) {}
+  } else {
+    last = performance.now();
+    try { if (Snd.ac) Snd.ac.resume(); } catch (e) {}
+    scheduleResize();
+  }
+});
+
+/* Desempenho: se o aparelho não aguenta 60 quadros (tablets antigos),
+   reduz a resolução interna aos poucos (2 → 1.5 → 1). */
+const perf = { acc: 0, n: 0, slow: 0 };
+function watchPerf(rawDts) {
+  if (document.hidden || rawDts > .25) return;            // ignora pausas
+  perf.acc += rawDts; perf.n++;
+  if (perf.n < 120) return;
+  const avg = perf.acc / perf.n; perf.acc = 0; perf.n = 0;
+  perf.slow = avg > 1 / 42 ? perf.slow + 1 : 0;
+  if (perf.slow >= 2 && dprCap > 1) { dprCap = dprCap > 1.5 ? 1.5 : 1; perf.slow = 0; resize(); }
+}
+
+/* Funciona sem internet depois da primeira visita (só quando servido por http/https) */
+if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol)) {
+  addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
+}
+
+/* ---------------- Laço principal ---------------- */
+let last = performance.now(), T = 0;
+function frame(now) {
+  const raw = Math.max(0, (now - last) / 1000), dts = Math.min(.05, raw); last = now; T += dts;
+  watchPerf(raw);
+  const dt = dts * 60;
+
+  if (mode === 'game' && cur) {
+    cur.update(dt, T, dts);
+    idle += dts;
+    if (!cur.done && idle > 7 && hintShow <= 0 && activePointer === null) { pokeHint(); idle = 0; }
+  } else updClouds(titleClouds, dt);
+  if (hintShow > 0) { hintShow -= dts; hintT += dts; }
+  updP(dt);
+  if (celeb.active) { celeb.t += dts; if (celeb.t > 2.9) celeb.active = false; }
+  if (fadeDir === 1) { fade += dts * 3.2; if (fade >= 1) { fade = 1; switchScene(pending); fadeDir = -1; } }
+  else if (fadeDir === -1) { fade -= dts * 3.2; if (fade <= 0) { fade = 0; fadeDir = 0; } }
+
+  ctx.setTransform(DPR * scale, 0, 0, DPR * scale, DPR * offX, DPR * offY);
+  if (mode === 'game' && cur) cur.draw(T); else drawTitle(T);
+  drawP(T);
+  if (mode === 'game' && cur && hintShow > 0) { const h = cur.hint(); if (h) drawHint(h); }
+  if (celeb.active) drawCeleb(T);
+  if (fade > 0) { ctx.fillStyle = `rgba(255,250,240,${fade})`; ctx.fillRect(V.x0, V.y0, V.x1 - V.x0, V.y1 - V.y0); }
+  requestAnimationFrame(frame);
+}
+
+resize();
+requestAnimationFrame(frame);
+</script>
+</body>
+</html>
